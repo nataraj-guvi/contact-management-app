@@ -1,0 +1,51 @@
+2025-09-30 22:53:16.744 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Starting testSignUpWithValidInputs for user: Tom Cruise
+2025-09-30 22:53:16.744 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Navigating to signup page
+2025-09-30 22:53:17.480 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Filling signup form with provided data
+2025-09-30 22:53:19.651 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Current URL after signup: https://thinking-tester-contact-list.herokuapp.com/contactList
+2025-09-30 22:53:20.207 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - Starting testSignUpWithValidInputs for user: Tom Cruise
+2025-09-30 22:53:20.207 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - Navigating to signup page
+2025-09-30 22:53:20.407 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Verifying redirection to Contactlist page
+2025-09-30 22:53:20.424 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Verifying redirection to AddContact page
+2025-09-30 22:53:20.493 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Filling contact details
+2025-09-30 22:53:21.069 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - Filling signup form with provided data
+2025-09-30 22:53:22.418 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - Current URL after signup: https://thinking-tester-contact-list.herokuapp.com/login
+2025-09-30 22:53:22.533 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Submitting contact form
+2025-09-30 22:53:22.706 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Waiting for redirect to contact list
+2025-09-30 22:53:23.831 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Initiating logout
+2025-09-30 22:53:24.506 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Signup and contact addition test completed successfully
+2025-09-30 22:54:48.584 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Starting registration with invalid data test
+2025-09-30 22:54:49.305 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Navigated to signup page
+2025-09-30 22:54:49.305 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Attempting signup with invalid data
+2025-09-30 22:54:51.434 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Current URL after invalid signup attempt: https://thinking-tester-contact-list.herokuapp.com/login
+2025-09-30 22:54:56.493 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - No error element found, which may be expected behavior
+2025-09-30 22:54:56.493 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Invalid registration test completed
+2025-09-30 22:54:59.280 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Starting registration with invalid data test
+2025-09-30 22:54:59.999 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Navigated to signup page
+2025-09-30 22:54:59.999 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Attempting signup with invalid data
+2025-09-30 22:55:01.727 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Current URL after invalid signup attempt: https://thinking-tester-contact-list.herokuapp.com/login
+2025-09-30 22:55:05.156 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - Starting registration with invalid data test
+2025-09-30 22:55:06.072 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - Navigated to signup page
+2025-09-30 22:55:06.072 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - Attempting signup with invalid data
+2025-09-30 22:55:06.752 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - No error element found, which may be expected behavior
+2025-09-30 22:55:06.752 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Invalid registration test completed
+2025-09-30 22:55:07.485 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - Current URL after invalid signup attempt: https://thinking-tester-contact-list.herokuapp.com/login
+2025-09-30 22:55:09.601 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Starting registration with invalid data test
+2025-09-30 22:55:10.370 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Navigated to signup page
+2025-09-30 22:55:10.370 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Attempting signup with invalid data
+2025-09-30 22:55:11.990 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Current URL after invalid signup attempt: https://thinking-tester-contact-list.herokuapp.com/login
+2025-09-30 22:55:12.496 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - No error element found, which may be expected behavior
+2025-09-30 22:55:12.496 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - Invalid registration test completed
+2025-09-30 22:55:17.047 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - No error element found, which may be expected behavior
+2025-09-30 22:55:17.047 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Invalid registration test completed
+2025-09-30 22:55:19.136 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - Starting registration with invalid data test
+2025-09-30 22:55:20.105 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - Navigated to signup page
+2025-09-30 22:55:20.105 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - Attempting signup with invalid data
+2025-09-30 22:55:21.419 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - Current URL after invalid signup attempt: https://thinking-tester-contact-list.herokuapp.com/login
+2025-09-30 22:55:26.436 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - No error element found, which may be expected behavior
+2025-09-30 22:55:26.436 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - Invalid registration test completed
+2025-09-30 22:55:33.844 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - Starting registration with invalid data test
+2025-09-30 22:55:34.730 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - Navigated to signup page
+2025-09-30 22:55:34.730 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - Attempting signup with invalid data
+2025-09-30 22:55:36.516 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - Current URL after invalid signup attempt: https://thinking-tester-contact-list.herokuapp.com/login
+2025-09-30 22:55:41.535 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - No error element found, which may be expected behavior
+2025-09-30 22:55:41.535 [TestNG-tests-2] INFO  com.contactmanagement.tests.SignUpTest - Invalid registration test completed

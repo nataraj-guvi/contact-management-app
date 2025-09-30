@@ -1,0 +1,1219 @@
+<html>
+<head>
+<title>TestNG:  Edge Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Edge Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>0/0/18</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Sep 01 00:40:03 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>73 seconds (73169 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED CONFIGURATIONS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.contactmanagement.tests.ContactTest.setUp()'><b>setUp</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Parameters: edge</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2131423023", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2131423023'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>69</td>
+<td>com.contactmanagement.tests.ContactTest@10aa41f2</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.setUp()'><b>setUp</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Parameters: edge</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1814200840", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1814200840'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>1</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.setUp()'><b>setUp</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Parameters: edge</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace909281423", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace909281423'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>1</td>
+<td>com.contactmanagement.tests.SignUpTest@c86b9e3</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.NavigationTest.setUp()'><b>setUp</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Parameters: edge</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace650198719", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace650198719'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>com.contactmanagement.tests.NavigationTest@3af9c5b7</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED CONFIGURATIONS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.tearDown()'><b>tearDown</b><br>Test class: com.contactmanagement.tests.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.NavigationTest.setUp()'><b>setUp</b><br>Test class: com.contactmanagement.tests.NavigationTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.NavigationTest@3af9c5b7</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.NavigationTest.tearDown()'><b>tearDown</b><br>Test class: com.contactmanagement.tests.NavigationTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.NavigationTest@3af9c5b7</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.ContactTest.login()'><b>login</b><br>Test class: com.contactmanagement.tests.ContactTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.ContactTest@10aa41f2</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.tearDown()'><b>tearDown</b><br>Test class: com.contactmanagement.tests.SignUpTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.SignUpTest@c86b9e3</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.setUp()'><b>setUp</b><br>Test class: com.contactmanagement.tests.SignUpTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.SignUpTest@c86b9e3</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.setUp()'><b>setUp</b><br>Test class: com.contactmanagement.tests.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.tearDown()'><b>tearDown</b><br>Test class: com.contactmanagement.tests.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.tearDown()'><b>tearDown</b><br>Test class: com.contactmanagement.tests.SignUpTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.SignUpTest@c86b9e3</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.ContactTest.login()'><b>login</b><br>Test class: com.contactmanagement.tests.ContactTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.ContactTest@10aa41f2</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.setUp()'><b>setUp</b><br>Test class: com.contactmanagement.tests.SignUpTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.SignUpTest@c86b9e3</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.ContactTest.setUp()'><b>setUp</b><br>Test class: com.contactmanagement.tests.ContactTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.ContactTest@10aa41f2</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.NavigationTest.setUp()'><b>setUp</b><br>Test class: com.contactmanagement.tests.NavigationTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.NavigationTest@3af9c5b7</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.tearDown()'><b>tearDown</b><br>Test class: com.contactmanagement.tests.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.ContactTest.tearDown()'><b>tearDown</b><br>Test class: com.contactmanagement.tests.ContactTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.ContactTest@10aa41f2</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.tearDown()'><b>tearDown</b><br>Test class: com.contactmanagement.tests.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.ContactTest.login()'><b>login</b><br>Test class: com.contactmanagement.tests.ContactTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.ContactTest@10aa41f2</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.NavigationTest.tearDown()'><b>tearDown</b><br>Test class: com.contactmanagement.tests.NavigationTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.NavigationTest@3af9c5b7</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.ContactTest.setUp()'><b>setUp</b><br>Test class: com.contactmanagement.tests.ContactTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.ContactTest@10aa41f2</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.setUp()'><b>setUp</b><br>Test class: com.contactmanagement.tests.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.tearDown()'><b>tearDown</b><br>Test class: com.contactmanagement.tests.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.setUp()'><b>setUp</b><br>Test class: com.contactmanagement.tests.SignUpTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.SignUpTest@c86b9e3</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.setUp()'><b>setUp</b><br>Test class: com.contactmanagement.tests.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.tearDown()'><b>tearDown</b><br>Test class: com.contactmanagement.tests.SignUpTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.SignUpTest@c86b9e3</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.ContactTest.tearDown()'><b>tearDown</b><br>Test class: com.contactmanagement.tests.ContactTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.ContactTest@10aa41f2</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.tearDown()'><b>tearDown</b><br>Test class: com.contactmanagement.tests.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.tearDown()'><b>tearDown</b><br>Test class: com.contactmanagement.tests.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.tearDown()'><b>tearDown</b><br>Test class: com.contactmanagement.tests.SignUpTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.SignUpTest@c86b9e3</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.tearDown()'><b>tearDown</b><br>Test class: com.contactmanagement.tests.SignUpTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.SignUpTest@c86b9e3</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.setUp()'><b>setUp</b><br>Test class: com.contactmanagement.tests.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.setUp()'><b>setUp</b><br>Test class: com.contactmanagement.tests.SignUpTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.SignUpTest@c86b9e3</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.ContactTest.tearDown()'><b>tearDown</b><br>Test class: com.contactmanagement.tests.ContactTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.ContactTest@10aa41f2</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.setUp()'><b>setUp</b><br>Test class: com.contactmanagement.tests.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.setUp()'><b>setUp</b><br>Test class: com.contactmanagement.tests.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.NavigationTest.tearDown()'><b>tearDown</b><br>Test class: com.contactmanagement.tests.NavigationTest</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.NavigationTest@3af9c5b7</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.contactmanagement.tests.NavigationTest.testLogout()'><b>testLogout</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify logout functionality</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace922555197", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace922555197'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>com.contactmanagement.tests.NavigationTest@3af9c5b7</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.testValidLogin()'><b>testValidLogin</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with valid credentials</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace414125455", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace414125455'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.testNavigateToSignUp()'><b>testNavigateToSignUp</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Verify navigation to sign up page</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1206519979", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1206519979'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>com.contactmanagement.tests.SignUpTest@c86b9e3</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.ContactTest.testDeleteContact()'><b>testDeleteContact</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Test method: Verify deleting a contact</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1733010345", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1733010345'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>com.contactmanagement.tests.ContactTest@10aa41f2</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.testSignUpWithDataProvider()'><b>testSignUpWithDataProvider</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Verify sign up with various test data<br>Parameters: John, , test@example.com, Password123, false</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1252644170", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1252644170'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>com.contactmanagement.tests.SignUpTest@c86b9e3</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.testEmptyFields()'><b>testEmptyFields</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with empty fields</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1830518712", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1830518712'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.testSignUpWithDataProvider()'><b>testSignUpWithDataProvider</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Verify sign up with various test data<br>Parameters: John, Doe, john.doe@example.com, Password123, true</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace552690135", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace552690135'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>com.contactmanagement.tests.SignUpTest@c86b9e3</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.testLoginWithDataProvider()'><b>testLoginWithDataProvider</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with various test data<br>Parameters: invalid.email@example.com, wrongPassword, false</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1678165409", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1678165409'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.ContactTest.testEditContact()'><b>testEditContact</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Test method: Verify editing a contact</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace175347705", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace175347705'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>com.contactmanagement.tests.ContactTest@10aa41f2</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.testLoginWithDataProvider()'><b>testLoginWithDataProvider</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with various test data<br>Parameters: , password, false</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace992738011", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace992738011'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.ContactTest.testAddContact()'><b>testAddContact</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Test method: Verify adding a new contact</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1783147580", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1783147580'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>com.contactmanagement.tests.ContactTest@10aa41f2</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.testInvalidPassword()'><b>testInvalidPassword</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with incorrect password</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace362313229", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace362313229'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.testLoginWithDataProvider()'><b>testLoginWithDataProvider</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with various test data<br>Parameters: valid.email@example.com, validPassword123, true</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1619634559", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1619634559'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.testSignUpWithDataProvider()'><b>testSignUpWithDataProvider</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Verify sign up with various test data<br>Parameters: , Doe, test@example.com, Password123, false</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace187383900", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace187383900'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>com.contactmanagement.tests.SignUpTest@c86b9e3</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.NavigationTest.testLoginStateOnRefresh()'><b>testLoginStateOnRefresh</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify login state persistence on refresh</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace267383351", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace267383351'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>com.contactmanagement.tests.NavigationTest@3af9c5b7</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.NavigationTest.testDirectAccessWithoutLogin()'><b>testDirectAccessWithoutLogin</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify direct access to contact list without login</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1195813182", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1195813182'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>com.contactmanagement.tests.NavigationTest@3af9c5b7</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.testSignUpWithDataProvider()'><b>testSignUpWithDataProvider</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Verify sign up with various test data<br>Parameters: John, Doe, existing.email@example.com, Password123, false</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace843299706", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace843299706'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>com.contactmanagement.tests.SignUpTest@c86b9e3</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.testLoginWithDataProvider()'><b>testLoginWithDataProvider</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with various test data<br>Parameters: test@example.com, , false</td>
+<td><div><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 19 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1816887506", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1816887506'><pre>java.lang.RuntimeException: Property &apos;app.url&apos; not found in config.properties
+	at com.contactmanagement.utils.ConfigReader.getProperty(ConfigReader.java:24)
+	at com.contactmanagement.base.TestBase.setUp(TestBase.java:30)
+	at com.contactmanagement.base.BaseTest.setUp(BaseTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@6aaceffd</td></tr>
+</table><p>
+</body>
+</html>

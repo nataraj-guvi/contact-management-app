@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="1" parallel="tests" name="Failed suite [Contact Management Test Suite]" guice-stage="DEVELOPMENT">
+  <parameter name="valid.email" value="nataraj.guvi+test@gmail.com"/>
+  <parameter name="browser" value="chrome"/>
+  <parameter name="valid.password" value="12345678"/>
+  <test thread-count="1" parallel="tests" name="Chrome Tests(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="com.contactmanagement.tests.LoginTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="testInvalidPassword"/>
+          <include name="testLoginWithDataProvider"/>
+          <include name="testValidLogin"/>
+          <include name="testEmptyFields"/>
+        </methods>
+      </class> <!-- com.contactmanagement.tests.LoginTest -->
+      <class name="com.contactmanagement.tests.NavigationTest">
+        <methods>
+          <include name="testLogout"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="testDirectAccessWithoutLogin"/>
+          <include name="testLoginStateOnRefresh"/>
+        </methods>
+      </class> <!-- com.contactmanagement.tests.NavigationTest -->
+      <class name="com.contactmanagement.tests.SignUpTest">
+        <methods>
+          <include name="testNavigateToSignUp"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="testSignUpWithDataProvider"/>
+        </methods>
+      </class> <!-- com.contactmanagement.tests.SignUpTest -->
+      <class name="com.contactmanagement.tests.ContactTest">
+        <methods>
+          <include name="login"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="testEditContact"/>
+          <include name="testAddContact"/>
+          <include name="testDeleteContact"/>
+        </methods>
+      </class> <!-- com.contactmanagement.tests.ContactTest -->
+    </classes>
+  </test> <!-- Chrome Tests(failed) -->
+</suite> <!-- Failed suite [Contact Management Test Suite] -->

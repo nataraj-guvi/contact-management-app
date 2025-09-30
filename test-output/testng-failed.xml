@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="3" parallel="tests" name="Failed suite [contact-management-app Suite]" guice-stage="DEVELOPMENT">
+  <parameter name="valid.email" value="nataraj.guvi+test@gmail.com"/>
+  <parameter name="browser" value="chrome"/>
+  <parameter name="valid.password" value="12345678"/>
+  <listeners>
+    <listener class-name="com.contactmanagement.listeners.TestListener"/>
+    <listener class-name="com.contactmanagement.listeners.TestExecutionLogger"/>
+  </listeners>
+  <test thread-count="3" parallel="tests" name="Chrome Tests(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="com.contactmanagement.tests.ContactTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="testAddContactWithMissingRequiredFields"/>
+        </methods>
+      </class> <!-- com.contactmanagement.tests.ContactTest -->
+    </classes>
+  </test> <!-- Chrome Tests(failed) -->
+  <test thread-count="3" parallel="tests" name="Firefox Tests(failed)">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="com.contactmanagement.tests.SignUpTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="testAddContactWithValidDetails" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- com.contactmanagement.tests.SignUpTest -->
+    </classes>
+  </test> <!-- Firefox Tests(failed) -->
+</suite> <!-- Failed suite [contact-management-app Suite] -->
