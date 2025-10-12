@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Surefire_suite" class="navigator-link">
+              <span class="suite-name border-passed">Surefire suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Surefire_suite" class="navigator-link ">
+                    <span>[unset file name]</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Surefire_suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Surefire_suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Surefire_suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Surefire_suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Surefire_suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Surefire_suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">23 methods,   23 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Surefire_suite" class="hide-methods passed suite-Surefire_suite"> (hide)</a> <!-- hide-methods passed suite-Surefire_suite -->
+                      <a href="#" panel-name="suite-Surefire_suite" class="show-methods passed suite-Surefire_suite"> (show)</a> <!-- show-methods passed suite-Surefire_suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Surefire_suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.ContactTest" class="method navigator-link" hash-for-method="testAddContactWithMissingRequiredFields(missingfirstName, missinglastName, nataraj.guvi+test@gmail.com, Password1823, 1990/08/01, 9234567890...)">testAddContactWithMissingRequiredFields(missingfirstName, missinglastName, nataraj.guvi+test@gmail.com, Password1823, 1990/08/01, 9234567890...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.ContactTest" class="method navigator-link" hash-for-method="testAddContactWithRequiredFields(Nat, Raj23cd8, nataraj.guvi+testc3ed9@example.com, passworda25e8, 1990/08/01, 9874649461, Abc Apt1, ...)">testAddContactWithRequiredFields(Nat, Raj23cd8, nataraj.guvi+testc3ed9@example.com, passworda25e8, 1990/08/01, 9874649461, Abc Apt1, ...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.ContactTest" class="method navigator-link" hash-for-method="testAddDuplicateContact(Nat, Raj7d3f7, nataraj.guvi+test80ea8@example.com, Password1823, 1990/08/01, 9870213267, Abc Apt1, S...)">testAddDuplicateContact(Nat, Raj7d3f7, nataraj.guvi+test80ea8@example.com, Password1823, 1990/08/01, 9870213267, Abc Apt1, S...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.NavigationTest" class="method navigator-link" hash-for-method="testCannotGoBackAfterLogout">testCannotGoBackAfterLogout</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.DeleteContactTest" class="method navigator-link" hash-for-method="testContactNoLongerAppearsAfterRefresh">testContactNoLongerAppearsAfterRefresh</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.DeleteContactTest" class="method navigator-link" hash-for-method="testDeleteConfirmation">testDeleteConfirmation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.DeleteContactTest" class="method navigator-link" hash-for-method="testDeleteContact">testDeleteContact</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.NavigationTest" class="method navigator-link" hash-for-method="testDirectAccessWithoutLogin">testDirectAccessWithoutLogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.EditContactTest" class="method navigator-link" hash-for-method="testEditContactPhoneNumber">testEditContactPhoneNumber</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.LoginTest" class="method navigator-link" hash-for-method="testEmptyFields(empty.email, empty.password, FALSE)">testEmptyFields(empty.email, empty.password, FALSE)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.LoginTest" class="method navigator-link" hash-for-method="testInvalidEmailFormat(invalid.email, valid.password, FALSE)">testInvalidEmailFormat(invalid.email, valid.password, FALSE)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.LoginTest" class="method navigator-link" hash-for-method="testInvalidPassword(valid.email, wrong.password, FALSE)">testInvalidPassword(valid.email, wrong.password, FALSE)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.NavigationTest" class="method navigator-link" hash-for-method="testLoginStateOnRefresh">testLoginStateOnRefresh</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.NavigationTest" class="method navigator-link" hash-for-method="testLogout">testLogout</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.LoginTest" class="method navigator-link" hash-for-method="testPasswordFieldMasksInput(valid.email, valid.password, TRUE)">testPasswordFieldMasksInput(valid.email, valid.password, TRUE)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.ContactTest" class="method navigator-link" hash-for-method="testPhoneFieldNumericValidation(Nat, Raj, nataraj.guvi+test@gmail.com, Password1823, 1990/08/01, abcd987654, Abc Apt1, South East2, ...)">testPhoneFieldNumericValidation(Nat, Raj, nataraj.guvi+test@gmail.com, Password1823, 1990/08/01, abcd987654, Abc Apt1, South East2, ...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.NavigationTest" class="method navigator-link" hash-for-method="testSessionCookiesCleared">testSessionCookiesCleared</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.SignUpTest" class="method navigator-link" hash-for-method="testSignupWithValidDetails(Nat, Raj5a0a1, nataraj.guvi+test1e1b0@example.com, password236f6, 1990/08/01, 9874829914, Abc Apt1, ...)">testSignupWithValidDetails(Nat, Raj5a0a1, nataraj.guvi+test1e1b0@example.com, password236f6, 1990/08/01, 9874829914, Abc Apt1, ...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.LoginTest" class="method navigator-link" hash-for-method="testValidLogin(valid.email, valid.password, TRUE)">testValidLogin(valid.email, valid.password, TRUE)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.EditContactTest" class="method navigator-link" hash-for-method="testValidationDuringEdit">testValidationDuringEdit</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.SignUpTest" class="method navigator-link" hash-for-method="testWithAlreadyRegisteredEmail(Tom, Cruise, tom.cruise@example.com, Password1823, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New ...)">testWithAlreadyRegisteredEmail(Tom, Cruise, tom.cruise@example.com, Password1823, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New ...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.SignUpTest" class="method navigator-link" hash-for-method="testWithBlankFields(Tom, Cruise, blank.email, blank.password, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New York, NY,...)">testWithBlankFields(Tom, Cruise, blank.email, blank.password, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New York, NY,...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.contactmanagement.tests.SignUpTest" class="method navigator-link" hash-for-method="testWithInvalidEmailFormat(Tom, Cruise, invalid.emailformat, Password1823, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New Yor...)">testWithInvalidEmailFormat(Tom, Cruise, invalid.emailformat, Password1823, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New Yor...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Surefire_suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Surefire_suite" class="panel Surefire_suite">
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.contactmanagement.tests.SignUpTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSignupWithValidDetails(Nat, Raj5a0a1, nataraj.guvi+test1e1b0@example.com, password236f6, 1990/08/01, 9874829914, Abc Apt1, ...)">
+                  </a> <!-- testSignupWithValidDetails(Nat, Raj5a0a1, nataraj.guvi+test1e1b0@example.com, password236f6, 1990/08/01, 9874829914, Abc Apt1, ...) -->
+                  <span class="method-name">testSignupWithValidDetails</span>
+                  <span class="parameters">(Nat,Raj5a0a1,nataraj.guvi+test1e1b0@example.com,password236f6,1990/08/01,9874829914,Abc Apt1,South East2,MAA,TN,600033,INDIA)</span>
+                  <em>
+(Signup contact with valid details - should succeed)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testWithAlreadyRegisteredEmail(Tom, Cruise, tom.cruise@example.com, Password1823, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New ...)">
+                  </a> <!-- testWithAlreadyRegisteredEmail(Tom, Cruise, tom.cruise@example.com, Password1823, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New ...) -->
+                  <span class="method-name">testWithAlreadyRegisteredEmail</span>
+                  <span class="parameters">(Tom,Cruise,tom.cruise@example.com,Password1823,1990/08/01,9234567890,123 Main St,Apt 4B,New York,NY,10001,USA)</span>
+                  <em>
+(Signup with already registered email - should fail)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testWithBlankFields(Tom, Cruise, blank.email, blank.password, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New York, NY,...)">
+                  </a> <!-- testWithBlankFields(Tom, Cruise, blank.email, blank.password, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New York, NY,...) -->
+                  <span class="method-name">testWithBlankFields</span>
+                  <span class="parameters">(Tom,Cruise,blank.email,blank.password,1990/08/01,9234567890,123 Main St,Apt 4B,New York,NY,10001,USA)</span>
+                  <em>
+(Signup with empty email and password - should fail)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testWithInvalidEmailFormat(Tom, Cruise, invalid.emailformat, Password1823, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New Yor...)">
+                  </a> <!-- testWithInvalidEmailFormat(Tom, Cruise, invalid.emailformat, Password1823, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New Yor...) -->
+                  <span class="method-name">testWithInvalidEmailFormat</span>
+                  <span class="parameters">(Tom,Cruise,invalid.emailformat,Password1823,1990/08/01,9234567890,123 Main St,Apt 4B,New York,NY,10001,USA)</span>
+                  <em>
+(Signup with InvalidEmailFormat - should fail)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.contactmanagement.tests.LoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testEmptyFields(empty.email, empty.password, FALSE)">
+                  </a> <!-- testEmptyFields(empty.email, empty.password, FALSE) -->
+                  <span class="method-name">testEmptyFields</span>
+                  <span class="parameters">(empty.email,empty.password,FALSE)</span>
+                  <em>
+(Verify login with empty fields)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testInvalidEmailFormat(invalid.email, valid.password, FALSE)">
+                  </a> <!-- testInvalidEmailFormat(invalid.email, valid.password, FALSE) -->
+                  <span class="method-name">testInvalidEmailFormat</span>
+                  <span class="parameters">(invalid.email,valid.password,FALSE)</span>
+                  <em>
+(Verify login with invalid email format)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testInvalidPassword(valid.email, wrong.password, FALSE)">
+                  </a> <!-- testInvalidPassword(valid.email, wrong.password, FALSE) -->
+                  <span class="method-name">testInvalidPassword</span>
+                  <span class="parameters">(valid.email,wrong.password,FALSE)</span>
+                  <em>
+(Verify login with incorrect password)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testPasswordFieldMasksInput(valid.email, valid.password, TRUE)">
+                  </a> <!-- testPasswordFieldMasksInput(valid.email, valid.password, TRUE) -->
+                  <span class="method-name">testPasswordFieldMasksInput</span>
+                  <span class="parameters">(valid.email,valid.password,TRUE)</span>
+                  <em>
+(Verify password field masks input)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testValidLogin(valid.email, valid.password, TRUE)">
+                  </a> <!-- testValidLogin(valid.email, valid.password, TRUE) -->
+                  <span class="method-name">testValidLogin</span>
+                  <span class="parameters">(valid.email,valid.password,TRUE)</span>
+                  <em>
+(Verify login with valid credentials)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.contactmanagement.tests.ContactTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testAddContactWithMissingRequiredFields(missingfirstName, missinglastName, nataraj.guvi+test@gmail.com, Password1823, 1990/08/01, 9234567890...)">
+                  </a> <!-- testAddContactWithMissingRequiredFields(missingfirstName, missinglastName, nataraj.guvi+test@gmail.com, Password1823, 1990/08/01, 9234567890...) -->
+                  <span class="method-name">testAddContactWithMissingRequiredFields</span>
+                  <span class="parameters">(missingfirstName,missinglastName,nataraj.guvi+test@gmail.com,Password1823,1990/08/01,9234567890,Abc Apt1,South East2,MAA,TN,600033,INDIA)</span>
+                  <em>
+(Verify adding contact with missing required fields)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testAddContactWithRequiredFields(Nat, Raj23cd8, nataraj.guvi+testc3ed9@example.com, passworda25e8, 1990/08/01, 9874649461, Abc Apt1, ...)">
+                  </a> <!-- testAddContactWithRequiredFields(Nat, Raj23cd8, nataraj.guvi+testc3ed9@example.com, passworda25e8, 1990/08/01, 9874649461, Abc Apt1, ...) -->
+                  <span class="method-name">testAddContactWithRequiredFields</span>
+                  <span class="parameters">(Nat,Raj23cd8,nataraj.guvi+testc3ed9@example.com,passworda25e8,1990/08/01,9874649461,Abc Apt1,South East2,MAA,TN,600033,INDIA)</span>
+                  <em>
+(Verify adding contact with required fields)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testAddDuplicateContact(Nat, Raj7d3f7, nataraj.guvi+test80ea8@example.com, Password1823, 1990/08/01, 9870213267, Abc Apt1, S...)">
+                  </a> <!-- testAddDuplicateContact(Nat, Raj7d3f7, nataraj.guvi+test80ea8@example.com, Password1823, 1990/08/01, 9870213267, Abc Apt1, S...) -->
+                  <span class="method-name">testAddDuplicateContact</span>
+                  <span class="parameters">(Nat,Raj7d3f7,nataraj.guvi+test80ea8@example.com,Password1823,1990/08/01,9870213267,Abc Apt1,South East2,MAA,TN,600033,INDIA)</span>
+                  <em>
+(Verify adding duplicate contact details)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testPhoneFieldNumericValidation(Nat, Raj, nataraj.guvi+test@gmail.com, Password1823, 1990/08/01, abcd987654, Abc Apt1, South East2, ...)">
+                  </a> <!-- testPhoneFieldNumericValidation(Nat, Raj, nataraj.guvi+test@gmail.com, Password1823, 1990/08/01, abcd987654, Abc Apt1, South East2, ...) -->
+                  <span class="method-name">testPhoneFieldNumericValidation</span>
+                  <span class="parameters">(Nat,Raj,nataraj.guvi+test@gmail.com,Password1823,1990/08/01,abcd987654,Abc Apt1,South East2,MAA,TN,600033,INDIA)</span>
+                  <em>
+(Verify phone field accepts only numeric input)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.contactmanagement.tests.EditContactTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testEditContactPhoneNumber">
+                  </a> <!-- testEditContactPhoneNumber -->
+                  <span class="method-name">testEditContactPhoneNumber</span>
+                  <em>
+(Edit contact phone number with all fields)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testValidationDuringEdit">
+                  </a> <!-- testValidationDuringEdit -->
+                  <span class="method-name">testValidationDuringEdit</span>
+                  <em>
+(Verify validation when removing last name during edit)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.contactmanagement.tests.NavigationTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCannotGoBackAfterLogout">
+                  </a> <!-- testCannotGoBackAfterLogout -->
+                  <span class="method-name">testCannotGoBackAfterLogout</span>
+                  <em>
+(Verify cannot go back to contact list after logout)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testDirectAccessWithoutLogin">
+                  </a> <!-- testDirectAccessWithoutLogin -->
+                  <span class="method-name">testDirectAccessWithoutLogin</span>
+                  <em>
+(Verify direct access to contact list without login)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoginStateOnRefresh">
+                  </a> <!-- testLoginStateOnRefresh -->
+                  <span class="method-name">testLoginStateOnRefresh</span>
+                  <em>
+(Verify login state persistence on refresh)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLogout">
+                  </a> <!-- testLogout -->
+                  <span class="method-name">testLogout</span>
+                  <em>
+(Verify logout functionality)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSessionCookiesCleared">
+                  </a> <!-- testSessionCookiesCleared -->
+                  <span class="method-name">testSessionCookiesCleared</span>
+                  <em>
+(Verify session cookies are cleared after logout)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.contactmanagement.tests.DeleteContactTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testContactNoLongerAppearsAfterRefresh">
+                  </a> <!-- testContactNoLongerAppearsAfterRefresh -->
+                  <span class="method-name">testContactNoLongerAppearsAfterRefresh</span>
+                  <em>
+(Verify contact stays deleted after refresh)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testDeleteConfirmation">
+                  </a> <!-- testDeleteConfirmation -->
+                  <span class="method-name">testDeleteConfirmation</span>
+                  <em>
+(Check delete confirmation)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testDeleteContact">
+                  </a> <!-- testDeleteContact -->
+                  <span class="method-name">testDeleteContact</span>
+                  <em>
+(Delete the contact)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+        </div> <!-- panel Surefire_suite -->
+        <div panel-name="test-xml-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Surefire suite&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Surefire test&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.contactmanagement.tests.ContactTest&quot;/&gt;
+      &lt;class name=&quot;com.contactmanagement.tests.DeleteContactTest&quot;/&gt;
+      &lt;class name=&quot;com.contactmanagement.tests.EditContactTest&quot;/&gt;
+      &lt;class name=&quot;com.contactmanagement.tests.LoginTest&quot;/&gt;
+      &lt;class name=&quot;com.contactmanagement.tests.NavigationTest&quot;/&gt;
+      &lt;class name=&quot;com.contactmanagement.tests.SignUpTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Surefire test --&gt;
+&lt;/suite&gt; &lt;!-- Surefire suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Surefire test (6 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Surefire_suite');
+function tableData_Surefire_suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(23);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'testEmptyFields')
+data.setCell(0, 2, 'com.contactmanagement.tests.LoginTest')
+data.setCell(0, 3, 40951);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'testValidationDuringEdit')
+data.setCell(1, 2, 'com.contactmanagement.tests.EditContactTest')
+data.setCell(1, 3, 14452);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'testInvalidEmailFormat')
+data.setCell(2, 2, 'com.contactmanagement.tests.LoginTest')
+data.setCell(2, 3, 10677);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'testWithInvalidEmailFormat')
+data.setCell(3, 2, 'com.contactmanagement.tests.SignUpTest')
+data.setCell(3, 3, 6458);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'testWithBlankFields')
+data.setCell(4, 2, 'com.contactmanagement.tests.SignUpTest')
+data.setCell(4, 3, 6419);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'testWithAlreadyRegisteredEmail')
+data.setCell(5, 2, 'com.contactmanagement.tests.SignUpTest')
+data.setCell(5, 3, 6354);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'testAddContactWithRequiredFields')
+data.setCell(6, 2, 'com.contactmanagement.tests.ContactTest')
+data.setCell(6, 3, 6151);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'testEditContactPhoneNumber')
+data.setCell(7, 2, 'com.contactmanagement.tests.EditContactTest')
+data.setCell(7, 3, 5839);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'testAddDuplicateContact')
+data.setCell(8, 2, 'com.contactmanagement.tests.ContactTest')
+data.setCell(8, 3, 5531);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'testAddContactWithMissingRequiredFields')
+data.setCell(9, 2, 'com.contactmanagement.tests.ContactTest')
+data.setCell(9, 3, 4543);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'testPhoneFieldNumericValidation')
+data.setCell(10, 2, 'com.contactmanagement.tests.ContactTest')
+data.setCell(10, 3, 4370);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'testContactNoLongerAppearsAfterRefresh')
+data.setCell(11, 2, 'com.contactmanagement.tests.DeleteContactTest')
+data.setCell(11, 3, 4282);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'testDeleteContact')
+data.setCell(12, 2, 'com.contactmanagement.tests.DeleteContactTest')
+data.setCell(12, 3, 3350);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'testDeleteConfirmation')
+data.setCell(13, 2, 'com.contactmanagement.tests.DeleteContactTest')
+data.setCell(13, 3, 3302);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'testSignupWithValidDetails')
+data.setCell(14, 2, 'com.contactmanagement.tests.SignUpTest')
+data.setCell(14, 3, 3246);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'testLogout')
+data.setCell(15, 2, 'com.contactmanagement.tests.NavigationTest')
+data.setCell(15, 3, 2978);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'testSessionCookiesCleared')
+data.setCell(16, 2, 'com.contactmanagement.tests.NavigationTest')
+data.setCell(16, 3, 2655);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'testLoginStateOnRefresh')
+data.setCell(17, 2, 'com.contactmanagement.tests.NavigationTest')
+data.setCell(17, 3, 2448);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'testCannotGoBackAfterLogout')
+data.setCell(18, 2, 'com.contactmanagement.tests.NavigationTest')
+data.setCell(18, 3, 2423);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'testValidLogin')
+data.setCell(19, 2, 'com.contactmanagement.tests.LoginTest')
+data.setCell(19, 3, 2407);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'testInvalidPassword')
+data.setCell(20, 2, 'com.contactmanagement.tests.LoginTest')
+data.setCell(20, 3, 1162);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'testPasswordFieldMasksInput')
+data.setCell(21, 2, 'com.contactmanagement.tests.LoginTest')
+data.setCell(21, 3, 717);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'testDirectAccessWithoutLogin')
+data.setCell(22, 2, 'com.contactmanagement.tests.NavigationTest')
+data.setCell(22, 3, 610);
+window.suiteTableData['Surefire_suite']= { tableData: data, tableDiv: 'times-div-Surefire_suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 2 minutes</span>
+              <div id="times-div-Surefire_suite">
+              </div> <!-- times-div-Surefire_suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.contactmanagement.tests.ContactTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testAddContactWithRequiredFields(Nat, Raj23cd8, nataraj.guvi+testc3ed9@example.com, passworda25e8, 1990/08/01, 9874649461, Abc Apt1, ...)</span>
+                <span class="method-start">12906 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">19059 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">19357 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testAddContactWithMissingRequiredFields(missingfirstName, missinglastName, nataraj.guvi+test@gmail.com, Password1823, 1990/08/01, 9234567890...)</span>
+                <span class="method-start">21794 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">26338 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">26698 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testPhoneFieldNumericValidation(Nat, Raj, nataraj.guvi+test@gmail.com, Password1823, 1990/08/01, abcd987654, Abc Apt1, South East2, ...)</span>
+                <span class="method-start">28997 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">33367 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">33648 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testAddDuplicateContact(Nat, Raj7d3f7, nataraj.guvi+test80ea8@example.com, Password1823, 1990/08/01, 9870213267, Abc Apt1, S...)</span>
+                <span class="method-start">36015 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">41547 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.contactmanagement.tests.DeleteContactTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">41759 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testDeleteContact</span>
+                <span class="method-start">44416 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">47767 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">47943 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testDeleteConfirmation</span>
+                <span class="method-start">50229 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">53531 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">53675 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testContactNoLongerAppearsAfterRefresh</span>
+                <span class="method-start">56101 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">60384 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.contactmanagement.tests.EditContactTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">60592 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testEditContactPhoneNumber</span>
+                <span class="method-start">63276 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">69115 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">69308 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testValidationDuringEdit</span>
+                <span class="method-start">71636 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">86089 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.contactmanagement.tests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">86438 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testValidLogin(valid.email, valid.password, TRUE)</span>
+                <span class="method-start">88828 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">91235 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">91473 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testInvalidPassword(valid.email, wrong.password, FALSE)</span>
+                <span class="method-start">93840 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">95005 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">95341 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testEmptyFields(empty.email, empty.password, FALSE)</span>
+                <span class="method-start">97934 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">138886 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">139152 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testInvalidEmailFormat(invalid.email, valid.password, FALSE)</span>
+                <span class="method-start">141442 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">152119 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">152419 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testPasswordFieldMasksInput(valid.email, valid.password, TRUE)</span>
+                <span class="method-start">154829 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">155547 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.contactmanagement.tests.NavigationTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">155759 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testLogout</span>
+                <span class="method-start">158069 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">161047 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">161226 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testLoginStateOnRefresh</span>
+                <span class="method-start">164502 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">166950 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">167111 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testDirectAccessWithoutLogin</span>
+                <span class="method-start">169661 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">170271 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">170408 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testCannotGoBackAfterLogout</span>
+                <span class="method-start">172618 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">175042 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">175215 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSessionCookiesCleared</span>
+                <span class="method-start">177547 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">180202 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.contactmanagement.tests.SignUpTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">180432 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSignupWithValidDetails(Nat, Raj5a0a1, nataraj.guvi+test1e1b0@example.com, password236f6, 1990/08/01, 9874829914, Abc Apt1, ...)</span>
+                <span class="method-start">182777 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">186025 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">186245 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testWithAlreadyRegisteredEmail(Tom, Cruise, tom.cruise@example.com, Password1823, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New ...)</span>
+                <span class="method-start">188905 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">195259 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">195484 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testWithBlankFields(Tom, Cruise, blank.email, blank.password, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New York, NY,...)</span>
+                <span class="method-start">197892 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">204311 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">204529 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testWithInvalidEmailFormat(Tom, Cruise, invalid.emailformat, Password1823, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New Yor...)</span>
+                <span class="method-start">206742 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">213200 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

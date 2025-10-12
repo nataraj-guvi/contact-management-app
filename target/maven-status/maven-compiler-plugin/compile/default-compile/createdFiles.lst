@@ -1,0 +1,14 @@
+com\contactmanagement\listeners\TestListener.class
+com\contactmanagement\pages\SignUpPage.class
+com\contactmanagement\pages\AddContactPage.class
+com\contactmanagement\pages\EditContactPage.class
+com\contactmanagement\pages\ContactListPage.class
+com\contactmanagement\utils\ConfigReader.class
+com\contactmanagement\utils\WaitUtils.class
+com\contactmanagement\pages\BasePage.class
+com\contactmanagement\base\TestBase.class
+com\contactmanagement\listeners\TestExecutionLogger.class
+com\contactmanagement\reports\ExtentManager.class
+com\contactmanagement\utils\LoggerUtil.class
+com\contactmanagement\pages\DeleteContactPage.class
+com\contactmanagement\pages\LoginPage.class

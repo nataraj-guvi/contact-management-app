@@ -1,0 +1,1041 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="23" passed="23" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-13T00:14:08 IST" name="Surefire suite" finished-at="2025-10-13T00:17:42 IST" duration-ms="214431">
+    <groups>
+    </groups>
+    <test started-at="2025-10-13T00:14:08 IST" name="Surefire test" finished-at="2025-10-13T00:17:42 IST" duration-ms="214431">
+      <class name="com.contactmanagement.tests.NavigationTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.NavigationTest@3a0baae5]" started-at="2025-10-13T00:16:45 IST" name="setUp" finished-at="2025-10-13T00:16:47 IST" duration-ms="2310" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLogout()[pri:1, instance:com.contactmanagement.tests.NavigationTest@3a0baae5]" started-at="2025-10-13T00:16:47 IST" name="testLogout" description="Verify logout functionality" finished-at="2025-10-13T00:16:50 IST" duration-ms="2978" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.NavigationTest@3a0baae5]" started-at="2025-10-13T00:16:50 IST" name="tearDown" finished-at="2025-10-13T00:16:50 IST" duration-ms="179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.NavigationTest@3a0baae5]" started-at="2025-10-13T00:16:50 IST" name="setUp" finished-at="2025-10-13T00:16:53 IST" duration-ms="3276" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginStateOnRefresh()[pri:2, instance:com.contactmanagement.tests.NavigationTest@3a0baae5]" started-at="2025-10-13T00:16:53 IST" name="testLoginStateOnRefresh" description="Verify login state persistence on refresh" finished-at="2025-10-13T00:16:56 IST" duration-ms="2448" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginStateOnRefresh -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.NavigationTest@3a0baae5]" started-at="2025-10-13T00:16:56 IST" name="tearDown" finished-at="2025-10-13T00:16:56 IST" duration-ms="160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.NavigationTest@3a0baae5]" started-at="2025-10-13T00:16:56 IST" name="setUp" finished-at="2025-10-13T00:16:59 IST" duration-ms="2549" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDirectAccessWithoutLogin()[pri:3, instance:com.contactmanagement.tests.NavigationTest@3a0baae5]" started-at="2025-10-13T00:16:59 IST" name="testDirectAccessWithoutLogin" description="Verify direct access to contact list without login" finished-at="2025-10-13T00:16:59 IST" duration-ms="610" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDirectAccessWithoutLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.NavigationTest@3a0baae5]" started-at="2025-10-13T00:16:59 IST" name="tearDown" finished-at="2025-10-13T00:16:59 IST" duration-ms="137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.NavigationTest@3a0baae5]" started-at="2025-10-13T00:16:59 IST" name="setUp" finished-at="2025-10-13T00:17:02 IST" duration-ms="2210" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCannotGoBackAfterLogout()[pri:4, instance:com.contactmanagement.tests.NavigationTest@3a0baae5]" started-at="2025-10-13T00:17:02 IST" name="testCannotGoBackAfterLogout" description="Verify cannot go back to contact list after logout" finished-at="2025-10-13T00:17:04 IST" duration-ms="2423" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCannotGoBackAfterLogout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.NavigationTest@3a0baae5]" started-at="2025-10-13T00:17:04 IST" name="tearDown" finished-at="2025-10-13T00:17:04 IST" duration-ms="171" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.NavigationTest@3a0baae5]" started-at="2025-10-13T00:17:04 IST" name="setUp" finished-at="2025-10-13T00:17:07 IST" duration-ms="2332" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSessionCookiesCleared()[pri:5, instance:com.contactmanagement.tests.NavigationTest@3a0baae5]" started-at="2025-10-13T00:17:07 IST" name="testSessionCookiesCleared" description="Verify session cookies are cleared after logout" finished-at="2025-10-13T00:17:09 IST" duration-ms="2655" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSessionCookiesCleared -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.NavigationTest@3a0baae5]" started-at="2025-10-13T00:17:09 IST" name="tearDown" finished-at="2025-10-13T00:17:09 IST" duration-ms="172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.contactmanagement.tests.NavigationTest -->
+      <class name="com.contactmanagement.tests.LoginTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.LoginTest@79517588]" started-at="2025-10-13T00:15:35 IST" name="setUp" finished-at="2025-10-13T00:15:38 IST" duration-ms="2390" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidLogin(java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.contactmanagement.tests.LoginTest@79517588]" started-at="2025-10-13T00:15:38 IST" name="testValidLogin" description="Verify login with valid credentials" data-provider="validLoginData" finished-at="2025-10-13T00:15:40 IST" duration-ms="2407" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[valid.email]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[valid.password]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[TRUE]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.LoginTest@79517588]" started-at="2025-10-13T00:15:40 IST" name="tearDown" finished-at="2025-10-13T00:15:40 IST" duration-ms="157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.LoginTest@79517588]" started-at="2025-10-13T00:15:40 IST" name="setUp" finished-at="2025-10-13T00:15:43 IST" duration-ms="2367" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidPassword(java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.contactmanagement.tests.LoginTest@79517588]" started-at="2025-10-13T00:15:43 IST" name="testInvalidPassword" description="Verify login with incorrect password" data-provider="incorrectPasswordData" finished-at="2025-10-13T00:15:44 IST" duration-ms="1162" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[valid.email]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wrong.password]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[FALSE]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.LoginTest@79517588]" started-at="2025-10-13T00:15:44 IST" name="tearDown" finished-at="2025-10-13T00:15:44 IST" duration-ms="256" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.LoginTest@79517588]" started-at="2025-10-13T00:15:44 IST" name="setUp" finished-at="2025-10-13T00:15:47 IST" duration-ms="2593" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testEmptyFields(java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:com.contactmanagement.tests.LoginTest@79517588]" started-at="2025-10-13T00:15:47 IST" name="testEmptyFields" description="Verify login with empty fields" data-provider="EmptyFields" finished-at="2025-10-13T00:16:28 IST" duration-ms="40951" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[empty.email]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[empty.password]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[FALSE]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.LoginTest@79517588]" started-at="2025-10-13T00:16:28 IST" name="tearDown" finished-at="2025-10-13T00:16:28 IST" duration-ms="205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.LoginTest@79517588]" started-at="2025-10-13T00:16:28 IST" name="setUp" finished-at="2025-10-13T00:16:30 IST" duration-ms="2289" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidEmailFormat(java.lang.String,java.lang.String,java.lang.String)[pri:4, instance:com.contactmanagement.tests.LoginTest@79517588]" started-at="2025-10-13T00:16:30 IST" name="testInvalidEmailFormat" description="Verify login with invalid email format" data-provider="incorrectEmailData" finished-at="2025-10-13T00:16:41 IST" duration-ms="10677" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[invalid.email]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[valid.password]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[FALSE]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidEmailFormat -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.LoginTest@79517588]" started-at="2025-10-13T00:16:41 IST" name="tearDown" finished-at="2025-10-13T00:16:41 IST" duration-ms="241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.LoginTest@79517588]" started-at="2025-10-13T00:16:41 IST" name="setUp" finished-at="2025-10-13T00:16:44 IST" duration-ms="2410" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPasswordFieldMasksInput(java.lang.String,java.lang.String,java.lang.String)[pri:5, instance:com.contactmanagement.tests.LoginTest@79517588]" started-at="2025-10-13T00:16:44 IST" name="testPasswordFieldMasksInput" description="Verify password field masks input" data-provider="passwordFieldData" finished-at="2025-10-13T00:16:45 IST" duration-ms="717" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[valid.email]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[valid.password]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[TRUE]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPasswordFieldMasksInput -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.LoginTest@79517588]" started-at="2025-10-13T00:16:45 IST" name="tearDown" finished-at="2025-10-13T00:16:45 IST" duration-ms="211" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.contactmanagement.tests.LoginTest -->
+      <class name="com.contactmanagement.tests.SignUpTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.SignUpTest@7ac0e420]" started-at="2025-10-13T00:17:09 IST" name="setUp" finished-at="2025-10-13T00:17:12 IST" duration-ms="2345" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSignupWithValidDetails(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.contactmanagement.tests.SignUpTest@7ac0e420]" started-at="2025-10-13T00:17:12 IST" name="testSignupWithValidDetails" description="Signup contact with valid details - should succeed" data-provider="signupdata" finished-at="2025-10-13T00:17:15 IST" duration-ms="3246" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Nat]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Raj5a0a1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[nataraj.guvi+test1e1b0@example.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[password236f6]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[1990/08/01]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[9874829914]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Abc Apt1]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[South East2]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[MAA]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[TN]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[600033]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[INDIA]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSignupWithValidDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.SignUpTest@7ac0e420]" started-at="2025-10-13T00:17:15 IST" name="tearDown" finished-at="2025-10-13T00:17:15 IST" duration-ms="184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.SignUpTest@7ac0e420]" started-at="2025-10-13T00:17:15 IST" name="setUp" finished-at="2025-10-13T00:17:18 IST" duration-ms="2659" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testWithAlreadyRegisteredEmail(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.contactmanagement.tests.SignUpTest@7ac0e420]" started-at="2025-10-13T00:17:18 IST" name="testWithAlreadyRegisteredEmail" description="Signup with already registered email - should fail" data-provider="AlreadyRegisteredEmail" finished-at="2025-10-13T00:17:24 IST" duration-ms="6354" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Tom]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Cruise]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[tom.cruise@example.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Password1823]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[1990/08/01]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[9234567890]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[123 Main St]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Apt 4B]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[New York]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[NY]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[10001]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[USA]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWithAlreadyRegisteredEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.SignUpTest@7ac0e420]" started-at="2025-10-13T00:17:24 IST" name="tearDown" finished-at="2025-10-13T00:17:24 IST" duration-ms="183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.SignUpTest@7ac0e420]" started-at="2025-10-13T00:17:24 IST" name="setUp" finished-at="2025-10-13T00:17:27 IST" duration-ms="2407" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testWithBlankFields(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:com.contactmanagement.tests.SignUpTest@7ac0e420]" started-at="2025-10-13T00:17:27 IST" name="testWithBlankFields" description="Signup with empty email and password - should fail" data-provider="BlankFields" finished-at="2025-10-13T00:17:33 IST" duration-ms="6419" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Tom]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Cruise]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[blank.email]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[blank.password]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[1990/08/01]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[9234567890]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[123 Main St]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Apt 4B]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[New York]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[NY]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[10001]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[USA]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWithBlankFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.SignUpTest@7ac0e420]" started-at="2025-10-13T00:17:33 IST" name="tearDown" finished-at="2025-10-13T00:17:33 IST" duration-ms="179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.SignUpTest@7ac0e420]" started-at="2025-10-13T00:17:34 IST" name="setUp" finished-at="2025-10-13T00:17:36 IST" duration-ms="2212" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testWithInvalidEmailFormat(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:4, instance:com.contactmanagement.tests.SignUpTest@7ac0e420]" started-at="2025-10-13T00:17:36 IST" name="testWithInvalidEmailFormat" description="Signup with InvalidEmailFormat - should fail" data-provider="InvalidEmailFormat" finished-at="2025-10-13T00:17:42 IST" duration-ms="6458" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Tom]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Cruise]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[invalid.emailformat]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Password1823]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[1990/08/01]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[9234567890]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[123 Main St]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Apt 4B]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[New York]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[NY]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[10001]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[USA]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWithInvalidEmailFormat -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.SignUpTest@7ac0e420]" started-at="2025-10-13T00:17:42 IST" name="tearDown" finished-at="2025-10-13T00:17:42 IST" duration-ms="242" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.contactmanagement.tests.SignUpTest -->
+      <class name="com.contactmanagement.tests.ContactTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.ContactTest@6bca7e0d]" started-at="2025-10-13T00:14:09 IST" name="setUp" finished-at="2025-10-13T00:14:22 IST" duration-ms="12901" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAddContactWithRequiredFields(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.contactmanagement.tests.ContactTest@6bca7e0d]" started-at="2025-10-13T00:14:22 IST" name="testAddContactWithRequiredFields" description="Verify adding contact with required fields" data-provider="AddContactData" finished-at="2025-10-13T00:14:28 IST" duration-ms="6151" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Nat]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Raj23cd8]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[nataraj.guvi+testc3ed9@example.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[passworda25e8]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[1990/08/01]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[9874649461]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Abc Apt1]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[South East2]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[MAA]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[TN]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[600033]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[INDIA]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddContactWithRequiredFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.ContactTest@6bca7e0d]" started-at="2025-10-13T00:14:28 IST" name="tearDown" finished-at="2025-10-13T00:14:28 IST" duration-ms="200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.ContactTest@6bca7e0d]" started-at="2025-10-13T00:14:28 IST" name="setUp" finished-at="2025-10-13T00:14:31 IST" duration-ms="2437" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAddContactWithMissingRequiredFields(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:2, instance:com.contactmanagement.tests.ContactTest@6bca7e0d]" started-at="2025-10-13T00:14:31 IST" name="testAddContactWithMissingRequiredFields" description="Verify adding contact with missing required fields" data-provider="InvalidContactData" finished-at="2025-10-13T00:14:35 IST" duration-ms="4543" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[missingfirstName]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[missinglastName]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[nataraj.guvi+test@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Password1823]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[1990/08/01]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[9234567890]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Abc Apt1]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[South East2]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[MAA]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[TN]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[600033]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[INDIA]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddContactWithMissingRequiredFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.ContactTest@6bca7e0d]" started-at="2025-10-13T00:14:35 IST" name="tearDown" finished-at="2025-10-13T00:14:36 IST" duration-ms="269" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.ContactTest@6bca7e0d]" started-at="2025-10-13T00:14:36 IST" name="setUp" finished-at="2025-10-13T00:14:38 IST" duration-ms="2299" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPhoneFieldNumericValidation(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:com.contactmanagement.tests.ContactTest@6bca7e0d]" started-at="2025-10-13T00:14:38 IST" name="testPhoneFieldNumericValidation" description="Verify phone field accepts only numeric input" data-provider="PhoneNumberValidation" finished-at="2025-10-13T00:14:42 IST" duration-ms="4370" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Nat]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Raj]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[nataraj.guvi+test@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Password1823]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[1990/08/01]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[abcd987654]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Abc Apt1]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[South East2]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[MAA]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[TN]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[600033]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[INDIA]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPhoneFieldNumericValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.ContactTest@6bca7e0d]" started-at="2025-10-13T00:14:42 IST" name="tearDown" finished-at="2025-10-13T00:14:43 IST" duration-ms="173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.ContactTest@6bca7e0d]" started-at="2025-10-13T00:14:43 IST" name="setUp" finished-at="2025-10-13T00:14:45 IST" duration-ms="2367" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAddDuplicateContact(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:4, instance:com.contactmanagement.tests.ContactTest@6bca7e0d]" started-at="2025-10-13T00:14:45 IST" name="testAddDuplicateContact" description="Verify adding duplicate contact details" data-provider="duplicateContactData" finished-at="2025-10-13T00:14:51 IST" duration-ms="5531" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Nat]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Raj7d3f7]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[nataraj.guvi+test80ea8@example.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Password1823]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[1990/08/01]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[9870213267]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Abc Apt1]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[South East2]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[MAA]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[TN]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[600033]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[INDIA]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddDuplicateContact -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.ContactTest@6bca7e0d]" started-at="2025-10-13T00:14:51 IST" name="tearDown" finished-at="2025-10-13T00:14:51 IST" duration-ms="209" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.contactmanagement.tests.ContactTest -->
+      <class name="com.contactmanagement.tests.EditContactTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.EditContactTest@4eb386df]" started-at="2025-10-13T00:15:10 IST" name="setUp" finished-at="2025-10-13T00:15:12 IST" duration-ms="2683" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testEditContactPhoneNumber()[pri:1, instance:com.contactmanagement.tests.EditContactTest@4eb386df]" started-at="2025-10-13T00:15:12 IST" name="testEditContactPhoneNumber" description="Edit contact phone number with all fields" finished-at="2025-10-13T00:15:18 IST" duration-ms="5839" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEditContactPhoneNumber -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.EditContactTest@4eb386df]" started-at="2025-10-13T00:15:18 IST" name="tearDown" finished-at="2025-10-13T00:15:18 IST" duration-ms="191" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.EditContactTest@4eb386df]" started-at="2025-10-13T00:15:18 IST" name="setUp" finished-at="2025-10-13T00:15:21 IST" duration-ms="2328" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidationDuringEdit()[pri:2, instance:com.contactmanagement.tests.EditContactTest@4eb386df]" started-at="2025-10-13T00:15:21 IST" name="testValidationDuringEdit" description="Verify validation when removing last name during edit" finished-at="2025-10-13T00:15:35 IST" duration-ms="14452" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidationDuringEdit -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.EditContactTest@4eb386df]" started-at="2025-10-13T00:15:35 IST" name="tearDown" finished-at="2025-10-13T00:15:35 IST" duration-ms="268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.contactmanagement.tests.EditContactTest -->
+      <class name="com.contactmanagement.tests.DeleteContactTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.DeleteContactTest@2f1de2d6]" started-at="2025-10-13T00:14:51 IST" name="setUp" finished-at="2025-10-13T00:14:53 IST" duration-ms="2656" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDeleteContact()[pri:1, instance:com.contactmanagement.tests.DeleteContactTest@2f1de2d6]" started-at="2025-10-13T00:14:53 IST" name="testDeleteContact" description="Delete the contact" finished-at="2025-10-13T00:14:57 IST" duration-ms="3350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteContact -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.DeleteContactTest@2f1de2d6]" started-at="2025-10-13T00:14:57 IST" name="tearDown" finished-at="2025-10-13T00:14:57 IST" duration-ms="175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.DeleteContactTest@2f1de2d6]" started-at="2025-10-13T00:14:57 IST" name="setUp" finished-at="2025-10-13T00:14:59 IST" duration-ms="2286" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDeleteConfirmation()[pri:2, instance:com.contactmanagement.tests.DeleteContactTest@2f1de2d6]" started-at="2025-10-13T00:14:59 IST" name="testDeleteConfirmation" description="Check delete confirmation" finished-at="2025-10-13T00:15:03 IST" duration-ms="3302" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteConfirmation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.DeleteContactTest@2f1de2d6]" started-at="2025-10-13T00:15:03 IST" name="tearDown" finished-at="2025-10-13T00:15:03 IST" duration-ms="143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.contactmanagement.tests.DeleteContactTest@2f1de2d6]" started-at="2025-10-13T00:15:03 IST" name="setUp" finished-at="2025-10-13T00:15:05 IST" duration-ms="2426" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testContactNoLongerAppearsAfterRefresh()[pri:3, instance:com.contactmanagement.tests.DeleteContactTest@2f1de2d6]" started-at="2025-10-13T00:15:05 IST" name="testContactNoLongerAppearsAfterRefresh" description="Verify contact stays deleted after refresh" finished-at="2025-10-13T00:15:09 IST" duration-ms="4282" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testContactNoLongerAppearsAfterRefresh -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.contactmanagement.tests.DeleteContactTest@2f1de2d6]" started-at="2025-10-13T00:15:09 IST" name="tearDown" finished-at="2025-10-13T00:15:10 IST" duration-ms="206" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.contactmanagement.tests.DeleteContactTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

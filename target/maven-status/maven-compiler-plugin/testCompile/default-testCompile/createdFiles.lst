@@ -1,0 +1,8 @@
+com\contactmanagement\testdata\ExcelDataProvider.class
+com\contactmanagement\testdata\TestDataProvider.class
+com\contactmanagement\tests\NavigationTest.class
+com\contactmanagement\tests\SignUpTest.class
+com\contactmanagement\tests\DeleteContactTest.class
+com\contactmanagement\tests\EditContactTest.class
+com\contactmanagement\tests\ContactTest.class
+com\contactmanagement\tests\LoginTest.class

@@ -16685,3 +16685,835 @@ java.lang.AssertionError: Form submission failed - remained on edit page
 2025-10-12 17:22:51.673 [TestNG-tests-1] INFO  com.contactmanagement.listeners.TestExecutionLogger - Test Suite COMPLETED: Firefox Tests
 2025-10-12 17:22:51.673 [TestNG-tests-1] INFO  com.contactmanagement.listeners.TestExecutionLogger - Passed: 23, Failed: 0, Skipped: 0
 2025-10-12 17:22:51.673 [TestNG-tests-1] INFO  com.contactmanagement.listeners.TestExecutionLogger - Total execution time: 251771 ms
+2025-10-13 00:14:09.726 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: ContactTest
+2025-10-13 00:14:09.726 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: ContactTest
+2025-10-13 00:14:09.733 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:14:09.733 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:14:09.736 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:14:09.736 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:14:09.737 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:14:09.737 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:14:20.747 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:14:20.747 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:14:20.747 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:14:20.747 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:14:20.815 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:14:20.815 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:14:22.383 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:14:22.383 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:14:22.400 [main] INFO  com.contactmanagement.base.TestBase - Logging in to the application
+2025-10-13 00:14:22.400 [main] INFO  com.contactmanagement.base.TestBase - Logging in to the application
+2025-10-13 00:14:23.072 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+2025-10-13 00:14:23.072 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+2025-10-13 00:14:24.160 [main] INFO  com.contactmanagement.base.TestBase - Navigating to add contact page
+2025-10-13 00:14:24.160 [main] INFO  com.contactmanagement.base.TestBase - Navigating to add contact page
+2025-10-13 00:14:24.779 [main] INFO  com.contactmanagement.pages.BasePage - Navigated to Add Contact page
+2025-10-13 00:14:24.779 [main] INFO  com.contactmanagement.pages.BasePage - Navigated to Add Contact page
+2025-10-13 00:14:24.802 [main] INFO  com.contactmanagement.base.TestBase - Filling contact form with data from Excel: Nat Raj23cd8
+2025-10-13 00:14:24.802 [main] INFO  com.contactmanagement.base.TestBase - Filling contact form with data from Excel: Nat Raj23cd8
+2025-10-13 00:14:24.966 [main] INFO  com.contactmanagement.pages.BasePage - Entered first name: Nat
+2025-10-13 00:14:24.966 [main] INFO  com.contactmanagement.pages.BasePage - Entered first name: Nat
+2025-10-13 00:14:25.171 [main] INFO  com.contactmanagement.pages.BasePage - Entered last name: Raj23cd8
+2025-10-13 00:14:25.171 [main] INFO  com.contactmanagement.pages.BasePage - Entered last name: Raj23cd8
+2025-10-13 00:14:25.295 [main] INFO  com.contactmanagement.pages.BasePage - Entered birthdate: 1990/08/01
+2025-10-13 00:14:25.295 [main] INFO  com.contactmanagement.pages.BasePage - Entered birthdate: 1990/08/01
+2025-10-13 00:14:25.485 [main] INFO  com.contactmanagement.pages.BasePage - Entered email: nataraj.guvi+testc3ed9@example.com
+2025-10-13 00:14:25.485 [main] INFO  com.contactmanagement.pages.BasePage - Entered email: nataraj.guvi+testc3ed9@example.com
+2025-10-13 00:14:25.593 [main] INFO  com.contactmanagement.pages.BasePage - Entered phone: 9874649461
+2025-10-13 00:14:25.593 [main] INFO  com.contactmanagement.pages.BasePage - Entered phone: 9874649461
+2025-10-13 00:14:25.730 [main] INFO  com.contactmanagement.pages.BasePage - Entered street1: Abc Apt1
+2025-10-13 00:14:25.730 [main] INFO  com.contactmanagement.pages.BasePage - Entered street1: Abc Apt1
+2025-10-13 00:14:25.831 [main] INFO  com.contactmanagement.pages.BasePage - Entered street2: South East2
+2025-10-13 00:14:25.831 [main] INFO  com.contactmanagement.pages.BasePage - Entered street2: South East2
+2025-10-13 00:14:25.996 [main] INFO  com.contactmanagement.pages.BasePage - Entered city: MAA
+2025-10-13 00:14:25.996 [main] INFO  com.contactmanagement.pages.BasePage - Entered city: MAA
+2025-10-13 00:14:26.176 [main] INFO  com.contactmanagement.pages.BasePage - Entered state: TN
+2025-10-13 00:14:26.176 [main] INFO  com.contactmanagement.pages.BasePage - Entered state: TN
+2025-10-13 00:14:26.313 [main] INFO  com.contactmanagement.pages.BasePage - Entered postal code: 600033
+2025-10-13 00:14:26.313 [main] INFO  com.contactmanagement.pages.BasePage - Entered postal code: 600033
+2025-10-13 00:14:26.437 [main] INFO  com.contactmanagement.pages.BasePage - Entered country: INDIA
+2025-10-13 00:14:26.437 [main] INFO  com.contactmanagement.pages.BasePage - Entered country: INDIA
+2025-10-13 00:14:26.438 [main] INFO  com.contactmanagement.base.TestBase - All contact fields filled, clicking submit
+2025-10-13 00:14:26.438 [main] INFO  com.contactmanagement.base.TestBase - All contact fields filled, clicking submit
+2025-10-13 00:14:26.630 [main] INFO  com.contactmanagement.pages.BasePage - Clicked submit button
+2025-10-13 00:14:26.630 [main] INFO  com.contactmanagement.pages.BasePage - Clicked submit button
+2025-10-13 00:14:27.307 [main] INFO  com.contactmanagement.base.TestBase - Redirected to contact list page - URL check passed
+2025-10-13 00:14:27.307 [main] INFO  com.contactmanagement.base.TestBase - Redirected to contact list page - URL check passed
+2025-10-13 00:14:27.637 [main] INFO  com.contactmanagement.base.TestBase - Add contact with required fields test completed for: Nat Raj23cd8
+2025-10-13 00:14:27.637 [main] INFO  com.contactmanagement.base.TestBase - Add contact with required fields test completed for: Nat Raj23cd8
+2025-10-13 00:14:28.238 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:14:28.238 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:14:28.841 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: ContactTest
+2025-10-13 00:14:28.841 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: ContactTest
+2025-10-13 00:14:28.841 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:14:28.841 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:14:28.842 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:14:28.842 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:14:28.842 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:14:28.842 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:14:29.795 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:14:29.795 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:14:29.795 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:14:29.795 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:14:29.844 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:14:29.844 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:14:31.276 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:14:31.276 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:14:31.278 [main] INFO  com.contactmanagement.base.TestBase - Logging in to the application
+2025-10-13 00:14:31.278 [main] INFO  com.contactmanagement.base.TestBase - Logging in to the application
+2025-10-13 00:14:31.800 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+2025-10-13 00:14:31.800 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+2025-10-13 00:14:32.868 [main] INFO  com.contactmanagement.base.TestBase - Navigating to add contact page
+2025-10-13 00:14:32.868 [main] INFO  com.contactmanagement.base.TestBase - Navigating to add contact page
+2025-10-13 00:14:33.516 [main] INFO  com.contactmanagement.pages.BasePage - Navigated to Add Contact page
+2025-10-13 00:14:33.516 [main] INFO  com.contactmanagement.pages.BasePage - Navigated to Add Contact page
+2025-10-13 00:14:33.532 [main] INFO  com.contactmanagement.base.TestBase - Filling form with missing/invalid data from Excel - First: 'missingfirstName', Last: 'missinglastName', Email: 'nataraj.guvi+test@gmail.com'
+2025-10-13 00:14:33.532 [main] INFO  com.contactmanagement.base.TestBase - Filling form with missing/invalid data from Excel - First: 'missingfirstName', Last: 'missinglastName', Email: 'nataraj.guvi+test@gmail.com'
+2025-10-13 00:14:33.730 [main] INFO  com.contactmanagement.pages.BasePage - Entered first name: 
+2025-10-13 00:14:33.730 [main] INFO  com.contactmanagement.pages.BasePage - Entered first name: 
+2025-10-13 00:14:33.860 [main] INFO  com.contactmanagement.pages.BasePage - Entered last name: 
+2025-10-13 00:14:33.860 [main] INFO  com.contactmanagement.pages.BasePage - Entered last name: 
+2025-10-13 00:14:33.960 [main] INFO  com.contactmanagement.pages.BasePage - Entered birthdate: 1990/08/01
+2025-10-13 00:14:33.960 [main] INFO  com.contactmanagement.pages.BasePage - Entered birthdate: 1990/08/01
+2025-10-13 00:14:34.095 [main] INFO  com.contactmanagement.pages.BasePage - Entered email: nataraj.guvi+test@gmail.com
+2025-10-13 00:14:34.095 [main] INFO  com.contactmanagement.pages.BasePage - Entered email: nataraj.guvi+test@gmail.com
+2025-10-13 00:14:34.207 [main] INFO  com.contactmanagement.pages.BasePage - Entered phone: 9234567890
+2025-10-13 00:14:34.207 [main] INFO  com.contactmanagement.pages.BasePage - Entered phone: 9234567890
+2025-10-13 00:14:34.335 [main] INFO  com.contactmanagement.pages.BasePage - Entered street1: Abc Apt1
+2025-10-13 00:14:34.335 [main] INFO  com.contactmanagement.pages.BasePage - Entered street1: Abc Apt1
+2025-10-13 00:14:34.468 [main] INFO  com.contactmanagement.pages.BasePage - Entered street2: South East2
+2025-10-13 00:14:34.468 [main] INFO  com.contactmanagement.pages.BasePage - Entered street2: South East2
+2025-10-13 00:14:34.581 [main] INFO  com.contactmanagement.pages.BasePage - Entered city: MAA
+2025-10-13 00:14:34.581 [main] INFO  com.contactmanagement.pages.BasePage - Entered city: MAA
+2025-10-13 00:14:34.696 [main] INFO  com.contactmanagement.pages.BasePage - Entered state: TN
+2025-10-13 00:14:34.696 [main] INFO  com.contactmanagement.pages.BasePage - Entered state: TN
+2025-10-13 00:14:34.799 [main] INFO  com.contactmanagement.pages.BasePage - Entered postal code: 600033
+2025-10-13 00:14:34.799 [main] INFO  com.contactmanagement.pages.BasePage - Entered postal code: 600033
+2025-10-13 00:14:34.936 [main] INFO  com.contactmanagement.pages.BasePage - Entered country: INDIA
+2025-10-13 00:14:34.936 [main] INFO  com.contactmanagement.pages.BasePage - Entered country: INDIA
+2025-10-13 00:14:34.936 [main] INFO  com.contactmanagement.base.TestBase - Submitting form with missing required fields
+2025-10-13 00:14:34.936 [main] INFO  com.contactmanagement.base.TestBase - Submitting form with missing required fields
+2025-10-13 00:14:35.035 [main] INFO  com.contactmanagement.pages.BasePage - Clicked submit button
+2025-10-13 00:14:35.035 [main] INFO  com.contactmanagement.pages.BasePage - Clicked submit button
+2025-10-13 00:14:35.095 [main] INFO  com.contactmanagement.base.TestBase - Should remain on add contact page when required fields are missing
+2025-10-13 00:14:35.095 [main] INFO  com.contactmanagement.base.TestBase - Should remain on add contact page when required fields are missing
+2025-10-13 00:14:35.778 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:14:35.778 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:14:36.182 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: ContactTest
+2025-10-13 00:14:36.182 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: ContactTest
+2025-10-13 00:14:36.183 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:14:36.183 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:14:36.183 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:14:36.183 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:14:36.183 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:14:36.183 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:14:37.005 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:14:37.005 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:14:37.006 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:14:37.006 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:14:37.046 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:14:37.046 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:14:38.480 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:14:38.480 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:14:38.481 [main] INFO  com.contactmanagement.base.TestBase - Starting test: Phone field numeric validation with phone: abcd987654
+2025-10-13 00:14:38.481 [main] INFO  com.contactmanagement.base.TestBase - Starting test: Phone field numeric validation with phone: abcd987654
+2025-10-13 00:14:39.011 [main] INFO  com.contactmanagement.base.TestBase - Login completed
+2025-10-13 00:14:39.011 [main] INFO  com.contactmanagement.base.TestBase - Login completed
+2025-10-13 00:14:40.057 [main] INFO  com.contactmanagement.base.TestBase - Navigating to add contact page
+2025-10-13 00:14:40.057 [main] INFO  com.contactmanagement.base.TestBase - Navigating to add contact page
+2025-10-13 00:14:40.667 [main] INFO  com.contactmanagement.pages.BasePage - Navigated to Add Contact page
+2025-10-13 00:14:40.667 [main] INFO  com.contactmanagement.pages.BasePage - Navigated to Add Contact page
+2025-10-13 00:14:40.680 [main] INFO  com.contactmanagement.base.TestBase - Entering contact details with invalid phone number from Excel: abcd987654
+2025-10-13 00:14:40.680 [main] INFO  com.contactmanagement.base.TestBase - Entering contact details with invalid phone number from Excel: abcd987654
+2025-10-13 00:14:40.831 [main] INFO  com.contactmanagement.pages.BasePage - Entered first name: Nat
+2025-10-13 00:14:40.831 [main] INFO  com.contactmanagement.pages.BasePage - Entered first name: Nat
+2025-10-13 00:14:40.940 [main] INFO  com.contactmanagement.pages.BasePage - Entered last name: Raj
+2025-10-13 00:14:40.940 [main] INFO  com.contactmanagement.pages.BasePage - Entered last name: Raj
+2025-10-13 00:14:41.033 [main] INFO  com.contactmanagement.pages.BasePage - Entered birthdate: 1990/08/01
+2025-10-13 00:14:41.033 [main] INFO  com.contactmanagement.pages.BasePage - Entered birthdate: 1990/08/01
+2025-10-13 00:14:41.169 [main] INFO  com.contactmanagement.pages.BasePage - Entered email: nataraj.guvi+test@gmail.com
+2025-10-13 00:14:41.169 [main] INFO  com.contactmanagement.pages.BasePage - Entered email: nataraj.guvi+test@gmail.com
+2025-10-13 00:14:41.326 [main] INFO  com.contactmanagement.pages.BasePage - Entered phone: abcd987654
+2025-10-13 00:14:41.326 [main] INFO  com.contactmanagement.pages.BasePage - Entered phone: abcd987654
+2025-10-13 00:14:41.419 [main] INFO  com.contactmanagement.pages.BasePage - Entered street1: Abc Apt1
+2025-10-13 00:14:41.419 [main] INFO  com.contactmanagement.pages.BasePage - Entered street1: Abc Apt1
+2025-10-13 00:14:41.514 [main] INFO  com.contactmanagement.pages.BasePage - Entered street2: South East2
+2025-10-13 00:14:41.514 [main] INFO  com.contactmanagement.pages.BasePage - Entered street2: South East2
+2025-10-13 00:14:41.603 [main] INFO  com.contactmanagement.pages.BasePage - Entered city: MAA
+2025-10-13 00:14:41.603 [main] INFO  com.contactmanagement.pages.BasePage - Entered city: MAA
+2025-10-13 00:14:41.713 [main] INFO  com.contactmanagement.pages.BasePage - Entered state: TN
+2025-10-13 00:14:41.713 [main] INFO  com.contactmanagement.pages.BasePage - Entered state: TN
+2025-10-13 00:14:41.909 [main] INFO  com.contactmanagement.pages.BasePage - Entered postal code: 600033
+2025-10-13 00:14:41.909 [main] INFO  com.contactmanagement.pages.BasePage - Entered postal code: 600033
+2025-10-13 00:14:42.066 [main] INFO  com.contactmanagement.pages.BasePage - Entered country: INDIA
+2025-10-13 00:14:42.066 [main] INFO  com.contactmanagement.pages.BasePage - Entered country: INDIA
+2025-10-13 00:14:42.066 [main] INFO  com.contactmanagement.base.TestBase - Submitting form with Non-numeric phone number: abcd987654
+2025-10-13 00:14:42.066 [main] INFO  com.contactmanagement.base.TestBase - Submitting form with Non-numeric phone number: abcd987654
+2025-10-13 00:14:42.192 [main] INFO  com.contactmanagement.pages.BasePage - Clicked submit button
+2025-10-13 00:14:42.192 [main] INFO  com.contactmanagement.pages.BasePage - Clicked submit button
+2025-10-13 00:14:42.232 [main] INFO  com.contactmanagement.base.TestBase - Should remain on add contact page when required PhoneNumber fields are allowed for Numeric only
+2025-10-13 00:14:42.232 [main] INFO  com.contactmanagement.base.TestBase - Should remain on add contact page when required PhoneNumber fields are allowed for Numeric only
+2025-10-13 00:14:42.830 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:14:42.830 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:14:43.131 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: ContactTest
+2025-10-13 00:14:43.131 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: ContactTest
+2025-10-13 00:14:43.133 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:14:43.133 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:14:43.133 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:14:43.133 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:14:43.133 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:14:43.133 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:14:44.028 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:14:44.028 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:14:44.028 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:14:44.028 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:14:44.081 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:14:44.081 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:14:45.497 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:14:45.497 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:14:45.499 [main] INFO  com.contactmanagement.base.TestBase - Starting test: Add duplicate contact - Nat Raj7d3f7
+2025-10-13 00:14:45.499 [main] INFO  com.contactmanagement.base.TestBase - Starting test: Add duplicate contact - Nat Raj7d3f7
+2025-10-13 00:14:45.979 [main] INFO  com.contactmanagement.base.TestBase - Login completed
+2025-10-13 00:14:45.979 [main] INFO  com.contactmanagement.base.TestBase - Login completed
+2025-10-13 00:14:47.033 [main] INFO  com.contactmanagement.base.TestBase - Navigating to add contact page
+2025-10-13 00:14:47.033 [main] INFO  com.contactmanagement.base.TestBase - Navigating to add contact page
+2025-10-13 00:14:47.610 [main] INFO  com.contactmanagement.pages.BasePage - Navigated to Add Contact page
+2025-10-13 00:14:47.610 [main] INFO  com.contactmanagement.pages.BasePage - Navigated to Add Contact page
+2025-10-13 00:14:47.625 [main] INFO  com.contactmanagement.base.TestBase - Entering duplicate contact details from Excel: Nat Raj7d3f7
+2025-10-13 00:14:47.625 [main] INFO  com.contactmanagement.base.TestBase - Entering duplicate contact details from Excel: Nat Raj7d3f7
+2025-10-13 00:14:47.858 [main] INFO  com.contactmanagement.pages.BasePage - Entered first name: Nat
+2025-10-13 00:14:47.858 [main] INFO  com.contactmanagement.pages.BasePage - Entered first name: Nat
+2025-10-13 00:14:47.958 [main] INFO  com.contactmanagement.pages.BasePage - Entered last name: Raj7d3f7
+2025-10-13 00:14:47.958 [main] INFO  com.contactmanagement.pages.BasePage - Entered last name: Raj7d3f7
+2025-10-13 00:14:48.065 [main] INFO  com.contactmanagement.pages.BasePage - Entered birthdate: 1990/08/01
+2025-10-13 00:14:48.065 [main] INFO  com.contactmanagement.pages.BasePage - Entered birthdate: 1990/08/01
+2025-10-13 00:14:48.280 [main] INFO  com.contactmanagement.pages.BasePage - Entered email: nataraj.guvi+test80ea8@example.com
+2025-10-13 00:14:48.280 [main] INFO  com.contactmanagement.pages.BasePage - Entered email: nataraj.guvi+test80ea8@example.com
+2025-10-13 00:14:48.514 [main] INFO  com.contactmanagement.pages.BasePage - Entered phone: 9870213267
+2025-10-13 00:14:48.514 [main] INFO  com.contactmanagement.pages.BasePage - Entered phone: 9870213267
+2025-10-13 00:14:48.649 [main] INFO  com.contactmanagement.pages.BasePage - Entered street1: Abc Apt1
+2025-10-13 00:14:48.649 [main] INFO  com.contactmanagement.pages.BasePage - Entered street1: Abc Apt1
+2025-10-13 00:14:48.773 [main] INFO  com.contactmanagement.pages.BasePage - Entered street2: South East2
+2025-10-13 00:14:48.773 [main] INFO  com.contactmanagement.pages.BasePage - Entered street2: South East2
+2025-10-13 00:14:48.849 [main] INFO  com.contactmanagement.pages.BasePage - Entered city: MAA
+2025-10-13 00:14:48.849 [main] INFO  com.contactmanagement.pages.BasePage - Entered city: MAA
+2025-10-13 00:14:48.933 [main] INFO  com.contactmanagement.pages.BasePage - Entered state: TN
+2025-10-13 00:14:48.933 [main] INFO  com.contactmanagement.pages.BasePage - Entered state: TN
+2025-10-13 00:14:49.129 [main] INFO  com.contactmanagement.pages.BasePage - Entered postal code: 600033
+2025-10-13 00:14:49.129 [main] INFO  com.contactmanagement.pages.BasePage - Entered postal code: 600033
+2025-10-13 00:14:49.314 [main] INFO  com.contactmanagement.pages.BasePage - Entered country: INDIA
+2025-10-13 00:14:49.314 [main] INFO  com.contactmanagement.pages.BasePage - Entered country: INDIA
+2025-10-13 00:14:49.314 [main] INFO  com.contactmanagement.base.TestBase - Submitting duplicate contact: Nat Raj7d3f7
+2025-10-13 00:14:49.314 [main] INFO  com.contactmanagement.base.TestBase - Submitting duplicate contact: Nat Raj7d3f7
+2025-10-13 00:14:49.490 [main] INFO  com.contactmanagement.pages.BasePage - Clicked submit button
+2025-10-13 00:14:49.490 [main] INFO  com.contactmanagement.pages.BasePage - Clicked submit button
+2025-10-13 00:14:50.467 [main] INFO  com.contactmanagement.base.TestBase - Add contact list after duplicate contact fields test completed for: Nat Raj7d3f7
+2025-10-13 00:14:50.467 [main] INFO  com.contactmanagement.base.TestBase - Add contact list after duplicate contact fields test completed for: Nat Raj7d3f7
+2025-10-13 00:14:51.012 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:14:51.012 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:14:51.012 [main] INFO  com.contactmanagement.base.TestBase - Add duplicate contact test completed for: Nat Raj7d3f7
+2025-10-13 00:14:51.012 [main] INFO  com.contactmanagement.base.TestBase - Add duplicate contact test completed for: Nat Raj7d3f7
+2025-10-13 00:14:51.244 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: DeleteContactTest
+2025-10-13 00:14:51.244 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: DeleteContactTest
+2025-10-13 00:14:51.245 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:14:51.245 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:14:51.246 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:14:51.246 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:14:51.246 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:14:51.246 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:14:52.052 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:14:52.052 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:14:52.053 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:14:52.053 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:14:52.090 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:14:52.090 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:14:53.897 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:14:53.897 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:14:53.900 [main] INFO  com.contactmanagement.base.TestBase - Starting delete contact from the list
+2025-10-13 00:14:53.900 [main] INFO  com.contactmanagement.base.TestBase - Starting delete contact from the list
+2025-10-13 00:14:54.321 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+2025-10-13 00:14:54.321 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+2025-10-13 00:14:55.353 [main] INFO  com.contactmanagement.base.TestBase - Waiting for contact list page to load
+2025-10-13 00:14:55.353 [main] INFO  com.contactmanagement.base.TestBase - Waiting for contact list page to load
+2025-10-13 00:14:55.386 [main] INFO  com.contactmanagement.base.TestBase - Contacts count before deletion: 36
+2025-10-13 00:14:55.386 [main] INFO  com.contactmanagement.base.TestBase - Contacts count before deletion: 36
+2025-10-13 00:14:55.387 [main] INFO  com.contactmanagement.base.TestBase - Deleting first contact
+2025-10-13 00:14:55.387 [main] INFO  com.contactmanagement.base.TestBase - Deleting first contact
+2025-10-13 00:14:55.955 [main] INFO  com.contactmanagement.pages.BasePage - Deleted first contact in the list
+2025-10-13 00:14:55.955 [main] INFO  com.contactmanagement.pages.BasePage - Deleted first contact in the list
+2025-10-13 00:14:56.087 [main] INFO  com.contactmanagement.base.TestBase - Waiting for confirmation alert
+2025-10-13 00:14:56.087 [main] INFO  com.contactmanagement.base.TestBase - Waiting for confirmation alert
+2025-10-13 00:14:56.093 [main] INFO  com.contactmanagement.base.TestBase - Alert text: Are you sure you want to delete this contact?
+2025-10-13 00:14:56.093 [main] INFO  com.contactmanagement.base.TestBase - Alert text: Are you sure you want to delete this contact?
+2025-10-13 00:14:56.100 [main] INFO  com.contactmanagement.base.TestBase - Alert accepted
+2025-10-13 00:14:56.100 [main] INFO  com.contactmanagement.base.TestBase - Alert accepted
+2025-10-13 00:14:57.200 [main] INFO  com.contactmanagement.base.TestBase - Contacts count after deletion: 35
+2025-10-13 00:14:57.200 [main] INFO  com.contactmanagement.base.TestBase - Contacts count after deletion: 35
+2025-10-13 00:14:57.201 [main] INFO  com.contactmanagement.base.TestBase - Delete contact test passed
+2025-10-13 00:14:57.201 [main] INFO  com.contactmanagement.base.TestBase - Delete contact test passed
+2025-10-13 00:14:57.427 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: DeleteContactTest
+2025-10-13 00:14:57.427 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: DeleteContactTest
+2025-10-13 00:14:57.429 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:14:57.429 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:14:57.429 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:14:57.429 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:14:57.429 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:14:57.429 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:14:58.243 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:14:58.243 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:14:58.243 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:14:58.243 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:14:58.281 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:14:58.281 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:14:59.712 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:14:59.712 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:14:59.713 [main] INFO  com.contactmanagement.base.TestBase - Starting delete confirmation test
+2025-10-13 00:14:59.713 [main] INFO  com.contactmanagement.base.TestBase - Starting delete confirmation test
+2025-10-13 00:15:00.250 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+2025-10-13 00:15:00.250 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+2025-10-13 00:15:01.352 [main] INFO  com.contactmanagement.base.TestBase - Contacts count before test: 35
+2025-10-13 00:15:01.352 [main] INFO  com.contactmanagement.base.TestBase - Contacts count before test: 35
+2025-10-13 00:15:01.375 [main] INFO  com.contactmanagement.base.TestBase - Original contact count: 35
+2025-10-13 00:15:01.375 [main] INFO  com.contactmanagement.base.TestBase - Original contact count: 35
+2025-10-13 00:15:01.376 [main] INFO  com.contactmanagement.base.TestBase - Initiating contact deletion
+2025-10-13 00:15:01.376 [main] INFO  com.contactmanagement.base.TestBase - Initiating contact deletion
+2025-10-13 00:15:01.952 [main] INFO  com.contactmanagement.pages.BasePage - Deleted first contact in the list
+2025-10-13 00:15:01.952 [main] INFO  com.contactmanagement.pages.BasePage - Deleted first contact in the list
+2025-10-13 00:15:02.089 [main] INFO  com.contactmanagement.base.TestBase - Waiting for confirmation dialog
+2025-10-13 00:15:02.089 [main] INFO  com.contactmanagement.base.TestBase - Waiting for confirmation dialog
+2025-10-13 00:15:02.092 [main] INFO  com.contactmanagement.base.TestBase - Confirmation dialog text: Are you sure you want to delete this contact?
+2025-10-13 00:15:02.092 [main] INFO  com.contactmanagement.base.TestBase - Confirmation dialog text: Are you sure you want to delete this contact?
+2025-10-13 00:15:02.095 [main] INFO  com.contactmanagement.base.TestBase - Delete operation canceled
+2025-10-13 00:15:02.095 [main] INFO  com.contactmanagement.base.TestBase - Delete operation canceled
+2025-10-13 00:15:02.990 [main] INFO  com.contactmanagement.base.TestBase - Contact count after cancel: 35
+2025-10-13 00:15:02.990 [main] INFO  com.contactmanagement.base.TestBase - Contact count after cancel: 35
+2025-10-13 00:15:02.990 [main] INFO  com.contactmanagement.base.TestBase - Delete confirmation test passed
+2025-10-13 00:15:02.990 [main] INFO  com.contactmanagement.base.TestBase - Delete confirmation test passed
+2025-10-13 00:15:02.991 [main] INFO  com.contactmanagement.base.TestBase - Delete confirmation test passed
+2025-10-13 00:15:02.991 [main] INFO  com.contactmanagement.base.TestBase - Delete confirmation test passed
+2025-10-13 00:15:02.998 [main] INFO  com.contactmanagement.base.TestBase - Final contact count: 35
+2025-10-13 00:15:02.998 [main] INFO  com.contactmanagement.base.TestBase - Final contact count: 35
+2025-10-13 00:15:03.158 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: DeleteContactTest
+2025-10-13 00:15:03.158 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: DeleteContactTest
+2025-10-13 00:15:03.159 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:15:03.159 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:15:03.159 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:15:03.159 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:15:03.159 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:15:03.159 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:15:04.133 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:15:04.133 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:15:04.133 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:15:04.133 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:15:04.178 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:15:04.178 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:15:05.583 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:15:05.583 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:15:05.584 [main] INFO  com.contactmanagement.base.TestBase - Starting test: Contact persistence after deletion and refresh
+2025-10-13 00:15:05.584 [main] INFO  com.contactmanagement.base.TestBase - Starting test: Contact persistence after deletion and refresh
+2025-10-13 00:15:06.182 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+2025-10-13 00:15:06.182 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+2025-10-13 00:15:07.371 [main] INFO  com.contactmanagement.base.TestBase - Loading contact list page
+2025-10-13 00:15:07.371 [main] INFO  com.contactmanagement.base.TestBase - Loading contact list page
+2025-10-13 00:15:07.407 [main] INFO  com.contactmanagement.base.TestBase - First contact name: 
+2025-10-13 00:15:07.407 [main] INFO  com.contactmanagement.base.TestBase - First contact name: 
+2025-10-13 00:15:07.421 [main] INFO  com.contactmanagement.base.TestBase - Contact count before deletion: 35
+2025-10-13 00:15:07.421 [main] INFO  com.contactmanagement.base.TestBase - Contact count before deletion: 35
+2025-10-13 00:15:07.423 [main] INFO  com.contactmanagement.base.TestBase - Deleting contact: 
+2025-10-13 00:15:07.423 [main] INFO  com.contactmanagement.base.TestBase - Deleting contact: 
+2025-10-13 00:15:08.073 [main] INFO  com.contactmanagement.pages.BasePage - Deleted first contact in the list
+2025-10-13 00:15:08.073 [main] INFO  com.contactmanagement.pages.BasePage - Deleted first contact in the list
+2025-10-13 00:15:08.256 [main] INFO  com.contactmanagement.base.TestBase - Waiting for delete confirmation alert
+2025-10-13 00:15:08.256 [main] INFO  com.contactmanagement.base.TestBase - Waiting for delete confirmation alert
+2025-10-13 00:15:08.264 [main] INFO  com.contactmanagement.base.TestBase - Delete confirmed
+2025-10-13 00:15:08.264 [main] INFO  com.contactmanagement.base.TestBase - Delete confirmed
+2025-10-13 00:15:08.264 [main] INFO  com.contactmanagement.base.TestBase - Returning to contact list
+2025-10-13 00:15:08.264 [main] INFO  com.contactmanagement.base.TestBase - Returning to contact list
+2025-10-13 00:15:09.835 [main] INFO  com.contactmanagement.base.TestBase - Contact count after refresh: 34
+2025-10-13 00:15:09.835 [main] INFO  com.contactmanagement.base.TestBase - Contact count after refresh: 34
+2025-10-13 00:15:09.836 [main] INFO  com.contactmanagement.base.TestBase - Contact still exists after deletion: true
+2025-10-13 00:15:09.836 [main] INFO  com.contactmanagement.base.TestBase - Contact still exists after deletion: true
+2025-10-13 00:15:09.838 [main] INFO  com.contactmanagement.base.TestBase - Contact '' successfully removed and stays deleted after refresh!
+2025-10-13 00:15:09.838 [main] INFO  com.contactmanagement.base.TestBase - Contact '' successfully removed and stays deleted after refresh!
+2025-10-13 00:15:10.077 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: EditContactTest
+2025-10-13 00:15:10.077 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: EditContactTest
+2025-10-13 00:15:10.079 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:15:10.079 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:15:10.079 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:15:10.079 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:15:10.080 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:15:10.080 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:15:11.066 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:15:11.066 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:15:11.066 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:15:11.066 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:15:11.112 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:15:11.112 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:15:12.758 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:15:12.758 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:15:12.760 [main] INFO  com.contactmanagement.pages.BasePage - Starting Phone Number Update Test
+2025-10-13 00:15:12.760 [main] INFO  com.contactmanagement.pages.BasePage - Starting Phone Number Update Test
+2025-10-13 00:15:13.330 [main] INFO  com.contactmanagement.pages.BasePage - Login completed successfully
+2025-10-13 00:15:13.330 [main] INFO  com.contactmanagement.pages.BasePage - Login completed successfully
+2025-10-13 00:15:14.557 [main] INFO  com.contactmanagement.pages.BasePage - Loading contact list page
+2025-10-13 00:15:14.557 [main] INFO  com.contactmanagement.pages.BasePage - Loading contact list page
+2025-10-13 00:15:14.584 [main] INFO  com.contactmanagement.pages.BasePage - Found 34 contact(s) in the list
+2025-10-13 00:15:14.584 [main] INFO  com.contactmanagement.pages.BasePage - Found 34 contact(s) in the list
+2025-10-13 00:15:14.648 [main] INFO  com.contactmanagement.pages.BasePage - Target contact: '' | Current phone: '9870213267'
+2025-10-13 00:15:14.648 [main] INFO  com.contactmanagement.pages.BasePage - Target contact: '' | Current phone: '9870213267'
+2025-10-13 00:15:14.648 [main] INFO  com.contactmanagement.pages.BasePage - Clicking on contact to edit
+2025-10-13 00:15:14.648 [main] INFO  com.contactmanagement.pages.BasePage - Clicking on contact to edit
+2025-10-13 00:15:15.276 [main] INFO  com.contactmanagement.pages.BasePage - Clicked on first contact
+2025-10-13 00:15:15.276 [main] INFO  com.contactmanagement.pages.BasePage - Clicked on first contact
+2025-10-13 00:15:16.050 [main] INFO  com.contactmanagement.pages.BasePage - Edit page loaded successfully
+2025-10-13 00:15:16.050 [main] INFO  com.contactmanagement.pages.BasePage - Edit page loaded successfully
+2025-10-13 00:15:16.117 [main] INFO  com.contactmanagement.pages.BasePage - Edit page validation passed
+2025-10-13 00:15:16.117 [main] INFO  com.contactmanagement.pages.BasePage - Edit page validation passed
+2025-10-13 00:15:16.118 [main] INFO  com.contactmanagement.pages.BasePage - Validating phone field accessibility
+2025-10-13 00:15:16.118 [main] INFO  com.contactmanagement.pages.BasePage - Validating phone field accessibility
+2025-10-13 00:15:16.176 [main] DEBUG com.contactmanagement.pages.BasePage - Retrieved phone value: ''
+2025-10-13 00:15:16.176 [main] DEBUG com.contactmanagement.pages.BasePage - Retrieved phone value: ''
+2025-10-13 00:15:16.177 [main] INFO  com.contactmanagement.pages.BasePage - Current phone value in edit field: ''
+2025-10-13 00:15:16.177 [main] INFO  com.contactmanagement.pages.BasePage - Current phone value in edit field: ''
+2025-10-13 00:15:16.177 [main] INFO  com.contactmanagement.pages.BasePage - Generated new phone number: '9874716177'
+2025-10-13 00:15:16.177 [main] INFO  com.contactmanagement.pages.BasePage - Generated new phone number: '9874716177'
+2025-10-13 00:15:16.177 [main] INFO  com.contactmanagement.pages.BasePage - Clearing existing phone number...
+2025-10-13 00:15:16.177 [main] INFO  com.contactmanagement.pages.BasePage - Clearing existing phone number...
+2025-10-13 00:15:16.276 [main] INFO  com.contactmanagement.pages.BasePage - Cleared phone field
+2025-10-13 00:15:16.276 [main] INFO  com.contactmanagement.pages.BasePage - Cleared phone field
+2025-10-13 00:15:16.310 [main] DEBUG com.contactmanagement.pages.BasePage - Retrieved phone value: '9870213267'
+2025-10-13 00:15:16.310 [main] DEBUG com.contactmanagement.pages.BasePage - Retrieved phone value: '9870213267'
+2025-10-13 00:15:16.310 [main] DEBUG com.contactmanagement.pages.BasePage - Phone field value after clearing: '9870213267'
+2025-10-13 00:15:16.310 [main] DEBUG com.contactmanagement.pages.BasePage - Phone field value after clearing: '9870213267'
+2025-10-13 00:15:16.310 [main] INFO  com.contactmanagement.pages.BasePage - Entering new phone number: '9874716177'
+2025-10-13 00:15:16.310 [main] INFO  com.contactmanagement.pages.BasePage - Entering new phone number: '9874716177'
+2025-10-13 00:15:16.506 [main] INFO  com.contactmanagement.pages.BasePage - Updated phone to: 9874716177
+2025-10-13 00:15:16.506 [main] INFO  com.contactmanagement.pages.BasePage - Updated phone to: 9874716177
+2025-10-13 00:15:16.534 [main] DEBUG com.contactmanagement.pages.BasePage - Retrieved phone value: '9874716177'
+2025-10-13 00:15:16.534 [main] DEBUG com.contactmanagement.pages.BasePage - Retrieved phone value: '9874716177'
+2025-10-13 00:15:16.534 [main] DEBUG com.contactmanagement.pages.BasePage - Phone value after entering: '9874716177'
+2025-10-13 00:15:16.534 [main] DEBUG com.contactmanagement.pages.BasePage - Phone value after entering: '9874716177'
+2025-10-13 00:15:16.534 [main] INFO  com.contactmanagement.pages.BasePage - Phone number successfully entered in field
+2025-10-13 00:15:16.534 [main] INFO  com.contactmanagement.pages.BasePage - Phone number successfully entered in field
+2025-10-13 00:15:16.534 [main] INFO  com.contactmanagement.pages.BasePage - Submitting contact update form
+2025-10-13 00:15:16.534 [main] INFO  com.contactmanagement.pages.BasePage - Submitting contact update form
+2025-10-13 00:15:17.476 [main] INFO  com.contactmanagement.pages.BasePage - Form submitted and redirected successfully
+2025-10-13 00:15:17.476 [main] INFO  com.contactmanagement.pages.BasePage - Form submitted and redirected successfully
+2025-10-13 00:15:17.485 [main] INFO  com.contactmanagement.pages.BasePage - Redirected to contact details page, navigating back to list
+2025-10-13 00:15:17.485 [main] INFO  com.contactmanagement.pages.BasePage - Redirected to contact details page, navigating back to list
+2025-10-13 00:15:18.227 [main] INFO  com.contactmanagement.pages.BasePage - Verifying phone number update in contact list
+2025-10-13 00:15:18.227 [main] INFO  com.contactmanagement.pages.BasePage - Verifying phone number update in contact list
+2025-10-13 00:15:18.559 [main] INFO  com.contactmanagement.pages.BasePage - Phone number in contact list after update: '9874716177'
+2025-10-13 00:15:18.559 [main] INFO  com.contactmanagement.pages.BasePage - Phone number in contact list after update: '9874716177'
+2025-10-13 00:15:18.560 [main] INFO  com.contactmanagement.pages.BasePage - Phone Number Update Test PASSED
+2025-10-13 00:15:18.560 [main] INFO  com.contactmanagement.pages.BasePage - Phone Number Update Test PASSED
+2025-10-13 00:15:18.560 [main] INFO  com.contactmanagement.pages.BasePage - Successfully updated phone from '9870213267' to '9874716177'
+2025-10-13 00:15:18.560 [main] INFO  com.contactmanagement.pages.BasePage - Successfully updated phone from '9870213267' to '9874716177'
+2025-10-13 00:15:18.791 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: EditContactTest
+2025-10-13 00:15:18.791 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: EditContactTest
+2025-10-13 00:15:18.793 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:15:18.793 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:15:18.793 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:15:18.793 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:15:18.793 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:15:18.793 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:15:19.634 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:15:19.634 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:15:19.634 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:15:19.634 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:15:19.687 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:15:19.687 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:15:21.118 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:15:21.118 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:15:21.120 [main] INFO  com.contactmanagement.pages.BasePage - Starting validation during edit test
+2025-10-13 00:15:21.120 [main] INFO  com.contactmanagement.pages.BasePage - Starting validation during edit test
+2025-10-13 00:15:21.589 [main] INFO  com.contactmanagement.pages.BasePage - Login completed successfully
+2025-10-13 00:15:21.589 [main] INFO  com.contactmanagement.pages.BasePage - Login completed successfully
+2025-10-13 00:15:22.645 [main] INFO  com.contactmanagement.pages.BasePage - Loading contact list page
+2025-10-13 00:15:22.645 [main] INFO  com.contactmanagement.pages.BasePage - Loading contact list page
+2025-10-13 00:15:22.667 [main] INFO  com.contactmanagement.pages.BasePage - Clicking on contact to edit
+2025-10-13 00:15:22.667 [main] INFO  com.contactmanagement.pages.BasePage - Clicking on contact to edit
+2025-10-13 00:15:23.211 [main] INFO  com.contactmanagement.pages.BasePage - Clicked on first contact
+2025-10-13 00:15:23.211 [main] INFO  com.contactmanagement.pages.BasePage - Clicked on first contact
+2025-10-13 00:15:28.836 [main] INFO  com.contactmanagement.pages.BasePage - Edit page loaded successfully
+2025-10-13 00:15:28.836 [main] INFO  com.contactmanagement.pages.BasePage - Edit page loaded successfully
+2025-10-13 00:15:28.907 [main] INFO  com.contactmanagement.pages.BasePage - Edit page validation passed
+2025-10-13 00:15:28.907 [main] INFO  com.contactmanagement.pages.BasePage - Edit page validation passed
+2025-10-13 00:15:28.925 [main] INFO  com.contactmanagement.pages.BasePage - Original last name: Raj7d3f7
+2025-10-13 00:15:28.925 [main] INFO  com.contactmanagement.pages.BasePage - Original last name: Raj7d3f7
+2025-10-13 00:15:28.926 [main] INFO  com.contactmanagement.pages.BasePage - Clearing last name field to trigger validation
+2025-10-13 00:15:28.926 [main] INFO  com.contactmanagement.pages.BasePage - Clearing last name field to trigger validation
+2025-10-13 00:15:28.974 [main] INFO  com.contactmanagement.pages.BasePage - Last name after clearing: ''
+2025-10-13 00:15:28.974 [main] INFO  com.contactmanagement.pages.BasePage - Last name after clearing: ''
+2025-10-13 00:15:28.975 [main] INFO  com.contactmanagement.pages.BasePage - Submitting contact update form
+2025-10-13 00:15:28.975 [main] INFO  com.contactmanagement.pages.BasePage - Submitting contact update form
+2025-10-13 00:15:29.095 [main] INFO  com.contactmanagement.pages.BasePage - Clicking the Cancel Button
+2025-10-13 00:15:29.095 [main] INFO  com.contactmanagement.pages.BasePage - Clicking the Cancel Button
+2025-10-13 00:15:29.768 [main] INFO  com.contactmanagement.pages.BasePage - Clicking the Cancel Button
+2025-10-13 00:15:29.768 [main] INFO  com.contactmanagement.pages.BasePage - Clicking the Cancel Button
+2025-10-13 00:15:29.778 [main] INFO  com.contactmanagement.pages.BasePage - Form submitted and redirected successfully
+2025-10-13 00:15:29.778 [main] INFO  com.contactmanagement.pages.BasePage - Form submitted and redirected successfully
+2025-10-13 00:15:34.785 [main] INFO  com.contactmanagement.pages.BasePage - Contact name after cancel: 
+2025-10-13 00:15:34.785 [main] INFO  com.contactmanagement.pages.BasePage - Contact name after cancel: 
+2025-10-13 00:15:34.786 [main] INFO  com.contactmanagement.pages.BasePage - Verifying and Contact name should remain unchanged after failed edit
+2025-10-13 00:15:34.786 [main] INFO  com.contactmanagement.pages.BasePage - Verifying and Contact name should remain unchanged after failed edit
+2025-10-13 00:15:34.786 [main] INFO  com.contactmanagement.pages.BasePage - Validation test passed - Changes were not saved
+2025-10-13 00:15:34.786 [main] INFO  com.contactmanagement.pages.BasePage - Validation test passed - Changes were not saved
+2025-10-13 00:15:35.555 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:15:35.555 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:15:35.923 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: LoginTest
+2025-10-13 00:15:35.923 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: LoginTest
+2025-10-13 00:15:35.924 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:15:35.924 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:15:35.924 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:15:35.924 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:15:35.924 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:15:35.924 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:15:36.875 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:15:36.875 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:15:36.875 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:15:36.875 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:15:36.909 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:15:36.909 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:15:38.311 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:15:38.311 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:15:38.314 [main] INFO  com.contactmanagement.base.TestBase - Starting valid login test with data provider keys: valid.email, valid.password
+2025-10-13 00:15:38.314 [main] INFO  com.contactmanagement.base.TestBase - Starting valid login test with data provider keys: valid.email, valid.password
+2025-10-13 00:15:38.316 [main] INFO  com.contactmanagement.base.TestBase - Testing with - Email: nataraj.guvi+test@gmail.com, Password: 12345678, Expected Success: true
+2025-10-13 00:15:38.316 [main] INFO  com.contactmanagement.base.TestBase - Testing with - Email: nataraj.guvi+test@gmail.com, Password: 12345678, Expected Success: true
+2025-10-13 00:15:38.317 [main] INFO  com.contactmanagement.base.TestBase - Attempting login
+2025-10-13 00:15:38.317 [main] INFO  com.contactmanagement.base.TestBase - Attempting login
+2025-10-13 00:15:38.784 [main] INFO  com.contactmanagement.base.TestBase - Should be redirected to contact list after successful login
+2025-10-13 00:15:38.784 [main] INFO  com.contactmanagement.base.TestBase - Should be redirected to contact list after successful login
+2025-10-13 00:15:40.056 [main] INFO  com.contactmanagement.base.TestBase - Valid login test passed
+2025-10-13 00:15:40.056 [main] INFO  com.contactmanagement.base.TestBase - Valid login test passed
+2025-10-13 00:15:40.684 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:15:40.684 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:15:40.957 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: LoginTest
+2025-10-13 00:15:40.957 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: LoginTest
+2025-10-13 00:15:40.958 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:15:40.958 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:15:40.958 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:15:40.958 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:15:40.958 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:15:40.958 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:15:41.880 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:15:41.880 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:15:41.880 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:15:41.880 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:15:41.912 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:15:41.912 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:15:43.322 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:15:43.322 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:15:43.324 [main] INFO  com.contactmanagement.base.TestBase - Starting incorrect password test
+2025-10-13 00:15:43.324 [main] INFO  com.contactmanagement.base.TestBase - Starting incorrect password test
+2025-10-13 00:15:43.325 [main] INFO  com.contactmanagement.base.TestBase - Attempting login with incorrect password
+2025-10-13 00:15:43.325 [main] INFO  com.contactmanagement.base.TestBase - Attempting login with incorrect password
+2025-10-13 00:15:43.871 [main] INFO  com.contactmanagement.base.TestBase - Waiting for error message to appear
+2025-10-13 00:15:43.871 [main] INFO  com.contactmanagement.base.TestBase - Waiting for error message to appear
+2025-10-13 00:15:44.479 [main] INFO  com.contactmanagement.base.TestBase - Displayed error message: Incorrect username or password
+2025-10-13 00:15:44.479 [main] INFO  com.contactmanagement.base.TestBase - Displayed error message: Incorrect username or password
+2025-10-13 00:15:44.479 [main] INFO  com.contactmanagement.base.TestBase - Incorrect password test passed
+2025-10-13 00:15:44.479 [main] INFO  com.contactmanagement.base.TestBase - Incorrect password test passed
+2025-10-13 00:15:44.824 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: LoginTest
+2025-10-13 00:15:44.824 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: LoginTest
+2025-10-13 00:15:44.825 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:15:44.825 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:15:44.826 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:15:44.826 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:15:44.826 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:15:44.826 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:15:45.829 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:15:45.829 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:15:45.830 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:15:45.830 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:15:45.862 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:15:45.862 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:15:47.417 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:15:47.417 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:15:47.417 [main] INFO  com.contactmanagement.base.TestBase - Starting empty fields login test
+2025-10-13 00:15:47.417 [main] INFO  com.contactmanagement.base.TestBase - Starting empty fields login test
+2025-10-13 00:15:47.784 [main] INFO  com.contactmanagement.base.TestBase - Clicking login without entering data
+2025-10-13 00:15:47.784 [main] INFO  com.contactmanagement.base.TestBase - Clicking login without entering data
+2025-10-13 00:16:28.327 [main] INFO  com.contactmanagement.base.TestBase - Email validation message: No HTML5 validation message
+2025-10-13 00:16:28.327 [main] INFO  com.contactmanagement.base.TestBase - Email validation message: No HTML5 validation message
+2025-10-13 00:16:28.328 [main] INFO  com.contactmanagement.base.TestBase - Password validation message: No HTML5 validation message
+2025-10-13 00:16:28.328 [main] INFO  com.contactmanagement.base.TestBase - Password validation message: No HTML5 validation message
+2025-10-13 00:16:28.361 [main] INFO  com.contactmanagement.base.TestBase - Empty fields login test passed
+2025-10-13 00:16:28.361 [main] INFO  com.contactmanagement.base.TestBase - Empty fields login test passed
+2025-10-13 00:16:28.635 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: LoginTest
+2025-10-13 00:16:28.635 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: LoginTest
+2025-10-13 00:16:28.637 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:16:28.637 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:16:28.638 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:16:28.638 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:16:28.638 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:16:28.638 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:16:29.380 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:16:29.380 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:16:29.380 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:16:29.380 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:16:29.425 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:16:29.425 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:16:30.924 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:16:30.924 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:16:30.926 [main] INFO  com.contactmanagement.base.TestBase - Starting invalid email format test
+2025-10-13 00:16:30.926 [main] INFO  com.contactmanagement.base.TestBase - Starting invalid email format test
+2025-10-13 00:16:30.927 [main] INFO  com.contactmanagement.base.TestBase - Testing with invalid email format: user.com
+2025-10-13 00:16:30.927 [main] INFO  com.contactmanagement.base.TestBase - Testing with invalid email format: user.com
+2025-10-13 00:16:41.548 [main] INFO  com.contactmanagement.base.TestBase - Email validation message: No HTML5 validation message
+2025-10-13 00:16:41.548 [main] INFO  com.contactmanagement.base.TestBase - Email validation message: No HTML5 validation message
+2025-10-13 00:16:41.548 [main] INFO  com.contactmanagement.base.TestBase - Is email format valid: true
+2025-10-13 00:16:41.548 [main] INFO  com.contactmanagement.base.TestBase - Is email format valid: true
+2025-10-13 00:16:41.582 [main] INFO  com.contactmanagement.base.TestBase - Invalid email format test passed
+2025-10-13 00:16:41.582 [main] INFO  com.contactmanagement.base.TestBase - Invalid email format test passed
+2025-10-13 00:16:41.902 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: LoginTest
+2025-10-13 00:16:41.902 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: LoginTest
+2025-10-13 00:16:41.903 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:16:41.903 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:16:41.903 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:16:41.903 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:16:41.903 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:16:41.903 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:16:42.785 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:16:42.785 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:16:42.785 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:16:42.785 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:16:42.829 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:16:42.829 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:16:44.312 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:16:44.312 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:16:44.312 [main] INFO  com.contactmanagement.base.TestBase - Starting password field masking test
+2025-10-13 00:16:44.312 [main] INFO  com.contactmanagement.base.TestBase - Starting password field masking test
+2025-10-13 00:16:44.978 [main] INFO  com.contactmanagement.base.TestBase - Password field type: password
+2025-10-13 00:16:44.978 [main] INFO  com.contactmanagement.base.TestBase - Password field type: password
+2025-10-13 00:16:44.994 [main] INFO  com.contactmanagement.base.TestBase - Stored value in password field: 12345678
+2025-10-13 00:16:44.994 [main] INFO  com.contactmanagement.base.TestBase - Stored value in password field: 12345678
+2025-10-13 00:16:45.022 [main] INFO  com.contactmanagement.base.TestBase - Text content of password field: 
+2025-10-13 00:16:45.022 [main] INFO  com.contactmanagement.base.TestBase - Text content of password field: 
+2025-10-13 00:16:45.023 [main] INFO  com.contactmanagement.base.TestBase - Password field masking test passed
+2025-10-13 00:16:45.023 [main] INFO  com.contactmanagement.base.TestBase - Password field masking test passed
+2025-10-13 00:16:45.244 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: NavigationTest
+2025-10-13 00:16:45.244 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: NavigationTest
+2025-10-13 00:16:45.246 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:16:45.246 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:16:45.247 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:16:45.247 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:16:45.247 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:16:45.247 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:16:46.064 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:16:46.064 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:16:46.065 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:16:46.065 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:16:46.116 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:16:46.116 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:16:47.551 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:16:47.551 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:16:47.553 [main] INFO  com.contactmanagement.base.TestBase - Starting logout functionality test
+2025-10-13 00:16:47.553 [main] INFO  com.contactmanagement.base.TestBase - Starting logout functionality test
+2025-10-13 00:16:48.052 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+2025-10-13 00:16:48.052 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+2025-10-13 00:16:49.112 [main] INFO  com.contactmanagement.base.TestBase - Initiating logout
+2025-10-13 00:16:49.112 [main] INFO  com.contactmanagement.base.TestBase - Initiating logout
+2025-10-13 00:16:49.733 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:16:49.733 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:16:50.481 [main] INFO  com.contactmanagement.base.TestBase - Logout test passed - redirected to login page
+2025-10-13 00:16:50.481 [main] INFO  com.contactmanagement.base.TestBase - Logout test passed - redirected to login page
+2025-10-13 00:16:50.710 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: NavigationTest
+2025-10-13 00:16:50.710 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: NavigationTest
+2025-10-13 00:16:50.711 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:16:50.711 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:16:50.711 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:16:50.711 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:16:50.711 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:16:50.711 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:16:51.646 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:16:51.646 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:16:51.646 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:16:51.646 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:16:51.696 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:16:51.696 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:16:53.985 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:16:53.985 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:16:53.986 [main] INFO  com.contactmanagement.base.TestBase - Starting login state persistence test
+2025-10-13 00:16:53.986 [main] INFO  com.contactmanagement.base.TestBase - Starting login state persistence test
+2025-10-13 00:16:54.390 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+2025-10-13 00:16:54.390 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+2025-10-13 00:16:55.493 [main] INFO  com.contactmanagement.base.TestBase - Performing page refresh
+2025-10-13 00:16:55.493 [main] INFO  com.contactmanagement.base.TestBase - Performing page refresh
+2025-10-13 00:16:56.416 [main] INFO  com.contactmanagement.base.TestBase - Login state persistence test passed
+2025-10-13 00:16:56.416 [main] INFO  com.contactmanagement.base.TestBase - Login state persistence test passed
+2025-10-13 00:16:56.594 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: NavigationTest
+2025-10-13 00:16:56.594 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: NavigationTest
+2025-10-13 00:16:56.595 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:16:56.595 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:16:56.596 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:16:56.596 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:16:56.596 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:16:56.596 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:16:57.493 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:16:57.493 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:16:57.493 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:16:57.493 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:16:57.528 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:16:57.528 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:16:59.143 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:16:59.143 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:16:59.144 [main] INFO  com.contactmanagement.base.TestBase - Starting direct access without login test
+2025-10-13 00:16:59.144 [main] INFO  com.contactmanagement.base.TestBase - Starting direct access without login test
+2025-10-13 00:16:59.747 [main] INFO  com.contactmanagement.base.TestBase - Current URL after direct access: https://thinking-tester-contact-list.herokuapp.com/contactList
+2025-10-13 00:16:59.747 [main] INFO  com.contactmanagement.base.TestBase - Current URL after direct access: https://thinking-tester-contact-list.herokuapp.com/contactList
+2025-10-13 00:16:59.748 [main] INFO  com.contactmanagement.base.TestBase - Direct access test passed - login required
+2025-10-13 00:16:59.748 [main] INFO  com.contactmanagement.base.TestBase - Direct access test passed - login required
+2025-10-13 00:16:59.891 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: NavigationTest
+2025-10-13 00:16:59.891 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: NavigationTest
+2025-10-13 00:16:59.893 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:16:59.893 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:16:59.893 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:16:59.893 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:16:59.893 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:16:59.893 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:17:00.710 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:17:00.710 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:17:00.712 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:17:00.712 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:17:00.746 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:17:00.746 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:17:02.099 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:17:02.099 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:17:02.101 [main] INFO  com.contactmanagement.base.TestBase - Starting back navigation after logout test
+2025-10-13 00:17:02.101 [main] INFO  com.contactmanagement.base.TestBase - Starting back navigation after logout test
+2025-10-13 00:17:02.646 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+2025-10-13 00:17:02.646 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+2025-10-13 00:17:04.474 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:17:04.474 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:17:04.474 [main] INFO  com.contactmanagement.base.TestBase - Logged out successfully
+2025-10-13 00:17:04.474 [main] INFO  com.contactmanagement.base.TestBase - Logged out successfully
+2025-10-13 00:17:04.474 [main] INFO  com.contactmanagement.base.TestBase - Attempting to navigate back
+2025-10-13 00:17:04.474 [main] INFO  com.contactmanagement.base.TestBase - Attempting to navigate back
+2025-10-13 00:17:04.509 [main] INFO  com.contactmanagement.base.TestBase - URL after back navigation: https://thinking-tester-contact-list.herokuapp.com/contactList
+2025-10-13 00:17:04.509 [main] INFO  com.contactmanagement.base.TestBase - URL after back navigation: https://thinking-tester-contact-list.herokuapp.com/contactList
+2025-10-13 00:17:04.509 [main] INFO  com.contactmanagement.base.TestBase - Back navigation test passed - access denied
+2025-10-13 00:17:04.509 [main] INFO  com.contactmanagement.base.TestBase - Back navigation test passed - access denied
+2025-10-13 00:17:04.699 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: NavigationTest
+2025-10-13 00:17:04.699 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: NavigationTest
+2025-10-13 00:17:04.700 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:17:04.700 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:17:04.701 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:17:04.701 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:17:04.701 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:17:04.701 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:17:05.544 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:17:05.544 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:17:05.544 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:17:05.544 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:17:05.581 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:17:05.581 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:17:07.030 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:17:07.030 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:17:07.031 [main] INFO  com.contactmanagement.base.TestBase - Starting session cookies test
+2025-10-13 00:17:07.031 [main] INFO  com.contactmanagement.base.TestBase - Starting session cookies test
+2025-10-13 00:17:07.625 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+2025-10-13 00:17:07.625 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+2025-10-13 00:17:08.700 [main] INFO  com.contactmanagement.base.TestBase - Cookies count before logout: 1
+2025-10-13 00:17:08.700 [main] INFO  com.contactmanagement.base.TestBase - Cookies count before logout: 1
+2025-10-13 00:17:09.645 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:17:09.645 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:17:09.659 [main] INFO  com.contactmanagement.base.TestBase - Cookies count after logout: 1
+2025-10-13 00:17:09.659 [main] INFO  com.contactmanagement.base.TestBase - Cookies count after logout: 1
+2025-10-13 00:17:09.660 [main] INFO  com.contactmanagement.base.TestBase - Session cookies verification completed
+2025-10-13 00:17:09.660 [main] INFO  com.contactmanagement.base.TestBase - Session cookies verification completed
+2025-10-13 00:17:09.916 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: SignUpTest
+2025-10-13 00:17:09.916 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: SignUpTest
+2025-10-13 00:17:09.917 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:17:09.917 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:17:09.917 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:17:09.917 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:17:09.917 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:17:09.917 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:17:10.767 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:17:10.767 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:17:10.767 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:17:10.767 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:17:10.814 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:17:10.814 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:17:12.260 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:17:12.260 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:17:12.262 [main] INFO  com.contactmanagement.tests.SignUpTest - Starting testSignUpWithValidInputs for user: Nat Raj5a0a1
+2025-10-13 00:17:12.264 [main] INFO  com.contactmanagement.tests.SignUpTest - Navigating to signup page
+2025-10-13 00:17:12.929 [main] INFO  com.contactmanagement.tests.SignUpTest - Filling signup form with provided data
+2025-10-13 00:17:13.575 [main] INFO  com.contactmanagement.tests.SignUpTest - Current URL after signup: https://thinking-tester-contact-list.herokuapp.com/addUser
+2025-10-13 00:17:14.653 [main] INFO  com.contactmanagement.tests.SignUpTest - Waiting for redirect to contact list
+2025-10-13 00:17:14.662 [main] INFO  com.contactmanagement.tests.SignUpTest - Initiating logout
+2025-10-13 00:17:15.288 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:17:15.288 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+2025-10-13 00:17:15.470 [main] INFO  com.contactmanagement.tests.SignUpTest - Signup and contact addition test completed successfully
+2025-10-13 00:17:15.728 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: SignUpTest
+2025-10-13 00:17:15.728 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: SignUpTest
+2025-10-13 00:17:15.729 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:17:15.729 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:17:15.730 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:17:15.730 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:17:15.730 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:17:15.730 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:17:16.930 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:17:16.930 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:17:16.930 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:17:16.930 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:17:16.965 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:17:16.965 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:17:18.387 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:17:18.387 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:17:18.389 [main] INFO  com.contactmanagement.tests.SignUpTest - Starting registration with already registered email data test
+2025-10-13 00:17:19.001 [main] INFO  com.contactmanagement.tests.SignUpTest - Navigated to signup page
+2025-10-13 00:17:19.002 [main] INFO  com.contactmanagement.tests.SignUpTest - Attempting signup with invalid data
+2025-10-13 00:17:19.680 [main] INFO  com.contactmanagement.tests.SignUpTest - Signup form submitted with invalid data
+2025-10-13 00:17:19.686 [main] INFO  com.contactmanagement.tests.SignUpTest - Current URL after invalid signup attempt: https://thinking-tester-contact-list.herokuapp.com/addUser
+2025-10-13 00:17:19.686 [main] INFO  com.contactmanagement.tests.SignUpTest - Registration correctly failed - not redirected to contact list
+2025-10-13 00:17:24.726 [main] INFO  com.contactmanagement.tests.SignUpTest - No error element found, which may be expected behavior
+2025-10-13 00:17:24.967 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: SignUpTest
+2025-10-13 00:17:24.967 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: SignUpTest
+2025-10-13 00:17:24.968 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:17:24.968 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:17:24.968 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:17:24.968 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:17:24.968 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:17:24.968 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:17:25.867 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:17:25.867 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:17:25.867 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:17:25.867 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:17:25.918 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:17:25.918 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:17:27.374 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:17:27.374 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:17:27.376 [main] INFO  com.contactmanagement.tests.SignUpTest - Starting registration with empty email and password test
+2025-10-13 00:17:28.039 [main] INFO  com.contactmanagement.tests.SignUpTest - Navigated to signup page
+2025-10-13 00:17:28.040 [main] INFO  com.contactmanagement.tests.SignUpTest - Attempting signup with empty email and password data
+2025-10-13 00:17:28.727 [main] INFO  com.contactmanagement.tests.SignUpTest - Signup form submitted with invalid data
+2025-10-13 00:17:28.732 [main] INFO  com.contactmanagement.tests.SignUpTest - Current URL after with empty email and password signup attempt: https://thinking-tester-contact-list.herokuapp.com/addUser
+2025-10-13 00:17:28.732 [main] INFO  com.contactmanagement.tests.SignUpTest - Registration correctly failed - not redirected to contact list
+2025-10-13 00:17:33.775 [main] INFO  com.contactmanagement.tests.SignUpTest - No error element found, which may be expected behavior
+2025-10-13 00:17:34.012 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: SignUpTest
+2025-10-13 00:17:34.012 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: SignUpTest
+2025-10-13 00:17:34.013 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:17:34.013 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+2025-10-13 00:17:34.013 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:17:34.013 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+2025-10-13 00:17:34.013 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:17:34.013 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+2025-10-13 00:17:34.763 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:17:34.763 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+2025-10-13 00:17:34.764 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:17:34.764 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+2025-10-13 00:17:34.818 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:17:34.818 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+2025-10-13 00:17:36.224 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:17:36.224 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+2025-10-13 00:17:36.226 [main] INFO  com.contactmanagement.tests.SignUpTest - Starting registration with InvalidEmailFormat test
+2025-10-13 00:17:36.900 [main] INFO  com.contactmanagement.tests.SignUpTest - Navigated to signup page
+2025-10-13 00:17:36.900 [main] INFO  com.contactmanagement.tests.SignUpTest - Attempting signup with InvalidEmailFormat data
+2025-10-13 00:17:37.616 [main] INFO  com.contactmanagement.tests.SignUpTest - Signup form submitted with InvalidEmailFormat data
+2025-10-13 00:17:37.624 [main] INFO  com.contactmanagement.tests.SignUpTest - Current URL after with InvalidEmailFormat signup attempt: https://thinking-tester-contact-list.herokuapp.com/addUser
+2025-10-13 00:17:37.625 [main] INFO  com.contactmanagement.tests.SignUpTest - Registration correctly failed - not redirected to contact list
+2025-10-13 00:17:42.657 [main] INFO  com.contactmanagement.tests.SignUpTest - No error element found, which may be expected behavior

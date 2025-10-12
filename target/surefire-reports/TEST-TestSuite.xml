@@ -1,0 +1,772 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="215.698" tests="23" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="webdriver.chrome.driver" value="C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\91986\eclipse-workspace\Project1\contact_list_app\target\test-classes;C:\Users\91986\eclipse-workspace\Project1\contact_list_app\target\classes;C:\WINDOWS\system32\config\systemprofile\.m2\repository\commons-io\commons-io\2.20.0\commons-io-2.20.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\poi\poi-ooxml\5.4.1\poi-ooxml-5.4.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\poi\poi-ooxml-lite\5.4.1\poi-ooxml-lite-5.4.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\xmlbeans\xmlbeans\5.3.0\xmlbeans-5.3.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\commons\commons-compress\1.27.1\commons-compress-1.27.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\poi\poi\5.4.1\poi-5.4.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\commons-codec\commons-codec\1.18.0\commons-codec-1.18.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\logging\log4j\log4j-core\2.25.1\log4j-core-2.25.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\mysql\mysql-connector-j\8.0.33\mysql-connector-j-8.0.33.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\google\protobuf\protobuf-java\3.21.9\protobuf-java-3.21.9.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.1\log4j-api-2.25.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\logging\log4j\log4j-web\2.25.1\log4j-web-2.25.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-java\4.33.0\selenium-java-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-api\4.33.0\selenium-api-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.33.0\selenium-chrome-driver-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.33.0\selenium-chromium-driver-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-json\4.33.0\selenium-json-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.33.0\selenium-manager-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v135\4.33.0\selenium-devtools-v135-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v136\4.33.0\selenium-devtools-v136-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.33.0\selenium-devtools-v137-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.33.0\selenium-edge-driver-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.33.0\selenium-firefox-driver-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-http\4.33.0\selenium-http-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.33.0\selenium-ie-driver-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.33.0\selenium-remote-driver-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\google\guava\guava\33.4.8-jre\guava-33.4.8-jre.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-api\1.50.0\opentelemetry-api-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-context\1.50.0\opentelemetry-context-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.50.0\opentelemetry-exporter-logging-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.50.0\opentelemetry-sdk-common-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.50.0\opentelemetry-sdk-extension-autoconfigure-spi-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.50.0\opentelemetry-sdk-extension-autoconfigure-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.50.0\opentelemetry-sdk-trace-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.50.0\opentelemetry-sdk-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.50.0\opentelemetry-sdk-metrics-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.50.0\opentelemetry-sdk-logs-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\net\bytebuddy\byte-buddy\1.17.5\byte-buddy-1.17.5.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-os\4.33.0\selenium-os-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.33.0\selenium-safari-driver-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-support\4.33.0\selenium-support-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\github\bonigarcia\webdrivermanager\6.2.0\webdrivermanager-6.2.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\google\code\gson\gson\2.13.1\gson-2.13.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\google\errorprone\error_prone_annotations\2.38.0\error_prone_annotations-2.38.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\github\docker-java\docker-java\3.5.3\docker-java-3.5.3.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\github\docker-java\docker-java-core\3.5.3\docker-java-core-3.5.3.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\github\docker-java\docker-java-api\3.5.3\docker-java-api-3.5.3.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.4\jackson-annotations-2.18.4.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.4\jackson-databind-2.18.4.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.4\jackson-core-2.18.4.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.5.3\docker-java-transport-httpclient5-3.5.3.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\github\docker-java\docker-java-transport\3.5.3\docker-java-transport-3.5.3.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\net\java\dev\jna\jna-platform\5.17.0\jna-platform-5.17.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\slf4j\slf4j-simple\2.0.16\slf4j-simple-2.0.16.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk21\bin"/>
+    <property name="sun.java.command" value="C:\Windows\Temp\surefire2545498809505553196\surefirebooter-20251013001405296_3.jar C:\Windows\Temp\surefire2545498809505553196 2025-10-13T00-14-03_005-jvmRun1 surefire-20251013001405296_1tmp surefire_0-20251013001405296_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="*Test"/>
+    <property name="surefire.test.class.path" value="C:\Users\91986\eclipse-workspace\Project1\contact_list_app\target\test-classes;C:\Users\91986\eclipse-workspace\Project1\contact_list_app\target\classes;C:\WINDOWS\system32\config\systemprofile\.m2\repository\commons-io\commons-io\2.20.0\commons-io-2.20.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\poi\poi-ooxml\5.4.1\poi-ooxml-5.4.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\poi\poi-ooxml-lite\5.4.1\poi-ooxml-lite-5.4.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\xmlbeans\xmlbeans\5.3.0\xmlbeans-5.3.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\commons\commons-compress\1.27.1\commons-compress-1.27.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\poi\poi\5.4.1\poi-5.4.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\commons-codec\commons-codec\1.18.0\commons-codec-1.18.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\logging\log4j\log4j-core\2.25.1\log4j-core-2.25.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\mysql\mysql-connector-j\8.0.33\mysql-connector-j-8.0.33.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\google\protobuf\protobuf-java\3.21.9\protobuf-java-3.21.9.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.1\log4j-api-2.25.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\logging\log4j\log4j-web\2.25.1\log4j-web-2.25.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-java\4.33.0\selenium-java-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-api\4.33.0\selenium-api-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.33.0\selenium-chrome-driver-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.33.0\selenium-chromium-driver-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-json\4.33.0\selenium-json-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.33.0\selenium-manager-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v135\4.33.0\selenium-devtools-v135-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v136\4.33.0\selenium-devtools-v136-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.33.0\selenium-devtools-v137-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.33.0\selenium-edge-driver-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.33.0\selenium-firefox-driver-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-http\4.33.0\selenium-http-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.33.0\selenium-ie-driver-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.33.0\selenium-remote-driver-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\google\guava\guava\33.4.8-jre\guava-33.4.8-jre.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-api\1.50.0\opentelemetry-api-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-context\1.50.0\opentelemetry-context-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.50.0\opentelemetry-exporter-logging-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.50.0\opentelemetry-sdk-common-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.50.0\opentelemetry-sdk-extension-autoconfigure-spi-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.50.0\opentelemetry-sdk-extension-autoconfigure-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.50.0\opentelemetry-sdk-trace-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.50.0\opentelemetry-sdk-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.50.0\opentelemetry-sdk-metrics-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.50.0\opentelemetry-sdk-logs-1.50.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\net\bytebuddy\byte-buddy\1.17.5\byte-buddy-1.17.5.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-os\4.33.0\selenium-os-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.33.0\selenium-safari-driver-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\seleniumhq\selenium\selenium-support\4.33.0\selenium-support-4.33.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\github\bonigarcia\webdrivermanager\6.2.0\webdrivermanager-6.2.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\google\code\gson\gson\2.13.1\gson-2.13.1.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\google\errorprone\error_prone_annotations\2.38.0\error_prone_annotations-2.38.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\github\docker-java\docker-java\3.5.3\docker-java-3.5.3.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\github\docker-java\docker-java-core\3.5.3\docker-java-core-3.5.3.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\github\docker-java\docker-java-api\3.5.3\docker-java-api-3.5.3.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.4\jackson-annotations-2.18.4.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.4\jackson-databind-2.18.4.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.4\jackson-core-2.18.4.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.5.3\docker-java-transport-httpclient5-3.5.3.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\github\docker-java\docker-java-transport\3.5.3\docker-java-transport-3.5.3.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\net\java\dev\jna\jna-platform\5.17.0\jna-platform-5.17.0.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\WINDOWS\system32\config\systemprofile\.m2\repository\org\slf4j\slf4j-simple\2.0.16\slf4j-simple-2.0.16.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\WINDOWS\system32\config\systemprofile"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk21"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\91986\eclipse-workspace\Project1\contact_list_app"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Windows\Temp\surefire2545498809505553196\surefirebooter-20251013001405296_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.8+12-LTS-250"/>
+    <property name="user.name" value="ZEBRONICS$"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\WINDOWS\system32\config\systemprofile\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\WINDOWS\TEMP\"/>
+    <property name="java.version" value="21.0.8"/>
+    <property name="user.dir" value="C:\Users\91986\eclipse-workspace\Project1\contact_list_app"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk21\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Java\jdk21\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\Administrator\AppData\Local\Microsoft\WindowsApps;C:\Recovery\OEM\Backup\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\WINDOWS\system32\config\systemprofile\AppData\Local\Microsoft\WindowsApps;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.8+12-LTS-250"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testAddContactWithRequiredFields[Nat, Raj23cd8, nataraj.guvi+testc3ed9@example.com, passworda25e8, 1990/08/01, 9874649461, Abc Apt1, South East2, MAA, TN, 600033, INDIA](1)" classname="com.contactmanagement.tests.ContactTest" time="6.147">
+    <system-out><![CDATA[ Loading Excel data for: testAddContactWithRequiredFields in class: ContactTest
+ Looking for sheet: AddContactData
+ Reading data from sheet with 10 rows
+Row 1: [Nat, Raj23cd8, nataraj.guvi+testc3ed9@example.com, passworda25e8, 1990/08/01, 9874649461, Abc Apt1, South East2, MAA, TN, 600033, INDIA]
+00:14:09.726 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: ContactTest
+00:14:09.733 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:14:09.736 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:14:09.737 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:14:20.747 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:14:20.747 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:14:20.815 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:14:22.383 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+00:14:22.400 [main] INFO  com.contactmanagement.base.TestBase - Logging in to the application
+00:14:23.072 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+00:14:24.160 [main] INFO  com.contactmanagement.base.TestBase - Navigating to add contact page
+00:14:24.779 [main] INFO  com.contactmanagement.pages.BasePage - Navigated to Add Contact page
+00:14:24.802 [main] INFO  com.contactmanagement.base.TestBase - Filling contact form with data from Excel: Nat Raj23cd8
+00:14:24.966 [main] INFO  com.contactmanagement.pages.BasePage - Entered first name: Nat
+00:14:25.171 [main] INFO  com.contactmanagement.pages.BasePage - Entered last name: Raj23cd8
+00:14:25.295 [main] INFO  com.contactmanagement.pages.BasePage - Entered birthdate: 1990/08/01
+00:14:25.485 [main] INFO  com.contactmanagement.pages.BasePage - Entered email: nataraj.guvi+testc3ed9@example.com
+00:14:25.593 [main] INFO  com.contactmanagement.pages.BasePage - Entered phone: 9874649461
+00:14:25.730 [main] INFO  com.contactmanagement.pages.BasePage - Entered street1: Abc Apt1
+00:14:25.831 [main] INFO  com.contactmanagement.pages.BasePage - Entered street2: South East2
+00:14:25.996 [main] INFO  com.contactmanagement.pages.BasePage - Entered city: MAA
+00:14:26.176 [main] INFO  com.contactmanagement.pages.BasePage - Entered state: TN
+00:14:26.313 [main] INFO  com.contactmanagement.pages.BasePage - Entered postal code: 600033
+00:14:26.437 [main] INFO  com.contactmanagement.pages.BasePage - Entered country: INDIA
+00:14:26.438 [main] INFO  com.contactmanagement.base.TestBase - All contact fields filled, clicking submit
+00:14:26.630 [main] INFO  com.contactmanagement.pages.BasePage - Clicked submit button
+00:14:27.307 [main] INFO  com.contactmanagement.base.TestBase - Redirected to contact list page - URL check passed
+00:14:27.637 [main] INFO  com.contactmanagement.base.TestBase - Add contact with required fields test completed for: Nat Raj23cd8
+00:14:28.238 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.online.Downloader - Downloading https://storage.googleapis.com/chrome-for-testing-public/141.0.7390.76/win64/chromedriver-win64.zip
+[main] INFO io.github.bonigarcia.wdm.online.Downloader - Extracting driver from compressed file chromedriver-win64.zip
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:14:20 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testAddContactWithMissingRequiredFields[missingfirstName, missinglastName, nataraj.guvi+test@gmail.com, Password1823, 1990/08/01, 9234567890, Abc Apt1, South East2, MAA, TN, 600033, INDIA](1)" classname="com.contactmanagement.tests.ContactTest" time="4.544">
+    <system-out><![CDATA[Browser closed successfully
+ Loading Excel data for: testAddContactWithMissingRequiredFields in class: ContactTest
+ Looking for sheet: InvalidContactData
+ Reading data from sheet with 10 rows
+Row 1: [missingfirstName, missinglastName, nataraj.guvi+test@gmail.com, Password1823, 1990/08/01, 9234567890, Abc Apt1, South East2, MAA, TN, 600033, INDIA]
+00:14:28.841 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: ContactTest
+00:14:28.841 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:14:28.842 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:14:28.842 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:14:29.795 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:14:29.795 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:14:29.844 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:14:31.276 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+00:14:31.278 [main] INFO  com.contactmanagement.base.TestBase - Logging in to the application
+00:14:31.800 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+00:14:32.868 [main] INFO  com.contactmanagement.base.TestBase - Navigating to add contact page
+00:14:33.516 [main] INFO  com.contactmanagement.pages.BasePage - Navigated to Add Contact page
+00:14:33.532 [main] INFO  com.contactmanagement.base.TestBase - Filling form with missing/invalid data from Excel - First: 'missingfirstName', Last: 'missinglastName', Email: 'nataraj.guvi+test@gmail.com'
+00:14:33.730 [main] INFO  com.contactmanagement.pages.BasePage - Entered first name: 
+00:14:33.860 [main] INFO  com.contactmanagement.pages.BasePage - Entered last name: 
+00:14:33.960 [main] INFO  com.contactmanagement.pages.BasePage - Entered birthdate: 1990/08/01
+00:14:34.095 [main] INFO  com.contactmanagement.pages.BasePage - Entered email: nataraj.guvi+test@gmail.com
+00:14:34.207 [main] INFO  com.contactmanagement.pages.BasePage - Entered phone: 9234567890
+00:14:34.335 [main] INFO  com.contactmanagement.pages.BasePage - Entered street1: Abc Apt1
+00:14:34.468 [main] INFO  com.contactmanagement.pages.BasePage - Entered street2: South East2
+00:14:34.581 [main] INFO  com.contactmanagement.pages.BasePage - Entered city: MAA
+00:14:34.696 [main] INFO  com.contactmanagement.pages.BasePage - Entered state: TN
+00:14:34.799 [main] INFO  com.contactmanagement.pages.BasePage - Entered postal code: 600033
+00:14:34.936 [main] INFO  com.contactmanagement.pages.BasePage - Entered country: INDIA
+00:14:34.936 [main] INFO  com.contactmanagement.base.TestBase - Submitting form with missing required fields
+00:14:35.035 [main] INFO  com.contactmanagement.pages.BasePage - Clicked submit button
+00:14:35.095 [main] INFO  com.contactmanagement.base.TestBase - Should remain on add contact page when required fields are missing
+00:14:35.778 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:14:29 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testPhoneFieldNumericValidation[Nat, Raj, nataraj.guvi+test@gmail.com, Password1823, 1990/08/01, abcd987654, Abc Apt1, South East2, MAA, TN, 600033, INDIA](1)" classname="com.contactmanagement.tests.ContactTest" time="4.369">
+    <system-out><![CDATA[Browser closed successfully
+ Loading Excel data for: testPhoneFieldNumericValidation in class: ContactTest
+ Looking for sheet: PhoneNumberValidation
+ Reading data from sheet with 10 rows
+Row 1: [Nat, Raj, nataraj.guvi+test@gmail.com, Password1823, 1990/08/01, abcd987654, Abc Apt1, South East2, MAA, TN, 600033, INDIA]
+00:14:36.182 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: ContactTest
+00:14:36.183 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:14:36.183 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:14:36.183 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:14:37.005 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:14:37.006 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:14:37.046 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:14:38.480 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+00:14:38.481 [main] INFO  com.contactmanagement.base.TestBase - Starting test: Phone field numeric validation with phone: abcd987654
+00:14:39.011 [main] INFO  com.contactmanagement.base.TestBase - Login completed
+00:14:40.057 [main] INFO  com.contactmanagement.base.TestBase - Navigating to add contact page
+00:14:40.667 [main] INFO  com.contactmanagement.pages.BasePage - Navigated to Add Contact page
+00:14:40.680 [main] INFO  com.contactmanagement.base.TestBase - Entering contact details with invalid phone number from Excel: abcd987654
+00:14:40.831 [main] INFO  com.contactmanagement.pages.BasePage - Entered first name: Nat
+00:14:40.940 [main] INFO  com.contactmanagement.pages.BasePage - Entered last name: Raj
+00:14:41.033 [main] INFO  com.contactmanagement.pages.BasePage - Entered birthdate: 1990/08/01
+00:14:41.169 [main] INFO  com.contactmanagement.pages.BasePage - Entered email: nataraj.guvi+test@gmail.com
+00:14:41.326 [main] INFO  com.contactmanagement.pages.BasePage - Entered phone: abcd987654
+00:14:41.419 [main] INFO  com.contactmanagement.pages.BasePage - Entered street1: Abc Apt1
+00:14:41.514 [main] INFO  com.contactmanagement.pages.BasePage - Entered street2: South East2
+00:14:41.603 [main] INFO  com.contactmanagement.pages.BasePage - Entered city: MAA
+00:14:41.713 [main] INFO  com.contactmanagement.pages.BasePage - Entered state: TN
+00:14:41.909 [main] INFO  com.contactmanagement.pages.BasePage - Entered postal code: 600033
+00:14:42.066 [main] INFO  com.contactmanagement.pages.BasePage - Entered country: INDIA
+00:14:42.066 [main] INFO  com.contactmanagement.base.TestBase - Submitting form with Non-numeric phone number: abcd987654
+00:14:42.192 [main] INFO  com.contactmanagement.pages.BasePage - Clicked submit button
+00:14:42.232 [main] INFO  com.contactmanagement.base.TestBase - Should remain on add contact page when required PhoneNumber fields are allowed for Numeric only
+00:14:42.830 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:14:37 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testAddDuplicateContact[Nat, Raj7d3f7, nataraj.guvi+test80ea8@example.com, Password1823, 1990/08/01, 9870213267, Abc Apt1, South East2, MAA, TN, 600033, INDIA](1)" classname="com.contactmanagement.tests.ContactTest" time="5.532">
+    <system-out><![CDATA[Browser closed successfully
+ Loading Excel data for: testAddDuplicateContact in class: ContactTest
+ Looking for sheet: DuplicateContact
+ Reading data from sheet with 10 rows
+Row 1: [Nat, Raj7d3f7, nataraj.guvi+test80ea8@example.com, Password1823, 1990/08/01, 9870213267, Abc Apt1, South East2, MAA, TN, 600033, INDIA]
+00:14:43.131 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: ContactTest
+00:14:43.133 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:14:43.133 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:14:43.133 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:14:44.028 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:14:44.028 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:14:44.081 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:14:45.497 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+00:14:45.499 [main] INFO  com.contactmanagement.base.TestBase - Starting test: Add duplicate contact - Nat Raj7d3f7
+00:14:45.979 [main] INFO  com.contactmanagement.base.TestBase - Login completed
+00:14:47.033 [main] INFO  com.contactmanagement.base.TestBase - Navigating to add contact page
+00:14:47.610 [main] INFO  com.contactmanagement.pages.BasePage - Navigated to Add Contact page
+00:14:47.625 [main] INFO  com.contactmanagement.base.TestBase - Entering duplicate contact details from Excel: Nat Raj7d3f7
+00:14:47.858 [main] INFO  com.contactmanagement.pages.BasePage - Entered first name: Nat
+00:14:47.958 [main] INFO  com.contactmanagement.pages.BasePage - Entered last name: Raj7d3f7
+00:14:48.065 [main] INFO  com.contactmanagement.pages.BasePage - Entered birthdate: 1990/08/01
+00:14:48.280 [main] INFO  com.contactmanagement.pages.BasePage - Entered email: nataraj.guvi+test80ea8@example.com
+00:14:48.514 [main] INFO  com.contactmanagement.pages.BasePage - Entered phone: 9870213267
+00:14:48.649 [main] INFO  com.contactmanagement.pages.BasePage - Entered street1: Abc Apt1
+00:14:48.773 [main] INFO  com.contactmanagement.pages.BasePage - Entered street2: South East2
+00:14:48.849 [main] INFO  com.contactmanagement.pages.BasePage - Entered city: MAA
+00:14:48.933 [main] INFO  com.contactmanagement.pages.BasePage - Entered state: TN
+00:14:49.129 [main] INFO  com.contactmanagement.pages.BasePage - Entered postal code: 600033
+00:14:49.314 [main] INFO  com.contactmanagement.pages.BasePage - Entered country: INDIA
+00:14:49.314 [main] INFO  com.contactmanagement.base.TestBase - Submitting duplicate contact: Nat Raj7d3f7
+00:14:49.490 [main] INFO  com.contactmanagement.pages.BasePage - Clicked submit button
+00:14:50.467 [main] INFO  com.contactmanagement.base.TestBase - Add contact list after duplicate contact fields test completed for: Nat Raj7d3f7
+00:14:51.012 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+00:14:51.012 [main] INFO  com.contactmanagement.base.TestBase - Add duplicate contact test completed for: Nat Raj7d3f7
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:14:44 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testDeleteContact" classname="com.contactmanagement.tests.DeleteContactTest" time="3.35">
+    <system-out><![CDATA[Browser closed successfully
+00:14:51.244 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: DeleteContactTest
+00:14:51.245 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:14:51.246 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:14:51.246 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:14:52.052 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:14:52.053 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:14:52.090 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:14:53.897 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+00:14:53.900 [main] INFO  com.contactmanagement.base.TestBase - Starting delete contact from the list
+00:14:54.321 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+00:14:55.353 [main] INFO  com.contactmanagement.base.TestBase - Waiting for contact list page to load
+00:14:55.386 [main] INFO  com.contactmanagement.base.TestBase - Contacts count before deletion: 36
+Contacts before: 36
+00:14:55.387 [main] INFO  com.contactmanagement.base.TestBase - Deleting first contact
+00:14:55.955 [main] INFO  com.contactmanagement.pages.BasePage - Deleted first contact in the list
+00:14:56.087 [main] INFO  com.contactmanagement.base.TestBase - Waiting for confirmation alert
+00:14:56.093 [main] INFO  com.contactmanagement.base.TestBase - Alert text: Are you sure you want to delete this contact?
+Alert text: Are you sure you want to delete this contact?
+00:14:56.100 [main] INFO  com.contactmanagement.base.TestBase - Alert accepted
+00:14:57.200 [main] INFO  com.contactmanagement.base.TestBase - Contacts count after deletion: 35
+Contacts after: 35
+00:14:57.201 [main] INFO  com.contactmanagement.base.TestBase - Delete contact test passed
+Delete test passed!
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:14:52 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testDeleteConfirmation" classname="com.contactmanagement.tests.DeleteContactTest" time="3.302">
+    <system-out><![CDATA[Browser closed successfully
+00:14:57.427 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: DeleteContactTest
+00:14:57.429 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:14:57.429 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:14:57.429 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:14:58.243 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:14:58.243 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:14:58.281 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:14:59.712 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+00:14:59.713 [main] INFO  com.contactmanagement.base.TestBase - Starting delete confirmation test
+00:15:00.250 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+00:15:01.352 [main] INFO  com.contactmanagement.base.TestBase - Contacts count before test: 35
+Contacts before: 35
+00:15:01.375 [main] INFO  com.contactmanagement.base.TestBase - Original contact count: 35
+Contacts originalCount: 35
+00:15:01.376 [main] INFO  com.contactmanagement.base.TestBase - Initiating contact deletion
+00:15:01.952 [main] INFO  com.contactmanagement.pages.BasePage - Deleted first contact in the list
+00:15:02.089 [main] INFO  com.contactmanagement.base.TestBase - Waiting for confirmation dialog
+00:15:02.092 [main] INFO  com.contactmanagement.base.TestBase - Confirmation dialog text: Are you sure you want to delete this contact?
+Confirmation: Are you sure you want to delete this contact?
+00:15:02.095 [main] INFO  com.contactmanagement.base.TestBase - Delete operation canceled
+Canceled delete
+ After Cancel Count35
+00:15:02.990 [main] INFO  com.contactmanagement.base.TestBase - Contact count after cancel: 35
+00:15:02.990 [main] INFO  com.contactmanagement.base.TestBase - Delete confirmation test passed
+00:15:02.991 [main] INFO  com.contactmanagement.base.TestBase - Delete confirmation test passed
+ Delete confirmation works correctly - Test Passed!
+00:15:02.998 [main] INFO  com.contactmanagement.base.TestBase - Final contact count: 35
+Contacts after: 35
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:14:58 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testContactNoLongerAppearsAfterRefresh" classname="com.contactmanagement.tests.DeleteContactTest" time="4.282">
+    <system-out><![CDATA[Browser closed successfully
+00:15:03.158 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: DeleteContactTest
+00:15:03.159 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:15:03.159 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:15:03.159 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:15:04.133 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:15:04.133 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:15:04.178 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:15:05.583 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+00:15:05.584 [main] INFO  com.contactmanagement.base.TestBase - Starting test: Contact persistence after deletion and refresh
+00:15:06.182 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+00:15:07.371 [main] INFO  com.contactmanagement.base.TestBase - Loading contact list page
+00:15:07.407 [main] INFO  com.contactmanagement.base.TestBase - First contact name: 
+00:15:07.421 [main] INFO  com.contactmanagement.base.TestBase - Contact count before deletion: 35
+Contact to delete: 
+Count before: 35
+00:15:07.423 [main] INFO  com.contactmanagement.base.TestBase - Deleting contact: 
+00:15:08.073 [main] INFO  com.contactmanagement.pages.BasePage - Deleted first contact in the list
+00:15:08.256 [main] INFO  com.contactmanagement.base.TestBase - Waiting for delete confirmation alert
+00:15:08.264 [main] INFO  com.contactmanagement.base.TestBase - Delete confirmed
+00:15:08.264 [main] INFO  com.contactmanagement.base.TestBase - Returning to contact list
+00:15:09.835 [main] INFO  com.contactmanagement.base.TestBase - Contact count after refresh: 34
+00:15:09.836 [main] INFO  com.contactmanagement.base.TestBase - Contact still exists after deletion: true
+Count after refresh: 34
+Contact still exists: true
+00:15:09.838 [main] INFO  com.contactmanagement.base.TestBase - Contact '' successfully removed and stays deleted after refresh!
+Contact '' successfully removed and stays deleted after refresh!
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:15:04 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testEditContactPhoneNumber" classname="com.contactmanagement.tests.EditContactTest" time="5.839">
+    <system-out><![CDATA[Browser closed successfully
+00:15:10.077 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: EditContactTest
+00:15:10.079 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:15:10.079 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:15:10.080 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:15:11.066 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:15:11.066 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:15:11.112 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:15:12.758 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+00:15:12.760 [main] INFO  com.contactmanagement.pages.BasePage - Starting Phone Number Update Test
+00:15:13.330 [main] INFO  com.contactmanagement.pages.BasePage - Login completed successfully
+00:15:14.557 [main] INFO  com.contactmanagement.pages.BasePage - Loading contact list page
+00:15:14.584 [main] INFO  com.contactmanagement.pages.BasePage - Found 34 contact(s) in the list
+00:15:14.648 [main] INFO  com.contactmanagement.pages.BasePage - Target contact: '' | Current phone: '9870213267'
+00:15:14.648 [main] INFO  com.contactmanagement.pages.BasePage - Clicking on contact to edit
+00:15:15.276 [main] INFO  com.contactmanagement.pages.BasePage - Clicked on first contact
+00:15:16.050 [main] INFO  com.contactmanagement.pages.BasePage - Edit page loaded successfully
+00:15:16.117 [main] INFO  com.contactmanagement.pages.BasePage - Edit page validation passed
+00:15:16.118 [main] INFO  com.contactmanagement.pages.BasePage - Validating phone field accessibility
+00:15:16.176 [main] DEBUG com.contactmanagement.pages.BasePage - Retrieved phone value: ''
+00:15:16.177 [main] INFO  com.contactmanagement.pages.BasePage - Current phone value in edit field: ''
+00:15:16.177 [main] INFO  com.contactmanagement.pages.BasePage - Generated new phone number: '9874716177'
+00:15:16.177 [main] INFO  com.contactmanagement.pages.BasePage - Clearing existing phone number...
+00:15:16.276 [main] INFO  com.contactmanagement.pages.BasePage - Cleared phone field
+00:15:16.310 [main] DEBUG com.contactmanagement.pages.BasePage - Retrieved phone value: '9870213267'
+00:15:16.310 [main] DEBUG com.contactmanagement.pages.BasePage - Phone field value after clearing: '9870213267'
+00:15:16.310 [main] INFO  com.contactmanagement.pages.BasePage - Entering new phone number: '9874716177'
+00:15:16.506 [main] INFO  com.contactmanagement.pages.BasePage - Updated phone to: 9874716177
+00:15:16.534 [main] DEBUG com.contactmanagement.pages.BasePage - Retrieved phone value: '9874716177'
+00:15:16.534 [main] DEBUG com.contactmanagement.pages.BasePage - Phone value after entering: '9874716177'
+00:15:16.534 [main] INFO  com.contactmanagement.pages.BasePage - Phone number successfully entered in field
+00:15:16.534 [main] INFO  com.contactmanagement.pages.BasePage - Submitting contact update form
+00:15:17.476 [main] INFO  com.contactmanagement.pages.BasePage - Form submitted and redirected successfully
+00:15:17.485 [main] INFO  com.contactmanagement.pages.BasePage - Redirected to contact details page, navigating back to list
+00:15:18.227 [main] INFO  com.contactmanagement.pages.BasePage - Verifying phone number update in contact list
+00:15:18.559 [main] INFO  com.contactmanagement.pages.BasePage - Phone number in contact list after update: '9874716177'
+00:15:18.560 [main] INFO  com.contactmanagement.pages.BasePage - Phone Number Update Test PASSED
+00:15:18.560 [main] INFO  com.contactmanagement.pages.BasePage - Successfully updated phone from '9870213267' to '9874716177'
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:15:11 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testValidationDuringEdit" classname="com.contactmanagement.tests.EditContactTest" time="14.453">
+    <system-out><![CDATA[Browser closed successfully
+00:15:18.791 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: EditContactTest
+00:15:18.793 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:15:18.793 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:15:18.793 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:15:19.634 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:15:19.634 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:15:19.687 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:15:21.118 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+00:15:21.120 [main] INFO  com.contactmanagement.pages.BasePage - Starting validation during edit test
+00:15:21.589 [main] INFO  com.contactmanagement.pages.BasePage - Login completed successfully
+00:15:22.645 [main] INFO  com.contactmanagement.pages.BasePage - Loading contact list page
+00:15:22.667 [main] INFO  com.contactmanagement.pages.BasePage - Clicking on contact to edit
+00:15:23.211 [main] INFO  com.contactmanagement.pages.BasePage - Clicked on first contact
+Testing validation for contact: 
+00:15:28.836 [main] INFO  com.contactmanagement.pages.BasePage - Edit page loaded successfully
+Is lastname field displayed: true
+00:15:28.907 [main] INFO  com.contactmanagement.pages.BasePage - Edit page validation passed
+Original last name: Raj7d3f7
+00:15:28.925 [main] INFO  com.contactmanagement.pages.BasePage - Original last name: Raj7d3f7
+00:15:28.926 [main] INFO  com.contactmanagement.pages.BasePage - Clearing last name field to trigger validation
+Last name after clearing: ''
+00:15:28.974 [main] INFO  com.contactmanagement.pages.BasePage - Last name after clearing: ''
+00:15:28.975 [main] INFO  com.contactmanagement.pages.BasePage - Submitting contact update form
+00:15:29.095 [main] INFO  com.contactmanagement.pages.BasePage - Clicking the Cancel Button
+00:15:29.768 [main] INFO  com.contactmanagement.pages.BasePage - Clicking the Cancel Button
+00:15:29.778 [main] INFO  com.contactmanagement.pages.BasePage - Form submitted and redirected successfully
+Contact name after cancel: 
+00:15:34.785 [main] INFO  com.contactmanagement.pages.BasePage - Contact name after cancel: 
+00:15:34.786 [main] INFO  com.contactmanagement.pages.BasePage - Verifying and Contact name should remain unchanged after failed edit
+00:15:34.786 [main] INFO  com.contactmanagement.pages.BasePage - Validation test passed - Changes were not saved
+ Validation test passed - Changes were not saved
+00:15:35.555 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:15:19 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testValidLogin[valid.email, valid.password, TRUE](1)" classname="com.contactmanagement.tests.LoginTest" time="2.407">
+    <system-out><![CDATA[Browser closed successfully
+ Loading Excel data for: testValidLogin in class: LoginTest
+ Looking for sheet: ValidLogin
+ Reading data from sheet with 1 rows
+Row 1: [valid.email, valid.password, TRUE]
+00:15:35.923 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: LoginTest
+00:15:35.924 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:15:35.924 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:15:35.924 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:15:36.875 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:15:36.875 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:15:36.909 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:15:38.311 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+00:15:38.314 [main] INFO  com.contactmanagement.base.TestBase - Starting valid login test with data provider keys: valid.email, valid.password
+Testing with - Email: nataraj.guvi+test@gmail.com, Password: 12345678, Expected Success: true
+00:15:38.316 [main] INFO  com.contactmanagement.base.TestBase - Testing with - Email: nataraj.guvi+test@gmail.com, Password: 12345678, Expected Success: true
+00:15:38.317 [main] INFO  com.contactmanagement.base.TestBase - Attempting login
+00:15:38.784 [main] INFO  com.contactmanagement.base.TestBase - Should be redirected to contact list after successful login
+00:15:40.056 [main] INFO  com.contactmanagement.base.TestBase - Valid login test passed
+00:15:40.684 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:15:36 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidPassword[valid.email, wrong.password, FALSE](1)" classname="com.contactmanagement.tests.LoginTest" time="1.163">
+    <system-out><![CDATA[Browser closed successfully
+ Loading Excel data for: testInvalidPassword in class: LoginTest
+ Looking for sheet: InvalidPassword
+ Reading data from sheet with 1 rows
+Row 1: [valid.email, wrong.password, FALSE]
+00:15:40.957 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: LoginTest
+00:15:40.958 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:15:40.958 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:15:40.958 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:15:41.880 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:15:41.880 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:15:41.912 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:15:43.322 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+00:15:43.324 [main] INFO  com.contactmanagement.base.TestBase - Starting incorrect password test
+00:15:43.325 [main] INFO  com.contactmanagement.base.TestBase - Attempting login with incorrect password
+Testing with - Email: nataraj.guvi+test@gmail.com, Password: wrong_password_456, Expected Success: true
+00:15:43.871 [main] INFO  com.contactmanagement.base.TestBase - Waiting for error message to appear
+00:15:44.479 [main] INFO  com.contactmanagement.base.TestBase - Displayed error message: Incorrect username or password
+Diplayed message: Incorrect username or password
+00:15:44.479 [main] INFO  com.contactmanagement.base.TestBase - Incorrect password test passed
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:15:41 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testEmptyFields[empty.email, empty.password, FALSE](1)" classname="com.contactmanagement.tests.LoginTest" time="40.951">
+    <system-out><![CDATA[Browser closed successfully
+ Loading Excel data for: testEmptyFields in class: LoginTest
+ Looking for sheet: EmptyFields
+ Reading data from sheet with 1 rows
+Row 1: [empty.email, empty.password, FALSE]
+00:15:44.824 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: LoginTest
+00:15:44.825 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:15:44.826 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:15:44.826 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:15:45.829 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:15:45.830 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:15:45.862 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:15:47.417 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+00:15:47.417 [main] INFO  com.contactmanagement.base.TestBase - Starting empty fields login test
+Testing with - Email: , Password: , Expected Success: true
+00:15:47.784 [main] INFO  com.contactmanagement.base.TestBase - Clicking login without entering data
+00:16:28.327 [main] INFO  com.contactmanagement.base.TestBase - Email validation message: No HTML5 validation message
+00:16:28.328 [main] INFO  com.contactmanagement.base.TestBase - Password validation message: No HTML5 validation message
+Email validation: No HTML5 validation message
+Password validation: No HTML5 validation message
+00:16:28.361 [main] INFO  com.contactmanagement.base.TestBase - Empty fields login test passed
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:15:45 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidEmailFormat[invalid.email, valid.password, FALSE](1)" classname="com.contactmanagement.tests.LoginTest" time="10.676">
+    <system-out><![CDATA[Browser closed successfully
+ Loading Excel data for: testInvalidEmailFormat in class: LoginTest
+ Looking for sheet: InvalidEmail
+ Reading data from sheet with 1 rows
+Row 1: [invalid.email, valid.password, FALSE]
+00:16:28.635 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: LoginTest
+00:16:28.637 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:16:28.638 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:16:28.638 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:16:29.380 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:16:29.380 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:16:29.425 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:16:30.924 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+00:16:30.926 [main] INFO  com.contactmanagement.base.TestBase - Starting invalid email format test
+Testing with - Email: user.com, Password: 12345678, Expected Success: true
+00:16:30.927 [main] INFO  com.contactmanagement.base.TestBase - Testing with invalid email format: user.com
+Testing with - Invalid Email: user.com, Password: 12345678
+00:16:41.548 [main] INFO  com.contactmanagement.base.TestBase - Email validation message: No HTML5 validation message
+00:16:41.548 [main] INFO  com.contactmanagement.base.TestBase - Is email format valid: true
+Email validation message: No HTML5 validation message
+Is email format valid: true
+00:16:41.582 [main] INFO  com.contactmanagement.base.TestBase - Invalid email format test passed
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:16:29 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testPasswordFieldMasksInput[valid.email, valid.password, TRUE](1)" classname="com.contactmanagement.tests.LoginTest" time="0.718">
+    <system-out><![CDATA[Browser closed successfully
+ Loading Excel data for: testPasswordFieldMasksInput in class: LoginTest
+ Looking for sheet: PasswordMasking
+ Reading data from sheet with 1 rows
+Row 1: [valid.email, valid.password, TRUE]
+00:16:41.902 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: LoginTest
+00:16:41.903 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:16:41.903 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:16:41.903 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:16:42.785 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:16:42.785 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:16:42.829 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:16:44.312 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+00:16:44.312 [main] INFO  com.contactmanagement.base.TestBase - Starting password field masking test
+Testing with - Email: nataraj.guvi+test@gmail.com, Password: 12345678, Expected Success: true
+00:16:44.978 [main] INFO  com.contactmanagement.base.TestBase - Password field type: password
+Password field type: password
+00:16:44.994 [main] INFO  com.contactmanagement.base.TestBase - Stored value in password field: 12345678
+Stored value (should be actual password): 12345678
+00:16:45.022 [main] INFO  com.contactmanagement.base.TestBase - Text content of password field: 
+Text content (should be empty/bullets): 
+00:16:45.023 [main] INFO  com.contactmanagement.base.TestBase - Password field masking test passed
+ Password field properly masks input while storing value correctly
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:16:42 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testLogout" classname="com.contactmanagement.tests.NavigationTest" time="2.977">
+    <system-out><![CDATA[Browser closed successfully
+00:16:45.244 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: NavigationTest
+00:16:45.246 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:16:45.247 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:16:45.247 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:16:46.064 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:16:46.065 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:16:46.116 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:16:47.551 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+00:16:47.553 [main] INFO  com.contactmanagement.base.TestBase - Starting logout functionality test
+00:16:48.052 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+00:16:49.112 [main] INFO  com.contactmanagement.base.TestBase - Initiating logout
+00:16:49.733 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+00:16:50.481 [main] INFO  com.contactmanagement.base.TestBase - Logout test passed - redirected to login page
+Logout redirects to login page - Test Passed
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:16:46 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testLoginStateOnRefresh" classname="com.contactmanagement.tests.NavigationTest" time="2.447">
+    <system-out><![CDATA[Browser closed successfully
+00:16:50.710 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: NavigationTest
+00:16:50.711 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:16:50.711 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:16:50.711 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:16:51.646 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:16:51.646 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:16:51.696 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:16:53.985 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+00:16:53.986 [main] INFO  com.contactmanagement.base.TestBase - Starting login state persistence test
+00:16:54.390 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+00:16:55.493 [main] INFO  com.contactmanagement.base.TestBase - Performing page refresh
+00:16:56.416 [main] INFO  com.contactmanagement.base.TestBase - Login state persistence test passed
+Login state persists on refresh - Test Passed
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:16:51 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testDirectAccessWithoutLogin" classname="com.contactmanagement.tests.NavigationTest" time="0.61">
+    <system-out><![CDATA[Browser closed successfully
+00:16:56.594 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: NavigationTest
+00:16:56.595 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:16:56.596 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:16:56.596 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:16:57.493 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:16:57.493 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:16:57.528 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:16:59.143 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+00:16:59.144 [main] INFO  com.contactmanagement.base.TestBase - Starting direct access without login test
+00:16:59.747 [main] INFO  com.contactmanagement.base.TestBase - Current URL after direct access: https://thinking-tester-contact-list.herokuapp.com/contactList
+Current URL: https://thinking-tester-contact-list.herokuapp.com/contactList
+00:16:59.748 [main] INFO  com.contactmanagement.base.TestBase - Direct access test passed - login required
+Login required for contact list access - Test Passed
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:16:57 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testCannotGoBackAfterLogout" classname="com.contactmanagement.tests.NavigationTest" time="2.423">
+    <system-out><![CDATA[Browser closed successfully
+00:16:59.891 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: NavigationTest
+00:16:59.893 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:16:59.893 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:16:59.893 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:17:00.710 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:17:00.712 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:17:00.746 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:17:02.099 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+00:17:02.101 [main] INFO  com.contactmanagement.base.TestBase - Starting back navigation after logout test
+00:17:02.646 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+00:17:04.474 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+00:17:04.474 [main] INFO  com.contactmanagement.base.TestBase - Logged out successfully
+00:17:04.474 [main] INFO  com.contactmanagement.base.TestBase - Attempting to navigate back
+00:17:04.509 [main] INFO  com.contactmanagement.base.TestBase - URL after back navigation: https://thinking-tester-contact-list.herokuapp.com/contactList
+URL after back button: https://thinking-tester-contact-list.herokuapp.com/contactList
+00:17:04.509 [main] INFO  com.contactmanagement.base.TestBase - Back navigation test passed - access denied
+ Cannot go back to contact list after logout - Test Passed
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:17:00 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testSessionCookiesCleared" classname="com.contactmanagement.tests.NavigationTest" time="2.655">
+    <system-out><![CDATA[Browser closed successfully
+00:17:04.699 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: NavigationTest
+00:17:04.700 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:17:04.701 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:17:04.701 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:17:05.544 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:17:05.544 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:17:05.581 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:17:07.030 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+00:17:07.031 [main] INFO  com.contactmanagement.base.TestBase - Starting session cookies test
+00:17:07.625 [main] INFO  com.contactmanagement.base.TestBase - Login completed successfully
+00:17:08.700 [main] INFO  com.contactmanagement.base.TestBase - Cookies count before logout: 1
+Cookies before logout: 1
+00:17:09.645 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+00:17:09.659 [main] INFO  com.contactmanagement.base.TestBase - Cookies count after logout: 1
+Cookies after logout: 1
+00:17:09.660 [main] INFO  com.contactmanagement.base.TestBase - Session cookies verification completed
+Session cookies verification completed
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:17:05 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testSignupWithValidDetails[Nat, Raj5a0a1, nataraj.guvi+test1e1b0@example.com, password236f6, 1990/08/01, 9874829914, Abc Apt1, South East2, MAA, TN, 600033, INDIA](1)" classname="com.contactmanagement.tests.SignUpTest" time="3.247">
+    <system-out><![CDATA[Browser closed successfully
+ Loading Excel data for: testSignupWithValidDetails in class: SignUpTest
+ Looking for sheet: Signup
+ Reading data from sheet with 10 rows
+Row 1: [Nat, Raj5a0a1, nataraj.guvi+test1e1b0@example.com, password236f6, 1990/08/01, 9874829914, Abc Apt1, South East2, MAA, TN, 600033, INDIA]
+00:17:09.916 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: SignUpTest
+00:17:09.917 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:17:09.917 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:17:09.917 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:17:10.767 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:17:10.767 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:17:10.814 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:17:12.260 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+Signup form submitted successfully
+00:17:15.288 [main] INFO  com.contactmanagement.pages.BasePage - Clicked logout button
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:17:10 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testWithAlreadyRegisteredEmail[Tom, Cruise, tom.cruise@example.com, Password1823, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA](1)" classname="com.contactmanagement.tests.SignUpTest" time="6.353">
+    <system-out><![CDATA[Browser closed successfully
+ Loading Excel data for: testWithAlreadyRegisteredEmail in class: SignUpTest
+ Looking for sheet: AlreadyRegisteredEmail
+ Reading data from sheet with 1 rows
+Row 1: [Tom, Cruise, tom.cruise@example.com, Password1823, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA]
+00:17:15.728 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: SignUpTest
+00:17:15.729 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:17:15.730 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:17:15.730 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:17:16.930 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:17:16.930 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:17:16.965 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:17:18.387 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:17:16 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testWithBlankFields[Tom, Cruise, blank.email, blank.password, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA](1)" classname="com.contactmanagement.tests.SignUpTest" time="6.418">
+    <system-out><![CDATA[Browser closed successfully
+ Loading Excel data for: testWithBlankFields in class: SignUpTest
+ Looking for sheet: BlankFields
+ Reading data from sheet with 1 rows
+Row 1: [Tom, Cruise, blank.email, blank.password, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA]
+00:17:24.967 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: SignUpTest
+00:17:24.968 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:17:24.968 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:17:24.968 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:17:25.867 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:17:25.867 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:17:25.918 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:17:27.374 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:17:25 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+  <testcase name="testWithInvalidEmailFormat[Tom, Cruise, invalid.emailformat, Password1823, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA](1)" classname="com.contactmanagement.tests.SignUpTest" time="6.458">
+    <system-out><![CDATA[Browser closed successfully
+ Loading Excel data for: testWithInvalidEmailFormat in class: SignUpTest
+ Looking for sheet: SignupInvalidEmailFormat
+ Reading data from sheet with 1 rows
+Row 1: [Tom, Cruise, invalid.emailformat, Password1823, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA]
+00:17:34.012 [main] INFO  com.contactmanagement.base.TestBase - ExtentReports initialized for: SignUpTest
+00:17:34.013 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Started ==========
+00:17:34.013 [main] INFO  com.contactmanagement.base.TestBase - Initializing browser: chrome
+00:17:34.013 [main] INFO  com.contactmanagement.base.TestBase - Thread: main
+00:17:34.763 [main] INFO  com.contactmanagement.base.TestBase - ChromeDriver initialized successfully
+00:17:34.764 [main] INFO  com.contactmanagement.base.TestBase - Browser initialized successfully
+00:17:34.818 [main] INFO  com.contactmanagement.base.TestBase - Navigating to URL: https://thinking-tester-contact-list.herokuapp.com/
+00:17:36.224 [main] INFO  com.contactmanagement.base.TestBase - ========== Test Setup Completed ==========
+]]></system-out>
+    <system-err><![CDATA[[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.76 (resolved driver for Chrome 141)
+[main] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\WINDOWS\system32\config\systemprofile\.cache\selenium\chromedriver\win64\141.0.7390.76\chromedriver.exe
+Oct 13, 2025 12:17:34 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 137; Please update to a Selenium version that supports CDP version 141
+]]></system-err>
+  </testcase>
+</testsuite>

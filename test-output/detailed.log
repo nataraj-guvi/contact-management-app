@@ -375,3 +375,31 @@
 2025-10-12 17:22:33.686 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Current URL after with InvalidEmailFormat signup attempt: https://thinking-tester-contact-list.herokuapp.com/addUser
 2025-10-12 17:22:33.686 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - Registration correctly failed - not redirected to contact list
 2025-10-12 17:22:38.707 [TestNG-tests-1] INFO  com.contactmanagement.tests.SignUpTest - No error element found, which may be expected behavior
+2025-10-13 00:17:12.262 [main] INFO  com.contactmanagement.tests.SignUpTest - Starting testSignUpWithValidInputs for user: Nat Raj5a0a1
+2025-10-13 00:17:12.264 [main] INFO  com.contactmanagement.tests.SignUpTest - Navigating to signup page
+2025-10-13 00:17:12.929 [main] INFO  com.contactmanagement.tests.SignUpTest - Filling signup form with provided data
+2025-10-13 00:17:13.575 [main] INFO  com.contactmanagement.tests.SignUpTest - Current URL after signup: https://thinking-tester-contact-list.herokuapp.com/addUser
+2025-10-13 00:17:14.653 [main] INFO  com.contactmanagement.tests.SignUpTest - Waiting for redirect to contact list
+2025-10-13 00:17:14.662 [main] INFO  com.contactmanagement.tests.SignUpTest - Initiating logout
+2025-10-13 00:17:15.470 [main] INFO  com.contactmanagement.tests.SignUpTest - Signup and contact addition test completed successfully
+2025-10-13 00:17:18.389 [main] INFO  com.contactmanagement.tests.SignUpTest - Starting registration with already registered email data test
+2025-10-13 00:17:19.001 [main] INFO  com.contactmanagement.tests.SignUpTest - Navigated to signup page
+2025-10-13 00:17:19.002 [main] INFO  com.contactmanagement.tests.SignUpTest - Attempting signup with invalid data
+2025-10-13 00:17:19.680 [main] INFO  com.contactmanagement.tests.SignUpTest - Signup form submitted with invalid data
+2025-10-13 00:17:19.686 [main] INFO  com.contactmanagement.tests.SignUpTest - Current URL after invalid signup attempt: https://thinking-tester-contact-list.herokuapp.com/addUser
+2025-10-13 00:17:19.686 [main] INFO  com.contactmanagement.tests.SignUpTest - Registration correctly failed - not redirected to contact list
+2025-10-13 00:17:24.726 [main] INFO  com.contactmanagement.tests.SignUpTest - No error element found, which may be expected behavior
+2025-10-13 00:17:27.376 [main] INFO  com.contactmanagement.tests.SignUpTest - Starting registration with empty email and password test
+2025-10-13 00:17:28.039 [main] INFO  com.contactmanagement.tests.SignUpTest - Navigated to signup page
+2025-10-13 00:17:28.040 [main] INFO  com.contactmanagement.tests.SignUpTest - Attempting signup with empty email and password data
+2025-10-13 00:17:28.727 [main] INFO  com.contactmanagement.tests.SignUpTest - Signup form submitted with invalid data
+2025-10-13 00:17:28.732 [main] INFO  com.contactmanagement.tests.SignUpTest - Current URL after with empty email and password signup attempt: https://thinking-tester-contact-list.herokuapp.com/addUser
+2025-10-13 00:17:28.732 [main] INFO  com.contactmanagement.tests.SignUpTest - Registration correctly failed - not redirected to contact list
+2025-10-13 00:17:33.775 [main] INFO  com.contactmanagement.tests.SignUpTest - No error element found, which may be expected behavior
+2025-10-13 00:17:36.226 [main] INFO  com.contactmanagement.tests.SignUpTest - Starting registration with InvalidEmailFormat test
+2025-10-13 00:17:36.900 [main] INFO  com.contactmanagement.tests.SignUpTest - Navigated to signup page
+2025-10-13 00:17:36.900 [main] INFO  com.contactmanagement.tests.SignUpTest - Attempting signup with InvalidEmailFormat data
+2025-10-13 00:17:37.616 [main] INFO  com.contactmanagement.tests.SignUpTest - Signup form submitted with InvalidEmailFormat data
+2025-10-13 00:17:37.624 [main] INFO  com.contactmanagement.tests.SignUpTest - Current URL after with InvalidEmailFormat signup attempt: https://thinking-tester-contact-list.herokuapp.com/addUser
+2025-10-13 00:17:37.625 [main] INFO  com.contactmanagement.tests.SignUpTest - Registration correctly failed - not redirected to contact list
+2025-10-13 00:17:42.657 [main] INFO  com.contactmanagement.tests.SignUpTest - No error element found, which may be expected behavior

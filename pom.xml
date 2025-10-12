@@ -93,13 +93,36 @@
     <version>${extentreports.version}</version>
 </dependency>
 
+<dependency>
+    <groupId>org.slf4j</groupId>
+    <artifactId>slf4j-simple</artifactId>
+    <version>2.0.16</version>
+</dependency>
 
-    <dependency>
-    	<groupId>ExcelFile</groupId>
-    	<artifactId>ExcelFile</artifactId>
-    	<version>0.0.1-SNAPSHOT</version>
-    </dependency>
+
   </dependencies>
+  
+  <profiles>
+  <profile>
+  <id>cmstest</id>
+  <build>
+  <pluginManagement>
+  <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>3.5.3</version>
+        <configuration>
+          <suiteXmlFiles>
+            <suiteXmlFile>testng.xml</suiteXmlFile>
+          </suiteXmlFiles>
+        </configuration>
+      </plugin>
+</plugins>
+  </pluginManagement>
+  </build>
+  </profile>
+  </profiles>
     <build>
         <plugins>
             <plugin>
@@ -111,22 +134,22 @@
                     <target>11</target>
                 </configuration>
             </plugin>
-            <plugin>
-        <groupId>org.apache.maven.plugins</groupId>
-        <artifactId>maven-surefire-plugin</artifactId>
-        <version>3.5.3</version>
-        <configuration>
-          <suiteXmlFiles>
-            <suiteXmlFile>testng.xml</suiteXmlFile>
-          </suiteXmlFiles>
-           <systemProperties>
-                        <property>
-                            <name>browser</name>
-                            <value>${browser}</value>
-                        </property>
-                    </systemProperties>
-        </configuration>
-      </plugin>
+<!--            <plugin>-->
+<!--        <groupId>org.apache.maven.plugins</groupId>-->
+<!--        <artifactId>maven-surefire-plugin</artifactId>-->
+<!--        <version>3.5.3</version>-->
+<!--        <configuration>-->
+<!--          <suiteXmlFiles>-->
+<!--            <suiteXmlFile>testng.xml</suiteXmlFile>-->
+<!--          </suiteXmlFiles>-->
+<!--           <systemProperties>-->
+<!--                        <property>-->
+<!--                            <name>browser</name>-->
+<!--                            <value>${browser}</value>-->
+<!--                        </property>-->
+<!--                    </systemProperties>-->
+<!--        </configuration>-->
+<!--      </plugin>-->
 </plugins>
     </build>
  </project>
