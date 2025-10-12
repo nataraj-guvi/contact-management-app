@@ -1,6 +1,9 @@
 package com.contactmanagement.pages;
 
+import java.util.List;
 import java.util.Random;
+
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -62,6 +65,8 @@ public class AddContactPage extends BasePage {
     @FindBy(id = "email-error")
     private WebElement emailError;
 
+    @FindBy(id = "logout")
+    private WebElement logoutButton;
     public AddContactPage(WebDriver driver) {
         super(driver);
         PageFactory.initElements(driver, this);
@@ -138,7 +143,10 @@ public class AddContactPage extends BasePage {
         logger.info("Clicked submit button");
     }
 
-    
+    public void clickLogout() {
+        waitForElement(logoutButton).click();
+        logger.info("Clicked logout button");
+    }
     public String getPhoneFieldValue() {
         return waitForElement(phoneField).getAttribute("value");
     }
@@ -251,6 +259,38 @@ public class AddContactPage extends BasePage {
         
     }
     
-
+    public boolean hasValidationErrors() {
+        try {
+            // Method 1: Check for visible error messages
+            List<WebElement> errorElements = driver.findElements(
+                By.cssSelector(".error, .alert-danger, .text-danger, .validation-error, [class*='error']")
+            );
+            
+            for (WebElement error : errorElements) {
+                if (error.isDisplayed()) {
+                    return true;
+                }
+            }
+            boolean hasHTML5Validation = (Boolean) ((org.openqa.selenium.JavascriptExecutor) driver)
+                    .executeScript("return Array.from(document.querySelectorAll('input, select, textarea'))" +
+                                 ".some(element => !element.validity.valid);");
+                
+                if (hasHTML5Validation) {
+                	return true;
+                }
+                    String currentUrl = driver.getCurrentUrl();
+                    if (currentUrl.contains("addContact") || currentUrl.contains("contact/add")) {
+                        return true; // Still on add contact page, likely due to validation errors
+                    }
+                    
+                    return false;
+                    
+                } catch (Exception e) {
+                    System.err.println("Error checking validation errors: " + e.getMessage());
+                    return false;
+                }
+            }
 
 }
+
+   

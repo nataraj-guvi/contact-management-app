@@ -9,13 +9,13 @@ import java.time.Duration;
 import java.util.List;
 
 public class WaitUtils {
-	//private static final int DEFAULT_TIMEOUT = 10;
+	
 	protected WebDriver driver;
 	protected WebDriverWait wait;
 
 	public WaitUtils(WebDriver driver) {
 		this.driver = driver;
-		this.wait = new WebDriverWait(driver, Duration.ofSeconds(30));
+		this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 	}
 	 public boolean isElementVisible(WebElement element, int timeoutSeconds) {
 	        try {
@@ -65,7 +65,7 @@ public class WaitUtils {
 		});
 	}
 	public void waitForElementVisible(WebElement element, String message) {
-		WebDriverWait customWait = new WebDriverWait(driver, Duration.ofSeconds(30));
+		WebDriverWait customWait = new WebDriverWait(driver, Duration.ofSeconds(10));
 		customWait.withMessage(message).until(ExpectedConditions.visibilityOf(element));
 	}
 	public FluentWait<WebDriver> getFluentWait(int timeoutSeconds, int pollingSeconds) {

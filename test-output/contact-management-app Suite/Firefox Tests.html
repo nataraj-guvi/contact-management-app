@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Firefox Tests</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>22/1/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>23/0/0</td>
 </tr><tr>
-<td>Started on:</td><td>Tue Sep 30 22:53:02 IST 2025</td>
+<td>Started on:</td><td>Sun Oct 12 17:18:39 IST 2025</td>
 </tr>
-<tr><td>Total time:</td><td>302 seconds (302115 ms)</td>
+<tr><td>Total time:</td><td>251 seconds (251771 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -67,53 +67,6 @@ function toggleAllBoxes() {
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
-<table width='100%' border='1' class='invocation-failed'>
-<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
-<tr><td><b>Test method</b></td>
-<td><b>Attribute(s)</b></td>
-<td width="30%"><b>Exception</b></td>
-<td width="10%"><b>Time (seconds)</b></td>
-<td><b>Instance</b></td>
-</tr>
-<tr>
-<td title='com.contactmanagement.tests.SignUpTest.testAddContactWithValidDetails()'><b>testAddContactWithValidDetails</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Add contact with valid details - should succeed<br>Parameters: Tom, Cruise, nataraj.guvi+testcf48ad86@gmail.com, Password1823, 1999-08-15, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA</td>
-<td><div><pre>java.lang.AssertionError: Should be redirected to contact list after successful signup expected [true] but found [false]
-	at com.contactmanagement.tests.SignUpTest.testAddContactWithValidDetails(SignUpTest.java:46)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1081014955", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1081014955'><pre>java.lang.AssertionError: Should be redirected to contact list after successful signup expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1590)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at com.contactmanagement.tests.SignUpTest.testAddContactWithValidDetails(SignUpTest.java:46)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-</pre></div></td>
-<td>2</td>
-<td>com.contactmanagement.tests.SignUpTest@2807bdeb</td></tr>
-</table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -123,115 +76,120 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='com.contactmanagement.tests.LoginTest.testInvalidPassword()'><b>testInvalidPassword</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with incorrect password<br>Parameters: valid.email, wrong.password, false</td>
-<td></td>
-<td>0</td>
-<td>com.contactmanagement.tests.LoginTest@72c28d64</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.SignUpTest.testRegistrationWithInvalidData()'><b>testRegistrationWithInvalidData</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Attempt registration with invalid data - should fail<br>Parameters: Tom, Cruise, , , 1999-08-15, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA</td>
-<td></td>
-<td>7</td>
-<td>com.contactmanagement.tests.SignUpTest@2807bdeb</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.EditContactTest.testValidationDuringEdit()'><b>testValidationDuringEdit</b><br>Test class: com.contactmanagement.tests.EditContactTest<br>Test method: Verify validation when removing last name during edit</td>
-<td></td>
-<td>14</td>
-<td>com.contactmanagement.tests.EditContactTest@2c5529ab</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.SignUpTest.testRegistrationWithInvalidData()'><b>testRegistrationWithInvalidData</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Attempt registration with invalid data - should fail<br>Parameters: Tom, Cruise, name@name, , 1999-08-15, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA</td>
-<td></td>
-<td>7</td>
-<td>com.contactmanagement.tests.SignUpTest@2807bdeb</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.ContactTest.testPhoneFieldNumericValidation()'><b>testPhoneFieldNumericValidation</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Test method: Verify phone field accepts only numeric input</td>
-<td></td>
-<td>3</td>
-<td>com.contactmanagement.tests.ContactTest@6492fab5</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.LoginTest.testValidLogin()'><b>testValidLogin</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with valid credentials<br>Parameters: valid.email, valid.password, true</td>
-<td></td>
-<td>2</td>
-<td>com.contactmanagement.tests.LoginTest@72c28d64</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.DeleteContactTest.testContactNoLongerAppearsAfterRefresh()'><b>testContactNoLongerAppearsAfterRefresh</b><br>Test class: com.contactmanagement.tests.DeleteContactTest<br>Test method: Verify contact stays deleted after refresh</td>
+<td title='com.contactmanagement.tests.ContactTest.testAddContactWithRequiredFields()'><b>testAddContactWithRequiredFields</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Test method: Verify adding contact with required fields<br>Parameters: Nat, Raj2cade, nataraj.guvi+testb85e5@example.com, passwordded0d, 1990/08/01, 9879720723, Abc Apt1, South East2, MAA, TN, 600033, INDIA</td>
 <td></td>
 <td>4</td>
-<td>com.contactmanagement.tests.DeleteContactTest@39a8312f</td></tr>
+<td>com.contactmanagement.tests.ContactTest@447a020</td></tr>
 <tr>
-<td title='com.contactmanagement.tests.DeleteContactTest.testDeleteContact()'><b>testDeleteContact</b><br>Test class: com.contactmanagement.tests.DeleteContactTest<br>Test method: Delete first contact</td>
+<td title='com.contactmanagement.tests.ContactTest.testAddDuplicateContact()'><b>testAddDuplicateContact</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Test method: Verify adding duplicate contact details<br>Parameters: Nat, Raj7d3f7, nataraj.guvi+test80ea8@example.com, Password1823, 1990/08/01, 9870213267, Abc Apt1, South East2, MAA, TN, 600033, INDIA</td>
 <td></td>
 <td>4</td>
-<td>com.contactmanagement.tests.DeleteContactTest@39a8312f</td></tr>
+<td>com.contactmanagement.tests.ContactTest@447a020</td></tr>
 <tr>
-<td title='com.contactmanagement.tests.NavigationTest.testLogout()'><b>testLogout</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify logout functionality</td>
+<td title='com.contactmanagement.tests.DeleteContactTest.testDeleteContact()'><b>testDeleteContact</b><br>Test class: com.contactmanagement.tests.DeleteContactTest<br>Test method: Delete the contact</td>
 <td></td>
 <td>3</td>
-<td>com.contactmanagement.tests.NavigationTest@5f6722d3</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.LoginTest.testInvalidEmailFormat()'><b>testInvalidEmailFormat</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with invalid email format<br>Parameters: invalid.email, valid.password, false</td>
-<td></td>
-<td>10</td>
-<td>com.contactmanagement.tests.LoginTest@72c28d64</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.ContactTest.testAddDuplicateContact()'><b>testAddDuplicateContact</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Test method: Verify adding duplicate contact details</td>
-<td></td>
-<td>3</td>
-<td>com.contactmanagement.tests.ContactTest@6492fab5</td></tr>
+<td>com.contactmanagement.tests.DeleteContactTest@28e8dde3</td></tr>
 <tr>
 <td title='com.contactmanagement.tests.NavigationTest.testCannotGoBackAfterLogout()'><b>testCannotGoBackAfterLogout</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify cannot go back to contact list after logout</td>
 <td></td>
-<td>2</td>
-<td>com.contactmanagement.tests.NavigationTest@5f6722d3</td></tr>
+<td>1</td>
+<td>com.contactmanagement.tests.NavigationTest@6d23017e</td></tr>
 <tr>
-<td title='com.contactmanagement.tests.SignUpTest.testRegistrationWithInvalidData()'><b>testRegistrationWithInvalidData</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Attempt registration with invalid data - should fail<br>Parameters: Tom, Cruise, nataraj.guvi+testcf48ad86@gmail.com, Password1823, 1999-08-15, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA</td>
+<td title='com.contactmanagement.tests.LoginTest.testValidLogin()'><b>testValidLogin</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with valid credentials<br>Parameters: valid.email, valid.password, TRUE</td>
 <td></td>
-<td>7</td>
-<td>com.contactmanagement.tests.SignUpTest@2807bdeb</td></tr>
+<td>1</td>
+<td>com.contactmanagement.tests.LoginTest@66746f57</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.ContactTest.testPhoneFieldNumericValidation()'><b>testPhoneFieldNumericValidation</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Test method: Verify phone field accepts only numeric input<br>Parameters: Nat, Raj, nataraj.guvi+test@gmail.com, Password1823, 1990/08/01, abcd987654, Abc Apt1, South East2, MAA, TN, 600033, INDIA</td>
+<td></td>
+<td>3</td>
+<td>com.contactmanagement.tests.ContactTest@447a020</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.testPasswordFieldMasksInput()'><b>testPasswordFieldMasksInput</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify password field masks input<br>Parameters: valid.email, valid.password, TRUE</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@66746f57</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.testWithBlankFields()'><b>testWithBlankFields</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Signup with empty email and password - should fail<br>Parameters: Tom, Cruise, blank.email, blank.password, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA</td>
+<td></td>
+<td>6</td>
+<td>com.contactmanagement.tests.SignUpTest@7d64e326</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.ContactTest.testAddContactWithMissingRequiredFields()'><b>testAddContactWithMissingRequiredFields</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Test method: Verify adding contact with missing required fields<br>Parameters: missingfirstName, missinglastName, nataraj.guvi+test@gmail.com, Password1823, 1990/08/01, 9234567890, Abc Apt1, South East2, MAA, TN, 600033, INDIA</td>
+<td></td>
+<td>3</td>
+<td>com.contactmanagement.tests.ContactTest@447a020</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.NavigationTest.testLogout()'><b>testLogout</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify logout functionality</td>
+<td></td>
+<td>2</td>
+<td>com.contactmanagement.tests.NavigationTest@6d23017e</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.testSignupWithValidDetails()'><b>testSignupWithValidDetails</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Signup contact with valid details - should succeed<br>Parameters: Nat, Raj3b5cf, nataraj.guvi+test5c573@example.com, passwordf4a49, 1990/08/01, 9879757592, Abc Apt1, South East2, MAA, TN, 600033, INDIA</td>
+<td></td>
+<td>2</td>
+<td>com.contactmanagement.tests.SignUpTest@7d64e326</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.testWithAlreadyRegisteredEmail()'><b>testWithAlreadyRegisteredEmail</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Signup with already registered email - should fail<br>Parameters: Tom, Cruise, tom.cruise@example.com, Password1823, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA</td>
+<td></td>
+<td>6</td>
+<td>com.contactmanagement.tests.SignUpTest@7d64e326</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.testInvalidEmailFormat()'><b>testInvalidEmailFormat</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with invalid email format<br>Parameters: invalid.email, valid.password, FALSE</td>
+<td></td>
+<td>10</td>
+<td>com.contactmanagement.tests.LoginTest@66746f57</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.DeleteContactTest.testContactNoLongerAppearsAfterRefresh()'><b>testContactNoLongerAppearsAfterRefresh</b><br>Test class: com.contactmanagement.tests.DeleteContactTest<br>Test method: Verify contact stays deleted after refresh</td>
+<td></td>
+<td>3</td>
+<td>com.contactmanagement.tests.DeleteContactTest@28e8dde3</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.EditContactTest.testEditContactPhoneNumber()'><b>testEditContactPhoneNumber</b><br>Test class: com.contactmanagement.tests.EditContactTest<br>Test method: Edit contact phone number with all fields</td>
+<td></td>
+<td>4</td>
+<td>com.contactmanagement.tests.EditContactTest@7f36662c</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.testEmptyFields()'><b>testEmptyFields</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with empty fields<br>Parameters: empty.email, empty.password, FALSE</td>
+<td></td>
+<td>40</td>
+<td>com.contactmanagement.tests.LoginTest@66746f57</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.EditContactTest.testValidationDuringEdit()'><b>testValidationDuringEdit</b><br>Test class: com.contactmanagement.tests.EditContactTest<br>Test method: Verify validation when removing last name during edit</td>
+<td></td>
+<td>15</td>
+<td>com.contactmanagement.tests.EditContactTest@7f36662c</td></tr>
 <tr>
 <td title='com.contactmanagement.tests.NavigationTest.testDirectAccessWithoutLogin()'><b>testDirectAccessWithoutLogin</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify direct access to contact list without login</td>
 <td></td>
 <td>0</td>
-<td>com.contactmanagement.tests.NavigationTest@5f6722d3</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.ContactTest.testAddContactWithMissingRequiredFields()'><b>testAddContactWithMissingRequiredFields</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Test method: Verify adding contact with missing required fields</td>
-<td></td>
-<td>3</td>
-<td>com.contactmanagement.tests.ContactTest@6492fab5</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.NavigationTest.testLoginStateOnRefresh()'><b>testLoginStateOnRefresh</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify login state persistence on refresh</td>
-<td></td>
-<td>3</td>
-<td>com.contactmanagement.tests.NavigationTest@5f6722d3</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.EditContactTest.testEditContactPhoneNumber()'><b>testEditContactPhoneNumber</b><br>Test class: com.contactmanagement.tests.EditContactTest<br>Test method: Edit contact phone number successfully</td>
-<td></td>
-<td>6</td>
-<td>com.contactmanagement.tests.EditContactTest@2c5529ab</td></tr>
+<td>com.contactmanagement.tests.NavigationTest@6d23017e</td></tr>
 <tr>
 <td title='com.contactmanagement.tests.DeleteContactTest.testDeleteConfirmation()'><b>testDeleteConfirmation</b><br>Test class: com.contactmanagement.tests.DeleteContactTest<br>Test method: Check delete confirmation</td>
 <td></td>
-<td>23</td>
-<td>com.contactmanagement.tests.DeleteContactTest@39a8312f</td></tr>
+<td>3</td>
+<td>com.contactmanagement.tests.DeleteContactTest@28e8dde3</td></tr>
 <tr>
-<td title='com.contactmanagement.tests.ContactTest.testAddContactWithRequiredFields()'><b>testAddContactWithRequiredFields</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Test method: Verify adding contact with missing required fields</td>
+<td title='com.contactmanagement.tests.NavigationTest.testLoginStateOnRefresh()'><b>testLoginStateOnRefresh</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify login state persistence on refresh</td>
 <td></td>
-<td>4</td>
-<td>com.contactmanagement.tests.ContactTest@6492fab5</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.LoginTest.testPasswordFieldMasksInput()'><b>testPasswordFieldMasksInput</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify password field masks input<br>Parameters: valid.email, valid.password, true</td>
-<td></td>
-<td>0</td>
-<td>com.contactmanagement.tests.LoginTest@72c28d64</td></tr>
+<td>2</td>
+<td>com.contactmanagement.tests.NavigationTest@6d23017e</td></tr>
 <tr>
 <td title='com.contactmanagement.tests.NavigationTest.testSessionCookiesCleared()'><b>testSessionCookiesCleared</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify session cookies are cleared after logout</td>
 <td></td>
-<td>2</td>
-<td>com.contactmanagement.tests.NavigationTest@5f6722d3</td></tr>
+<td>1</td>
+<td>com.contactmanagement.tests.NavigationTest@6d23017e</td></tr>
 <tr>
-<td title='com.contactmanagement.tests.LoginTest.testEmptyFields()'><b>testEmptyFields</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with empty fields</td>
+<td title='com.contactmanagement.tests.SignUpTest.testWithInvalidEmailFormat()'><b>testWithInvalidEmailFormat</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Signup with InvalidEmailFormat - should fail<br>Parameters: Tom, Cruise, invalid.emailformat, Password1823, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA</td>
 <td></td>
-<td>40</td>
-<td>com.contactmanagement.tests.LoginTest@72c28d64</td></tr>
+<td>6</td>
+<td>com.contactmanagement.tests.SignUpTest@7d64e326</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.testInvalidPassword()'><b>testInvalidPassword</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with incorrect password<br>Parameters: valid.email, wrong.password, FALSE</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@66746f57</td></tr>
 </table><p>
 </body>
 </html>

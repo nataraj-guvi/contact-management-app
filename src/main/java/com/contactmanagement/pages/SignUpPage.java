@@ -32,7 +32,7 @@ public class SignUpPage {
      WebElement errorMessage;
 
     
-    // Error message locators
+
     @FindBy(css = "[data-testid='error-firstName']") private WebElement firstNameError;
     @FindBy(css = "[data-testid='error-lastName']") private WebElement lastNameError;
     @FindBy(css = "[data-testid='error-email']") private WebElement emailError;
@@ -108,9 +108,9 @@ public class SignUpPage {
         enterPassword(password);
       
         clickSubmit();
-        clickCancel();
+       // clickCancel();
     }
-    // Error message methods
+    
     public boolean isFirstNameErrorDisplayed() {
         try {
             return firstNameError.isDisplayed();

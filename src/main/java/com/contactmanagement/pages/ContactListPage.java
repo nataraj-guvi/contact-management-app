@@ -1,5 +1,6 @@
 	package com.contactmanagement.pages;
-	import org.openqa.selenium.WebDriver;
+	import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
 	import org.openqa.selenium.WebElement;
 	import org.openqa.selenium.support.FindBy;
 	import org.openqa.selenium.support.PageFactory;
@@ -12,6 +13,9 @@
 	public class ContactListPage extends BasePage {
 	    @FindBy(id = "add-contact")
 	    private WebElement addContactButton;
+	    
+	    @FindBy(id = "return")
+	    private WebElement returnButton;
 	   
 	    @FindBy(className = "contactTable")
 	    private WebElement contactTable;
@@ -93,6 +97,10 @@
 	        logger.info("Navigated to Add Contact page");
 	    }
 
+	    public void clickReturn() {
+			waitUtils.waitForElementClickable(returnButton);
+			returnButton.click();
+		}
 	    public void clickLogout() {
 	        waitForElement(logoutButton).click();
 	        logger.info("Clicked logout button");
@@ -274,10 +282,8 @@
 	        }
 	        return -1;
 	    }
-	    public int getContactCount() {
-	        return contactRows.size();
-	    }
-	    // Get random contact for testing
+	   
+	   
 	    public int getRandomContactIndex() {
 	        if (contactRows.size() > 0) {
 	            return (int) (Math.random() * contactRows.size());
@@ -292,14 +298,16 @@
 	                .toList();
 	    }
 
-	  
-
 	    
 	    public void waitForPageToLoad() {
-	        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-	        wait.until(ExpectedConditions.visibilityOf(contactTable));
+	        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(15));
+	        wait.until(ExpectedConditions.visibilityOfElementLocated(By.className("contactTable")));
 	    }
-	    
+
+	    public int getContactCount() {
+	        return contactRows.size();
+   }
+	        
 	    public void printAllContacts() {
 	        System.out.println("=== CONTACT LIST ===");
 	        for (int i = 0; i < getContactCount(); i++) {

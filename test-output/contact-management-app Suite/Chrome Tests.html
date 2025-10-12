@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Chrome Tests</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>22/1/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>23/0/0</td>
 </tr><tr>
-<td>Started on:</td><td>Tue Sep 30 22:53:02 IST 2025</td>
+<td>Started on:</td><td>Sun Oct 12 17:13:05 IST 2025</td>
 </tr>
-<tr><td>Total time:</td><td>249 seconds (249200 ms)</td>
+<tr><td>Total time:</td><td>211 seconds (211777 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -67,119 +67,6 @@ function toggleAllBoxes() {
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
-<table width='100%' border='1' class='invocation-failed'>
-<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
-<tr><td><b>Test method</b></td>
-<td><b>Attribute(s)</b></td>
-<td width="30%"><b>Exception</b></td>
-<td width="10%"><b>Time (seconds)</b></td>
-<td><b>Instance</b></td>
-</tr>
-<tr>
-<td title='com.contactmanagement.tests.ContactTest.testAddContactWithMissingRequiredFields()'><b>testAddContactWithMissingRequiredFields</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Test method: Verify adding contact with missing required fields</td>
-<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator &apos;By.className: contactTable&apos; (tried for 10 second(s) with 500 milliseconds interval)
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at com.contactmanagement.pages.ContactListPage.waitForPageToLoad(ContactListPage.java:300)
-	at com.contactmanagement.pages.BasePage.&lt;init&gt;(BasePage.java:25)
-	at com.contactmanagement.pages.ContactListPage.&lt;init&gt;(ContactListPage.java:86)
-	at com.contactmanagement.tests.ContactTest.testAddContactWithMissingRequiredFields(ContactTest.java:49)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;.contactTable&quot;}
-  (Session info: chrome=140.0.7339.208)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
-Build info: version: &apos;4.33.0&apos;, revision: &apos;2c6aaad03a&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [fcbdea70b626bd89d298752e56ba3f13, findElement {value=contactTable, using=class name}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.208, chrome: {chromedriverVersion: 140.0.7339.207 (17230b545fd..., userDataDir: C:\Users\91986\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55402}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55402/devtoo..., se:cdpVersion: 140.0.7339.208, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: fcbdea70b626bd89d298752e56ba3f13
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
-	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-	at jdk.proxy2/jdk.proxy2.$Proxy30.isDisplayed(Unknown Source)
-	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
-	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
-	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
-	... 24 more
-... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1646142366", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1646142366'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator &apos;By.className: contactTable&apos; (tried for 10 second(s) with 500 milliseconds interval)
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at com.contactmanagement.pages.ContactListPage.waitForPageToLoad(ContactListPage.java:300)
-	at com.contactmanagement.pages.BasePage.&lt;init&gt;(BasePage.java:25)
-	at com.contactmanagement.pages.ContactListPage.&lt;init&gt;(ContactListPage.java:86)
-	at com.contactmanagement.tests.ContactTest.testAddContactWithMissingRequiredFields(ContactTest.java:49)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;.contactTable&quot;}
-  (Session info: chrome=140.0.7339.208)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
-Build info: version: &apos;4.33.0&apos;, revision: &apos;2c6aaad03a&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [fcbdea70b626bd89d298752e56ba3f13, findElement {value=contactTable, using=class name}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.208, chrome: {chromedriverVersion: 140.0.7339.207 (17230b545fd..., userDataDir: C:\Users\91986\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55402}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55402/devtoo..., se:cdpVersion: 140.0.7339.208, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: fcbdea70b626bd89d298752e56ba3f13
-	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
-	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
-	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-	at jdk.proxy2/jdk.proxy2.$Proxy30.isDisplayed(Unknown Source)
-	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
-	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
-	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
-	... 24 more
-</pre></div></td>
-<td>16</td>
-<td>com.contactmanagement.tests.ContactTest@1477089c</td></tr>
-</table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -189,115 +76,120 @@ Session ID: fcbdea70b626bd89d298752e56ba3f13
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='com.contactmanagement.tests.LoginTest.testInvalidPassword()'><b>testInvalidPassword</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with incorrect password<br>Parameters: valid.email, wrong.password, false</td>
-<td></td>
-<td>1</td>
-<td>com.contactmanagement.tests.LoginTest@44b3606b</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.SignUpTest.testRegistrationWithInvalidData()'><b>testRegistrationWithInvalidData</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Attempt registration with invalid data - should fail<br>Parameters: Tom, Cruise, name@name, , 1999-08-15, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA</td>
-<td></td>
-<td>7</td>
-<td>com.contactmanagement.tests.SignUpTest@2d6764b2</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.LoginTest.testInvalidEmailFormat()'><b>testInvalidEmailFormat</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with invalid email format<br>Parameters: invalid.email, valid.password, false</td>
-<td></td>
-<td>10</td>
-<td>com.contactmanagement.tests.LoginTest@44b3606b</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.LoginTest.testEmptyFields()'><b>testEmptyFields</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with empty fields</td>
-<td></td>
-<td>41</td>
-<td>com.contactmanagement.tests.LoginTest@44b3606b</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.EditContactTest.testEditContactPhoneNumber()'><b>testEditContactPhoneNumber</b><br>Test class: com.contactmanagement.tests.EditContactTest<br>Test method: Edit contact phone number successfully</td>
-<td></td>
-<td>6</td>
-<td>com.contactmanagement.tests.EditContactTest@663411de</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.ContactTest.testAddContactWithRequiredFields()'><b>testAddContactWithRequiredFields</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Test method: Verify adding contact with missing required fields</td>
-<td></td>
-<td>6</td>
-<td>com.contactmanagement.tests.ContactTest@1477089c</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.DeleteContactTest.testContactNoLongerAppearsAfterRefresh()'><b>testContactNoLongerAppearsAfterRefresh</b><br>Test class: com.contactmanagement.tests.DeleteContactTest<br>Test method: Verify contact stays deleted after refresh</td>
+<td title='com.contactmanagement.tests.ContactTest.testAddDuplicateContact()'><b>testAddDuplicateContact</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Test method: Verify adding duplicate contact details<br>Parameters: Nat, Raj7d3f7, nataraj.guvi+test80ea8@example.com, Password1823, 1990/08/01, 9870213267, Abc Apt1, South East2, MAA, TN, 600033, INDIA</td>
 <td></td>
 <td>5</td>
-<td>com.contactmanagement.tests.DeleteContactTest@63dd899</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.LoginTest.testPasswordFieldMasksInput()'><b>testPasswordFieldMasksInput</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify password field masks input<br>Parameters: valid.email, valid.password, true</td>
-<td></td>
-<td>0</td>
-<td>com.contactmanagement.tests.LoginTest@44b3606b</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.DeleteContactTest.testDeleteContact()'><b>testDeleteContact</b><br>Test class: com.contactmanagement.tests.DeleteContactTest<br>Test method: Delete first contact</td>
-<td></td>
-<td>4</td>
-<td>com.contactmanagement.tests.DeleteContactTest@63dd899</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.SignUpTest.testRegistrationWithInvalidData()'><b>testRegistrationWithInvalidData</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Attempt registration with invalid data - should fail<br>Parameters: Tom, Cruise, , , 1999-08-15, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA</td>
-<td></td>
-<td>7</td>
-<td>com.contactmanagement.tests.SignUpTest@2d6764b2</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.NavigationTest.testLoginStateOnRefresh()'><b>testLoginStateOnRefresh</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify login state persistence on refresh</td>
-<td></td>
-<td>3</td>
-<td>com.contactmanagement.tests.NavigationTest@59d2400d</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.SignUpTest.testRegistrationWithInvalidData()'><b>testRegistrationWithInvalidData</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Attempt registration with invalid data - should fail<br>Parameters: Tom, Cruise, nataraj.guvi+testcf48ad86@gmail.com, Password1823, 1999-08-15, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA</td>
-<td></td>
-<td>7</td>
-<td>com.contactmanagement.tests.SignUpTest@2d6764b2</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.LoginTest.testValidLogin()'><b>testValidLogin</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with valid credentials<br>Parameters: valid.email, valid.password, true</td>
-<td></td>
-<td>2</td>
-<td>com.contactmanagement.tests.LoginTest@44b3606b</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.NavigationTest.testLogout()'><b>testLogout</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify logout functionality</td>
-<td></td>
-<td>3</td>
-<td>com.contactmanagement.tests.NavigationTest@59d2400d</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.ContactTest.testAddDuplicateContact()'><b>testAddDuplicateContact</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Test method: Verify adding duplicate contact details</td>
-<td></td>
-<td>4</td>
-<td>com.contactmanagement.tests.ContactTest@1477089c</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.NavigationTest.testDirectAccessWithoutLogin()'><b>testDirectAccessWithoutLogin</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify direct access to contact list without login</td>
-<td></td>
-<td>0</td>
-<td>com.contactmanagement.tests.NavigationTest@59d2400d</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.NavigationTest.testCannotGoBackAfterLogout()'><b>testCannotGoBackAfterLogout</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify cannot go back to contact list after logout</td>
-<td></td>
-<td>2</td>
-<td>com.contactmanagement.tests.NavigationTest@59d2400d</td></tr>
-<tr>
-<td title='com.contactmanagement.tests.NavigationTest.testSessionCookiesCleared()'><b>testSessionCookiesCleared</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify session cookies are cleared after logout</td>
-<td></td>
-<td>2</td>
-<td>com.contactmanagement.tests.NavigationTest@59d2400d</td></tr>
+<td>com.contactmanagement.tests.ContactTest@447a020</td></tr>
 <tr>
 <td title='com.contactmanagement.tests.EditContactTest.testValidationDuringEdit()'><b>testValidationDuringEdit</b><br>Test class: com.contactmanagement.tests.EditContactTest<br>Test method: Verify validation when removing last name during edit</td>
 <td></td>
 <td>14</td>
-<td>com.contactmanagement.tests.EditContactTest@663411de</td></tr>
+<td>com.contactmanagement.tests.EditContactTest@7f36662c</td></tr>
 <tr>
-<td title='com.contactmanagement.tests.SignUpTest.testAddContactWithValidDetails()'><b>testAddContactWithValidDetails</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Add contact with valid details - should succeed<br>Parameters: Tom, Cruise, nataraj.guvi+testcf48ad86@gmail.com, Password1823, 1999-08-15, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA</td>
+<td title='com.contactmanagement.tests.LoginTest.testInvalidEmailFormat()'><b>testInvalidEmailFormat</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with invalid email format<br>Parameters: invalid.email, valid.password, FALSE</td>
 <td></td>
-<td>7</td>
-<td>com.contactmanagement.tests.SignUpTest@2d6764b2</td></tr>
+<td>10</td>
+<td>com.contactmanagement.tests.LoginTest@66746f57</td></tr>
 <tr>
 <td title='com.contactmanagement.tests.DeleteContactTest.testDeleteConfirmation()'><b>testDeleteConfirmation</b><br>Test class: com.contactmanagement.tests.DeleteContactTest<br>Test method: Check delete confirmation</td>
 <td></td>
-<td>23</td>
-<td>com.contactmanagement.tests.DeleteContactTest@63dd899</td></tr>
+<td>3</td>
+<td>com.contactmanagement.tests.DeleteContactTest@28e8dde3</td></tr>
 <tr>
-<td title='com.contactmanagement.tests.ContactTest.testPhoneFieldNumericValidation()'><b>testPhoneFieldNumericValidation</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Test method: Verify phone field accepts only numeric input</td>
+<td title='com.contactmanagement.tests.LoginTest.testEmptyFields()'><b>testEmptyFields</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with empty fields<br>Parameters: empty.email, empty.password, FALSE</td>
+<td></td>
+<td>41</td>
+<td>com.contactmanagement.tests.LoginTest@66746f57</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.testWithBlankFields()'><b>testWithBlankFields</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Signup with empty email and password - should fail<br>Parameters: Tom, Cruise, blank.email, blank.password, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA</td>
+<td></td>
+<td>6</td>
+<td>com.contactmanagement.tests.SignUpTest@7d64e326</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.testSignupWithValidDetails()'><b>testSignupWithValidDetails</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Signup contact with valid details - should succeed<br>Parameters: Nat, Raja4e71, nataraj.guvi+testf6f70@example.com, password0ca5b, 1990/08/01, 9879422679, Abc Apt1, South East2, MAA, TN, 600033, INDIA</td>
+<td></td>
+<td>3</td>
+<td>com.contactmanagement.tests.SignUpTest@7d64e326</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.testInvalidPassword()'><b>testInvalidPassword</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with incorrect password<br>Parameters: valid.email, wrong.password, FALSE</td>
+<td></td>
+<td>1</td>
+<td>com.contactmanagement.tests.LoginTest@66746f57</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.NavigationTest.testLoginStateOnRefresh()'><b>testLoginStateOnRefresh</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify login state persistence on refresh</td>
+<td></td>
+<td>2</td>
+<td>com.contactmanagement.tests.NavigationTest@6d23017e</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.ContactTest.testAddContactWithRequiredFields()'><b>testAddContactWithRequiredFields</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Test method: Verify adding contact with required fields<br>Parameters: Nat, Rajb546c, nataraj.guvi+testaa8ca@example.com, passwordddc1e, 1990/08/01, 9879386636, Abc Apt1, South East2, MAA, TN, 600033, INDIA</td>
+<td></td>
+<td>9</td>
+<td>com.contactmanagement.tests.ContactTest@447a020</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.NavigationTest.testDirectAccessWithoutLogin()'><b>testDirectAccessWithoutLogin</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify direct access to contact list without login</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.NavigationTest@6d23017e</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.testValidLogin()'><b>testValidLogin</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify login with valid credentials<br>Parameters: valid.email, valid.password, TRUE</td>
+<td></td>
+<td>2</td>
+<td>com.contactmanagement.tests.LoginTest@66746f57</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.NavigationTest.testSessionCookiesCleared()'><b>testSessionCookiesCleared</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify session cookies are cleared after logout</td>
+<td></td>
+<td>2</td>
+<td>com.contactmanagement.tests.NavigationTest@6d23017e</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.EditContactTest.testEditContactPhoneNumber()'><b>testEditContactPhoneNumber</b><br>Test class: com.contactmanagement.tests.EditContactTest<br>Test method: Edit contact phone number with all fields</td>
+<td></td>
+<td>6</td>
+<td>com.contactmanagement.tests.EditContactTest@7f36662c</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.testWithAlreadyRegisteredEmail()'><b>testWithAlreadyRegisteredEmail</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Signup with already registered email - should fail<br>Parameters: Tom, Cruise, tom.cruise@example.com, Password1823, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA</td>
+<td></td>
+<td>6</td>
+<td>com.contactmanagement.tests.SignUpTest@7d64e326</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.SignUpTest.testWithInvalidEmailFormat()'><b>testWithInvalidEmailFormat</b><br>Test class: com.contactmanagement.tests.SignUpTest<br>Test method: Signup with InvalidEmailFormat - should fail<br>Parameters: Tom, Cruise, invalid.emailformat, Password1823, 1990/08/01, 9234567890, 123 Main St, Apt 4B, New York, NY, 10001, USA</td>
+<td></td>
+<td>6</td>
+<td>com.contactmanagement.tests.SignUpTest@7d64e326</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.LoginTest.testPasswordFieldMasksInput()'><b>testPasswordFieldMasksInput</b><br>Test class: com.contactmanagement.tests.LoginTest<br>Test method: Verify password field masks input<br>Parameters: valid.email, valid.password, TRUE</td>
+<td></td>
+<td>0</td>
+<td>com.contactmanagement.tests.LoginTest@66746f57</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.ContactTest.testPhoneFieldNumericValidation()'><b>testPhoneFieldNumericValidation</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Test method: Verify phone field accepts only numeric input<br>Parameters: Nat, Raj, nataraj.guvi+test@gmail.com, Password1823, 1990/08/01, abcd987654, Abc Apt1, South East2, MAA, TN, 600033, INDIA</td>
+<td></td>
+<td>5</td>
+<td>com.contactmanagement.tests.ContactTest@447a020</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.DeleteContactTest.testDeleteContact()'><b>testDeleteContact</b><br>Test class: com.contactmanagement.tests.DeleteContactTest<br>Test method: Delete the contact</td>
+<td></td>
+<td>3</td>
+<td>com.contactmanagement.tests.DeleteContactTest@28e8dde3</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.ContactTest.testAddContactWithMissingRequiredFields()'><b>testAddContactWithMissingRequiredFields</b><br>Test class: com.contactmanagement.tests.ContactTest<br>Test method: Verify adding contact with missing required fields<br>Parameters: missingfirstName, missinglastName, nataraj.guvi+test@gmail.com, Password1823, 1990/08/01, 9234567890, Abc Apt1, South East2, MAA, TN, 600033, INDIA</td>
 <td></td>
 <td>4</td>
-<td>com.contactmanagement.tests.ContactTest@1477089c</td></tr>
+<td>com.contactmanagement.tests.ContactTest@447a020</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.DeleteContactTest.testContactNoLongerAppearsAfterRefresh()'><b>testContactNoLongerAppearsAfterRefresh</b><br>Test class: com.contactmanagement.tests.DeleteContactTest<br>Test method: Verify contact stays deleted after refresh</td>
+<td></td>
+<td>3</td>
+<td>com.contactmanagement.tests.DeleteContactTest@28e8dde3</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.NavigationTest.testLogout()'><b>testLogout</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify logout functionality</td>
+<td></td>
+<td>3</td>
+<td>com.contactmanagement.tests.NavigationTest@6d23017e</td></tr>
+<tr>
+<td title='com.contactmanagement.tests.NavigationTest.testCannotGoBackAfterLogout()'><b>testCannotGoBackAfterLogout</b><br>Test class: com.contactmanagement.tests.NavigationTest<br>Test method: Verify cannot go back to contact list after logout</td>
+<td></td>
+<td>2</td>
+<td>com.contactmanagement.tests.NavigationTest@6d23017e</td></tr>
 </table><p>
 </body>
 </html>

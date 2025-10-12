@@ -14,18 +14,6 @@ public class TestExecutionLogger implements ITestListener {
 
     @Override
     public void onTestStart(ITestResult result) {
-//        logger.info(" Test STARTED: {}", result.getName());
-//        //logger.info("Total tests to execute: {}", result.getAllTestMethods().length);
-//        int totalTests = result.getTestContext().getAllTestMethods().length;
-//        logger.info("Total tests in this suite: {}", totalTests);
-////        logger.debug("Test Method: {}", result.getMethod().getMethodName());
-//        //logger.debug("Test Parameters: {}", result.getParameters());
-//        Object[] params = result.getParameters();
-//        if (params != null && params.length > 0) {
-//            logger.debug("Test Parameters: {}", Arrays.toString(params));
-//        } else {
-//            logger.debug("Test Parameters: none");
-//        }
         logger.info("Test STARTED: {}", result.getName());
         logger.debug("Test Method: {}", result.getMethod().getMethodName());
         logger.debug("Test Parameters: {}", result.getParameters());
@@ -44,30 +32,11 @@ public class TestExecutionLogger implements ITestListener {
         logger.debug("Stack Trace:", result.getThrowable());
     }
 
-//    @Override
-//    public void onTestSkipped(ITestResult result) {
-//        logger.warn(" Test SKIPPED: {}", result.getName());
-//        if (result.getThrowable() != null) {
-//            logger.warn("Skip Reason: {}", result.getThrowable().getMessage());
-//        }
-//    }
 
     @Override
     public void onStart(ITestContext context) {
     	logger.info("Test Suite STARTED: {}", context.getName());
         logger.info("Total Tests: {}", context.getAllTestMethods().length);
-//        logger.info("Test Suite STARTED: {}", context.getName());
-//        logger.info("Total Tests: {}", context.getAllTestMethods().length);
-//      //  String description = ((ITestResult) context).getMethod().getDescription();
-////        if (description != null && !description.isEmpty()) {
-////            logger.info(" Description: {}", description);
-////        }
-////       
-//        Object[] parameters = ((ITestResult) context).getParameters();
-//        if (parameters != null && parameters.length > 0) {
-//            logger.info("🔧 Test parameters: {}", java.util.Arrays.toString(parameters));
-//        }
-
     }
 
     @Override

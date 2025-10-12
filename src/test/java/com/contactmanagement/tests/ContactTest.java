@@ -1,130 +1,264 @@
-
 package com.contactmanagement.tests;
 
+import com.aventstack.extentreports.Status;
 import com.contactmanagement.base.TestBase;
 import com.contactmanagement.pages.ContactListPage;
 import com.contactmanagement.pages.AddContactPage;
 import com.contactmanagement.pages.LoginPage;
+import com.contactmanagement.reports.ExtentManager;
+import com.contactmanagement.testdata.TestDataProvider;
+
+import java.time.Duration;
+import java.util.concurrent.TimeoutException;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
-public class ContactTest extends TestBase{
-	 
-	 @Test(priority = 1, description = "Verify adding contact with missing required fields" )
-	    public void testAddContactWithRequiredFields() {
-		 logger.info("Logging in to the application");
+public class ContactTest extends TestBase {
+
+	@Test(priority = 1, dataProvider = "AddContactData", dataProviderClass = TestDataProvider.class, description = "Verify adding contact with required fields", enabled = true)
+	public void testAddContactWithRequiredFields(String firstName, String lastName, String email, String password,
+			String birthdate, String phone, String street1, String street2, String city, String state,
+			String postalCode, String country) {
+
+		test = ExtentManager.getTest().createNode("Verify adding contact with required fields");
+		try {
+			logger.info("Logging in to the application");
+			test.log(Status.INFO, "Logging in to the application");
+
 			LoginPage loginPage = new LoginPage(driver);
 			loginPage.login(config.getProperty("valid.email"), config.getProperty("valid.password"));
 			logger.info("Login completed successfully");
-	        ContactListPage contactListPage = new ContactListPage(driver);
-	        logger.info("Navigating to add contact page");
-	        contactListPage.navigateToAddContact();
-	        AddContactPage addContactPage = new AddContactPage(driver);
-	        String unique = String.valueOf(System.currentTimeMillis());
-	        logger.info("Generating unique contact data with timestamp: {}", unique);
-	        addContactPage.enterFirstName("Nat"+ unique);
-			addContactPage.enterLastName("Raj"+ unique);
-			addContactPage.enterBirthdate(addContactPage.generateRandomBirthdate());
-			addContactPage.enterEmail("nataraj."+unique+"test@gmail.com");
-			addContactPage.enterPhone("978"+ unique.substring(6));
-			addContactPage.enterStreet1(unique + " Park Avenue");
-			addContactPage.enterStreet2("Stark Building " + unique.substring(8));
-			addContactPage.enterCity("New York");
-			addContactPage.enterState("NY");
-			addContactPage.enterPostalCode(unique.substring(4, 9));
-			addContactPage.enterCountry("USA");
+			test.log(Status.INFO, "Login completed successfully");
+
+			ContactListPage contactListPage = new ContactListPage(driver);
+			logger.info("Navigating to add contact page");
+			test.log(Status.INFO, "Navigating to add contact page");
+			contactListPage.navigateToAddContact();
+
+			AddContactPage addContactPage = new AddContactPage(driver);
+
+			logger.info("Filling contact form with data from Excel: {} {}", firstName, lastName);
+			test.log(Status.INFO, "Filling contact form with data: " + firstName + " " + lastName);
+
+			addContactPage.enterFirstName(firstName);
+			addContactPage.enterLastName(lastName);
+			addContactPage.enterBirthdate(birthdate);
+			addContactPage.enterEmail(email);
+			addContactPage.enterPhone(phone);
+			addContactPage.enterStreet1(street1);
+			addContactPage.enterStreet2(street2);
+			addContactPage.enterCity(city);
+			addContactPage.enterState(state);
+			addContactPage.enterPostalCode(postalCode);
+			addContactPage.enterCountry(country);
+
 			logger.info("All contact fields filled, clicking submit");
-	        addContactPage.clickSubmit();
-	        logger.info("Add contact with required fields test completed");
-	      
-	    }
+			test.log(Status.INFO, "All contact fields filled, clicking submit");
+			addContactPage.clickSubmit();
+			 WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+			   try {
+		            // Option 1: Wait for URL to contain contactList
+		            wait.until(ExpectedConditions.urlContains("contactList"));
+		            logger.info("Redirected to contact list page - URL check passed");
+		        } catch (Exception e) {
+		            // Option 2: If URL doesn't change, wait for contact list element
+		            logger.info("URL didn't change, waiting for contact list element...");
+		            wait.until(ExpectedConditions.visibilityOfElementLocated(
+		                By.className("contactTable"))); // Adjust locator as needed
+		            logger.info("Contact list element is visible");
+		        }
+			Assert.assertTrue(contactListPage.isContactListDisplayed(),
+					"Should be redirected to contact list after successful addition");
+
+			logger.info("Add contact with required fields test completed for: {} {}", firstName, lastName);
+			test.log(Status.PASS,
+					"Add contact with required fields test completed successfully for: " + firstName + " " + lastName);
+			addContactPage.clickLogout();
+
+		} catch (Exception e) {
+			logger.error("Add contact with required fields test failed for {} {}: {}", firstName, lastName,
+					e.getMessage(), e);
+			test.log(Status.FAIL, "Add contact with required fields test failed for " + firstName + " " + lastName
+					+ ": " + e.getMessage());
+			throw e;
+		} finally {
+			extent.flush();
+		}
+	}
 	
-	 
-	 @Test(priority = 2, description = "Verify adding contact with missing required fields")
-	    public void testAddContactWithMissingRequiredFields() {
-		 logger.info("Logging in to the application");
+	@Test(priority = 2, dataProvider = "InvalidContactData", dataProviderClass = TestDataProvider.class, description = "Verify adding contact with missing required fields", enabled = true)
+	public void testAddContactWithMissingRequiredFields(String firstName, String lastName, String email,
+			String password, String birthdate, String phone, String street1, String street2, String city, String state,
+			String postalCode, String country) throws Exception {
+
+		test = ExtentManager.getTest().createNode("Verify adding contact with missing required fields");
+		try {
+			logger.info("Logging in to the application");
+			test.log(Status.INFO, "Logging in to the application");
+
 			LoginPage loginPage = new LoginPage(driver);
 			loginPage.login(config.getProperty("valid.email"), config.getProperty("valid.password"));
 			logger.info("Login completed successfully");
-	        ContactListPage contactListPage = new ContactListPage(driver);
-	        logger.info("Navigating to add contact page");
-	        contactListPage.navigateToAddContact();
-	        AddContactPage addContactPage = new AddContactPage(driver);
-	        logger.info("Leaving required fields empty");
-	        addContactPage.enterFirstName("");
-			addContactPage.enterLastName("");
-			addContactPage.enterBirthdate("1999-08-15");
-			addContactPage.enterEmail("nataraj.guvi+test@gmail.com");
-			addContactPage.enterPhone("9234567890");
-			addContactPage.enterStreet1("123 Main St");
-			addContactPage.enterStreet2("Apt 4B");
-			addContactPage.enterCity("New York");
-			addContactPage.enterState("NY");
-			addContactPage.enterPostalCode("10001");
-			addContactPage.enterCountry("USA");
+			test.log(Status.INFO, "Login completed successfully");
+
+			ContactListPage contactListPage = new ContactListPage(driver);
+			logger.info("Navigating to add contact page");
+			test.log(Status.INFO, "Navigating to add contact page");
+			contactListPage.navigateToAddContact();
+
+			AddContactPage addContactPage = new AddContactPage(driver);
+
+			logger.info("Filling form with missing/invalid data from Excel - First: '{}', Last: '{}', Email: '{}'",
+					firstName, lastName, email);
+			test.log(Status.INFO, "Testing with missing/invalid data - First: '" + firstName + "', Last: '" + lastName
+					+ "', Email: '" + email + "'");
+			addContactPage.enterFirstName(config.getProperty("missingfirstName"));
+			addContactPage.enterLastName(config.getProperty("missinglastName"));
+			addContactPage.enterBirthdate(birthdate);
+			addContactPage.enterEmail(email);
+			addContactPage.enterPhone(phone);
+			addContactPage.enterStreet1(street1);
+			addContactPage.enterStreet2(street2);
+			addContactPage.enterCity(city);
+			addContactPage.enterState(state);
+			addContactPage.enterPostalCode(postalCode);
+			addContactPage.enterCountry(country);
+
 			logger.info("Submitting form with missing required fields");
-	        addContactPage.clickSubmit();
-	        logger.info("Add contact with missing required fields test completed");
-	    }
-	 
-	 @Test(priority = 3, description = "Verify phone field accepts only numeric input")
-	   public void testPhoneFieldNumericValidation() {
-		 logger.info("Starting test: Phone field numeric validation");
-		 
+			test.log(Status.INFO, "Submitting form with missing required fields");
+			addContactPage.clickSubmit();
+			Assert.assertTrue(addContactPage.isAddContactPageDisplayed(),
+				    "Should remain on add contact page when required fields are missing");
+
+			logger.info("Should remain on add contact page when required fields are missing");
+			test.log(Status.PASS,"Should remain on add contact page when required fields are missing");
+			addContactPage.clickLogout();
+
+		} catch (Exception e) {
+			logger.error("Add contact with missing required fields test failed: {}", e.getMessage(), e);
+			test.log(Status.FAIL, "Add contact with missing required fields test failed: " + e.getMessage());
+			throw e;
+		} finally {
+			extent.flush();
+		}
+	}
+
+	
+	@Test(priority = 3, dataProvider = "PhoneNumberValidation", dataProviderClass = TestDataProvider.class, description = "Verify phone field accepts only numeric input",enabled = true)
+	public void testPhoneFieldNumericValidation(String firstName, String lastName, String email, String password,
+			String birthdate, String phone, String street1, String street2, String city, String state,
+			String postalCode, String country) {
+		test = ExtentManager.getTest().createNode("Verify phone field accepts only numeric input");
+
+		try {
+			logger.info("Starting test: Phone field numeric validation with phone: {}", phone);
+			test.log(Status.INFO, "Starting test: Phone field numeric validation with phone: " + phone);
+
 			LoginPage loginPage = new LoginPage(driver);
 			loginPage.login(config.getProperty("valid.email"), config.getProperty("valid.password"));
 			logger.info("Login completed");
-	        ContactListPage contactListPage = new ContactListPage(driver);
-	        logger.info("Navigating to add contact page");
-	        contactListPage.navigateToAddContact();
-	        AddContactPage addContactPage = new AddContactPage(driver);
-	        logger.info("Entering contact details with alphanumeric phone number");
-	        addContactPage.enterFirstName("Tony");
-			addContactPage.enterLastName("Stark");
-			addContactPage.enterBirthdate("1999-08-15");
-			addContactPage.enterEmail("nataraj.guvi+test@gmail.com");
-			addContactPage.enterPhone("abc123def");
-			addContactPage.enterStreet1("123 Main St");
-			addContactPage.enterStreet2("Apt 4B");
-			addContactPage.enterCity("New York");
-			addContactPage.enterState("NY");
-			addContactPage.enterPostalCode("10001");
-			addContactPage.enterCountry("USA");
-			logger.info("Submitting form with alphanumeric phone");
-	        addContactPage.clickSubmit();
-	        String phoneValue = addContactPage.getPhoneFieldValue();
-	        logger.info("Phone field value after submission: {}", phoneValue);
-	        Assert.assertTrue(phoneValue.matches(".*\\d.*"), "Phone field should accept numeric input");
-	        logger.info("Phone field numeric validation test completed");
-	         
-	    }
-	 @Test(priority = 4, description = "Verify adding duplicate contact details")
-	   public void testAddDuplicateContact() {
-		 logger.info("Starting test: Add duplicate contact");
-		 LoginPage loginPage = new LoginPage(driver);
-			loginPage.login(config.getProperty("valid.email"), config.getProperty("valid.password"));
-			   logger.info("Login completed");
-	        ContactListPage contactListPage = new ContactListPage(driver);
-	        logger.info("Navigating to add contact page");
-	        contactListPage.navigateToAddContact();
-	        AddContactPage addContactPage = new AddContactPage(driver);
-	        logger.info("Entering duplicate contact details");
-	        addContactPage.enterFirstName("Nat");
-			addContactPage.enterLastName("Raj");
-			addContactPage.enterBirthdate("1999-08-15");
-			addContactPage.enterEmail("nataraj.guvi+test@gmail.com");
-			addContactPage.enterPhone("123456789");
-			addContactPage.enterStreet1("A39,BRP Street");
-			addContactPage.enterStreet2("chennai");
-			addContactPage.enterCity("chennai");
-			addContactPage.enterState("TN");
-			addContactPage.enterPostalCode("600033");
-			addContactPage.enterCountry("India");
-			logger.info("Submitting duplicate contact");
-	        addContactPage.clickSubmit();
-	        logger.info("Add duplicate contact test completed");
-	         
-	    }
+			test.log(Status.INFO, "Login completed");
 
-	 
+			ContactListPage contactListPage = new ContactListPage(driver);
+			logger.info("Navigating to add contact page");
+			test.log(Status.INFO, "Navigating to add contact page");
+			contactListPage.navigateToAddContact();
+
+			AddContactPage addContactPage = new AddContactPage(driver);
+
+			logger.info("Entering contact details with invalid phone number from Excel: {}", phone);
+			test.log(Status.INFO, "Entering contact details with invalid phone number: " + phone);
+			addContactPage.enterFirstName(firstName);
+			addContactPage.enterLastName(lastName);
+			addContactPage.enterBirthdate(birthdate);
+			addContactPage.enterEmail(email);
+			addContactPage.enterPhone(phone);
+			addContactPage.enterStreet1(street1);
+			addContactPage.enterStreet2(street2);
+			addContactPage.enterCity(city);
+			addContactPage.enterState(state);
+			addContactPage.enterPostalCode(postalCode);
+			addContactPage.enterCountry(country);
+
+			logger.info("Submitting form with Non-numeric phone number: {}", phone);
+			test.log(Status.INFO, "Submitting form with Non-numeric phone number: " + phone);
+			addContactPage.clickSubmit();
+			Assert.assertTrue(addContactPage.isAddContactPageDisplayed(),
+				    "Should remain on add contact page when required PhoneNumber fields are allowed for Numeric only");
+
+			logger.info("Should remain on add contact page when required PhoneNumber fields are allowed for Numeric only");
+			test.log(Status.PASS,"Should remain on add contact page when required PhoneNumber fields are allowed for Numeric only");
+			addContactPage.clickLogout();
+		} catch (Exception e) {
+			logger.error("Phone field numeric validation test failed for phone {}: {}", phone, e.getMessage(), e);
+			test.log(Status.FAIL,
+					"Phone field numeric validation test failed for phone " + phone + ": " + e.getMessage());
+			throw e;
+		} finally {
+			extent.flush();
+		}
+	}
+
+	@Test(priority = 4, dataProvider = "duplicateContactData", dataProviderClass = TestDataProvider.class, description = "Verify adding duplicate contact details",enabled = true)
+	public void testAddDuplicateContact(String firstName, String lastName, String email, String password,
+			String birthdate, String phone, String street1, String street2, String city, String state,
+			String postalCode, String country) {
+
+		test = ExtentManager.getTest()
+				.createNode("Verify adding duplicate contact details -" + firstName + " " + lastName);
+		try {
+			logger.info("Starting test: Add duplicate contact - {} {}", firstName, lastName);
+			test.log(Status.INFO, "Starting test: Add duplicate contact - " + firstName + " " + lastName);
+
+			LoginPage loginPage = new LoginPage(driver);
+			loginPage.login(config.getProperty("valid.email"), config.getProperty("valid.password"));
+			logger.info("Login completed");
+			test.log(Status.INFO, "Login completed");
+
+			ContactListPage contactListPage = new ContactListPage(driver);
+			logger.info("Navigating to add contact page");
+			test.log(Status.INFO, "Navigating to add contact page");
+			contactListPage.navigateToAddContact();
+
+			AddContactPage addContactPage = new AddContactPage(driver);
+
+			logger.info("Entering duplicate contact details from Excel: {} {}", firstName, lastName);
+			test.log(Status.INFO, "Entering duplicate contact details: " + firstName + " " + lastName);
+			addContactPage.enterFirstName(firstName);
+			addContactPage.enterLastName(lastName);
+			addContactPage.enterBirthdate(birthdate);
+			addContactPage.enterEmail(email);
+			addContactPage.enterPhone(phone);
+			addContactPage.enterStreet1(street1);
+			addContactPage.enterStreet2(street2);
+			addContactPage.enterCity(city);
+			addContactPage.enterState(state);
+			addContactPage.enterPostalCode(postalCode);
+			addContactPage.enterCountry(country);
+
+			logger.info("Submitting duplicate contact: {} {}", firstName, lastName);
+			test.log(Status.INFO, "Submitting duplicate contact: " + firstName + " " + lastName);
+			addContactPage.clickSubmit();
+			Assert.assertTrue(contactListPage.isContactListDisplayed(),
+					"Should be redirected to contact list after duplicate contact successful addition");
+
+			logger.info("Add contact list after duplicate contact fields test completed for: {} {}", firstName, lastName);
+			test.log(Status.PASS,
+					"Add contact list after duplicate contact fields test completed successfully for: " + firstName + " " + lastName);
+			addContactPage.clickLogout();
+			logger.info("Add duplicate contact test completed for: {} {}", firstName, lastName);
+
+		} catch (Exception e) {
+			logger.error("Add duplicate contact test failed for {} {}: {}", firstName, lastName, e.getMessage(), e);
+			test.log(Status.FAIL,
+					"Add duplicate contact test failed for " + firstName + " " + lastName + ": " + e.getMessage());
+			throw e;
+		} finally {
+			extent.flush();
+		}
+	}
 }

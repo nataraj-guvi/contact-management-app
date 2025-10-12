@@ -70,10 +70,23 @@ public class LoginPage extends TestBase{
 
 	}
 
+	public boolean waitForValidationMessages(int timeoutSeconds) {
+		try {
+			WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(timeoutSeconds));
+			return wait.until(driver -> {
+				String emailMsg = getEmailValidationMessage();
+				String passwordMsg = getPasswordValidationMessage();
+				return !emailMsg.toLowerCase().contains("no validation")
+						|| !passwordMsg.toLowerCase().contains("no validation");
+			});
+		} catch (TimeoutException e) {
+			return false;
+		}
+	}
 	public String getEmailValidationMessage() {
 		try {
 
-			WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5));
+			WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(2));
 			wait.until(ExpectedConditions.visibilityOf(emailValidationMessage));
 			return emailValidationMessage.getText();
 		} catch (TimeoutException e) {
@@ -85,7 +98,7 @@ public class LoginPage extends TestBase{
 
 	public String getPasswordValidationMessage() {
 		try {
-			WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5));
+			WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(2));
 			wait.until(ExpectedConditions.visibilityOf(passwordValidationMessage));
 			return passwordValidationMessage.getText();
 		} catch (TimeoutException e) {
@@ -116,19 +129,7 @@ public class LoginPage extends TestBase{
 	}
 
 	
-	public boolean waitForValidationMessages(int timeoutSeconds) {
-		try {
-			WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(timeoutSeconds));
-			return wait.until(driver -> {
-				String emailMsg = getEmailValidationMessage();
-				String passwordMsg = getPasswordValidationMessage();
-				return !emailMsg.toLowerCase().contains("no validation")
-						|| !passwordMsg.toLowerCase().contains("no validation");
-			});
-		} catch (TimeoutException e) {
-			return false;
-		}
-	}
+	
 
 	public boolean isEmailFormatValid() {
 		try {
